@@ -469,6 +469,9 @@
 #define FILE_MAP16_MAP_15 15
 #define FILE_MAP17_MAP_16 16
 #define FILE_MAP18_MAP_17 17
+#define SHADER_PATTERNOVERLAY 16	// Unused?
+
+#if (!WIN32)
 #define SHADER_9G 0
 #define SHADER_BGBLOOM 1
 #define SHADER_HARDLIGHT 2
@@ -485,7 +488,6 @@
 #define SHADER_INVERT 13
 #define SHADER_SIMPLEMASK 14
 #define SHADER_TEXTURE 15
-#define SHADER_PATTERNOVERLAY 16
 #define SHADER_ZOOMOFFSET 17
 #define SHADER_BLUR 18
 #define SHADER_PIXELSCALE 19
@@ -506,6 +508,53 @@
 #define SHADER_SUBPX 34
 #define SHADER_DISPLAY 35
 #define SHADER_PERSPECTIVE 36
+#endif
+
+#if (WIN32)		// 100% Accurate
+#define SHADER_TEXTURE 3
+#define SHADER_FONT 8
+#define SHADER_FONTOUTLINE 9
+#define SHADER_SIMPLEMASK 11
+//#define SHADER_TEXTURE 12			// Why is this here five times?
+#define SHADER_PIXELOUTLINE 14
+//#define SHADER_TEXTURE 17
+#define SHADER_PIXELSCALE 21
+#define SHADER_PERSPECTIVE 26
+#define SHADER_GRADIENT 30
+#define SHADER_BLUR 31
+//#define SHADER_TEXTURE 35
+#define SHADER_TINT 37
+#define SHADER_SUBTRACT 39
+#define SHADER_GRAIN 45
+#define SHADER_INVERT 46
+//#define SHADER_TEXTURE 50
+#define SHADER_HUE 61
+#define SHADER_CHANNELBLUR 62
+#define SHADER_DISPLAY 70
+#define SHADER_MONOCHROME 75
+#define SHADER_ZOOMOFFSET 78
+#define SHADER_ROTATESUB 83
+#define SHADER_COLORMIXER 91
+#define SHADER_SUBPX 95
+#endif
+
+#if (WIN32)
+#define SHADER_OVERLAYALPHA 19		// 88.9% Accurate
+#define SHADER_HARDLIGHT 25			// 87.1% Accurate
+#define SHADER_DODGEBLUR 29			// 80.0% Accurate
+#define SHADER_UNDERWATER 34		// 99.9% Accurate
+#define SHADER_OFFSET 38			// 88.5% Accurate
+#define SHADER_9G 48				// 99.9% Accurate
+#define SHADER_COLDIRBLUR 49		// 87.9% Accurate
+#define SHADER_BRIGHTSATBG 51		// 81.9% Accurate	(Could be 7, 51, or Unused)
+#define SHADER_BGBLUR 59			// 84.5% Accurate
+#define SHADER_LINEARBURN 68		// 86.3% Accurate
+#define SHADER_OFFSETSTATIONARY 80	// 80.3% Accurate
+#define SHADER_LENS 84				// 86.7% Accurate
+#define SHADER_MULTIPLY 87			// 85.1% Accurate
+#define SHADER_BGBLOOM 89			// 89.7% Accurate
+#define SHADER_LINEARDODGE 94		// 85.0% Accurate
+#endif
 
 #define IMAGE_COUNT 17162
 #define SOUND_COUNT 475
