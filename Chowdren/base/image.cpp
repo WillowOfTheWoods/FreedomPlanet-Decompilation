@@ -36,6 +36,97 @@ inline unsigned char * load_image(FSFile & image_file, int size,
     return out;
 }
 
+#ifdef CUSTOM_USE_CHOWIMG
+bool load_vll(BaseStream& stream, int& remaining_bytes,
+    unsigned int first_nibble, unsigned int& out_val)
+{
+    out_val = first_nibble;
+    if (first_nibble == 0xF) {
+        unsigned char latest_byte = 0xFF;
+        while (latest_byte == 0xFF) {
+            if (remaining_bytes <= 0)
+                return false;
+            latest_byte = stream.read_uint8();
+            remaining_bytes--;
+            out_val += latest_byte;
+        }
+    }
+    return true;
+}
+
+bool decode_chowimg(unsigned char* dst, int dst_len,
+    unsigned char* src, int src_len)
+{
+    ArrayStream stream((char*)src, (size_t)src_len);
+    int remaining_src = src_len;
+    int dst_pos = 0;
+
+    while (remaining_src > 0) {
+        if (remaining_src < 4)
+            return false;
+
+        unsigned int hunk_len = stream.read_uint32();
+        remaining_src -= 4;
+
+        if ((int)hunk_len > remaining_src)
+            return false;
+
+        int hunk_remaining = (int)hunk_len;
+        remaining_src -= hunk_remaining;
+        int hunk_dst_start = dst_pos;
+
+        while (hunk_remaining > 0) {
+            unsigned char ctrl_byte = stream.read_uint8();
+            hunk_remaining--;
+
+            unsigned int literal_count = 0;
+            if (!load_vll(stream, hunk_remaining, ctrl_byte >> 4, literal_count))
+                return false;
+
+            if ((int)literal_count > hunk_remaining ||
+                dst_pos + (int)literal_count > dst_len)
+                return false;
+
+            if (literal_count > 0) {
+                if (!stream.read((char*)(dst + dst_pos), literal_count))
+                    return false;
+                hunk_remaining -= literal_count;
+                dst_pos += literal_count;
+            }
+
+            if (hunk_remaining <= 0)
+                break;
+
+            if (hunk_remaining < 2)
+                return false;
+
+            unsigned short rewind_distance = stream.read_uint16();
+            hunk_remaining -= 2;
+
+            int hunk_written = dst_pos - hunk_dst_start;
+            int window_start = hunk_written - (int)rewind_distance;
+            if (window_start < 0 || window_start >= hunk_written)
+                return false;
+
+            unsigned int window_byte_count = 0;
+            if (!load_vll(stream, hunk_remaining, ctrl_byte & 0x0F, window_byte_count))
+                return false;
+            window_byte_count += 4;
+
+            if (dst_pos + (int)window_byte_count > dst_len)
+                return false;
+
+            int replay_src = hunk_dst_start + window_start;
+            for (unsigned int i = 0; i < window_byte_count; i++) {
+                dst[dst_pos++] = dst[replay_src + i];
+            }
+        }
+    }
+
+    return dst_pos == dst_len;
+}
+#endif
+
 typedef vector<Image*> ImageList;
 
 static AssetFile image_file;
@@ -136,11 +227,16 @@ void Image::load()
     image_file.read(buf, size);
     int out_size = width*height*4;
     image = (unsigned char*)STBI_MALLOC(out_size);
-    if (stbi_zlib_decode_buffer((char*)image, out_size, (const char*)buf,
-                                 size) < 0)
+#ifdef CUSTOM_USE_CHOWIMG
+    if (decode_chowimg(image, out_size, buf, size) < 0)
+#else
+    if (stbi_zlib_decode_buffer((char*)image, out_size, (const char*)buf, size) < 0)
+#endif
     {
         std::cout << "Could not load image " << handle << std::endl;
+#ifndef CUSTOM_USE_CHOWIMG
         std::cout << stbi_failure_reason() << std::endl;
+#endif
         stbi_image_free(image);
         image = NULL;
     }
