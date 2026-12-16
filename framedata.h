@@ -87,6 +87,9 @@
 #include "frame86.h"
 #include "frame87.h"
 #include "frame88.h"
+#include "frame89.h"
+#include "frame90.h"
+#include "frame91.h"
 
 inline void setup_globals(GlobalValues * values, GlobalStrings * strings)
 {
@@ -122,6 +125,7 @@ inline void setup_globals(GlobalValues * values, GlobalStrings * strings)
     values->set(29, 0);
     values->set(30, 0);
     values->set(31, 0);
+    values->set(32, 0);
     strings->set(0, std::string("0", 1));
     strings->set(1, std::string("1", 1));
     strings->set(2, std::string("2", 1));
@@ -134,6 +138,7 @@ inline void setup_globals(GlobalValues * values, GlobalStrings * strings)
     strings->set(9, std::string("9", 1));
     strings->set(10, std::string("NewSlot", 7));
     strings->set(11, std::string("eng", 3));
+    strings->set(12, std::string(" 40 20 20 20 20 20120 10100150 10 20 40 10 20", 45));
 }
 inline void setup_keys(GameManager * manager)
 {

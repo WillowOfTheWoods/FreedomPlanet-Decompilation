@@ -4,7 +4,7 @@
 Frame81::Frame81()
 : FrameData()
 {
-    name = std::string("Scene - Jiang River", 19);
+    name = std::string("Scene - Rust Yard", 17);
 }
 void Frame81::init()
 {

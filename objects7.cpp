@@ -4,10 +4,254 @@
 #include "font.h"
 #include "lists.h"
 
-class Dirt4_615 : public Backdrop
+class LevelParallaxPiece5_606 : public SystemBox
 {
 public:
-    Dirt4_615(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LevelParallaxPiece5_606(int x, int y) : SystemBox(x, y, LevelParallaxPiece5_606_type)
+    {
+        // qualifiers: 99
+#ifndef NDEBUG
+        name = std::string("Level_Parallax_Piece 5", 22);
+#endif
+        flags |= BACKGROUND;
+        width = 320;
+        height = 184;
+        image = get_internal_image(3012);
+        type = PATTERN_IMAGE;
+        create_alterables();
+    }
+};
+FrameObject * create_levelparallaxpiece5_606(int x, int y)
+{
+    return new (SystemBox::pool.create()) LevelParallaxPiece5_606(x, y);
+}
+class LevelParallaxPiece6_607 : public SystemBox
+{
+public:
+    LevelParallaxPiece6_607(int x, int y) : SystemBox(x, y, LevelParallaxPiece6_607_type)
+    {
+        // qualifiers: 99
+#ifndef NDEBUG
+        name = std::string("Level_Parallax_Piece 6", 22);
+#endif
+        flags |= BACKGROUND;
+        width = 136;
+        height = 80;
+        image = get_internal_image(3014);
+        type = PATTERN_IMAGE;
+        create_alterables();
+    }
+};
+FrameObject * create_levelparallaxpiece6_607(int x, int y)
+{
+    return new (SystemBox::pool.create()) LevelParallaxPiece6_607(x, y);
+}
+class Backdrop6_608 : public Backdrop
+{
+public:
+    Backdrop6_608(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Backdrop 6", 10);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_BACKDROP_6
+        manager.frame->back_instances[BACK_ID_BACKDROP_6].push_back(this);
+#endif
+        image = get_internal_image(3767);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_backdrop6_608(int x, int y)
+{
+    return new (Backdrop::pool.create()) Backdrop6_608(x, y);
+}
+class Backdrop7_609 : public Backdrop
+{
+public:
+    Backdrop7_609(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Backdrop 7", 10);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_BACKDROP_7
+        manager.frame->back_instances[BACK_ID_BACKDROP_7].push_back(this);
+#endif
+        image = get_internal_image(3841);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_backdrop7_609(int x, int y)
+{
+    return new (Backdrop::pool.create()) Backdrop7_609(x, y);
+}
+class Backdrop8_610 : public Backdrop
+{
+public:
+    Backdrop8_610(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Backdrop 8", 10);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_BACKDROP_8
+        manager.frame->back_instances[BACK_ID_BACKDROP_8].push_back(this);
+#endif
+        image = get_internal_image(3862);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_backdrop8_610(int x, int y)
+{
+    return new (Backdrop::pool.create()) Backdrop8_610(x, y);
+}
+class Backdrop_611 : public Backdrop
+{
+public:
+    Backdrop_611(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Backdrop", 8);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_BACKDROP
+        manager.frame->back_instances[BACK_ID_BACKDROP].push_back(this);
+#endif
+        image = get_internal_image(14424);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_backdrop_611(int x, int y)
+{
+    return new (Backdrop::pool.create()) Backdrop_611(x, y);
+}
+class Backdrop13_612 : public Backdrop
+{
+public:
+    Backdrop13_612(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Backdrop 13", 11);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_BACKDROP_13
+        manager.frame->back_instances[BACK_ID_BACKDROP_13].push_back(this);
+#endif
+        image = get_internal_image(14426);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_backdrop13_612(int x, int y)
+{
+    return new (Backdrop::pool.create()) Backdrop13_612(x, y);
+}
+class JCDirt1_613 : public Backdrop
+{
+public:
+    JCDirt1_613(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("JC_Dirt1", 8);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_JC_DIRT1
+        manager.frame->back_instances[BACK_ID_JC_DIRT1].push_back(this);
+#endif
+        image = get_internal_image(9260);
+        width = image->width;
+        height = image->height;
+        collision = new InstanceBox(this);
+    }
+};
+FrameObject * create_jcdirt1_613(int x, int y)
+{
+    return new (Backdrop::pool.create()) JCDirt1_613(x, y);
+}
+class Dirt2_614 : public Backdrop
+{
+public:
+    Dirt2_614(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Dirt 2", 6);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_DIRT_2
+        manager.frame->back_instances[BACK_ID_DIRT_2].push_back(this);
+#endif
+        image = get_internal_image(104);
+        width = image->width;
+        height = image->height;
+        collision = new BackdropCollision(this, image);
+    }
+};
+FrameObject * create_dirt2_614(int x, int y)
+{
+    return new (Backdrop::pool.create()) Dirt2_614(x, y);
+}
+class RMGrass6_615 : public Backdrop
+{
+public:
+    RMGrass6_615(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("RM_Grass6", 9);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_RM_GRASS6
+        manager.frame->back_instances[BACK_ID_RM_GRASS6].push_back(this);
+#endif
+        image = get_internal_image(3000);
+        width = image->width;
+        height = image->height;
+        collision = new BackdropCollision(this, image);
+    }
+};
+FrameObject * create_rmgrass6_615(int x, int y)
+{
+    return new (Backdrop::pool.create()) RMGrass6_615(x, y);
+}
+class Dirt3_616 : public Backdrop
+{
+public:
+    Dirt3_616(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("Dirt 3", 6);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_DIRT_3
+        manager.frame->back_instances[BACK_ID_DIRT_3].push_back(this);
+#endif
+        image = get_internal_image(973);
+        width = image->width;
+        height = image->height;
+        collision = new BackdropCollision(this, image);
+    }
+};
+FrameObject * create_dirt3_616(int x, int y)
+{
+    return new (Backdrop::pool.create()) Dirt3_616(x, y);
+}
+class Dirt4_617 : public Backdrop
+{
+public:
+    Dirt4_617(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Dirt 4", 6);
@@ -17,20 +261,20 @@ public:
 #ifdef BACK_ID_DIRT_4
         manager.frame->back_instances[BACK_ID_DIRT_4].push_back(this);
 #endif
-        image = get_internal_image(974);
+        image = get_internal_image(972);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_dirt4_615(int x, int y)
+FrameObject * create_dirt4_617(int x, int y)
 {
-    return new (Backdrop::pool.create()) Dirt4_615(x, y);
+    return new (Backdrop::pool.create()) Dirt4_617(x, y);
 }
-class RMGrass5_616 : public Backdrop
+class RMGrass5_618 : public Backdrop
 {
 public:
-    RMGrass5_616(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    RMGrass5_618(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("RM_Grass5", 9);
@@ -40,20 +284,20 @@ public:
 #ifdef BACK_ID_RM_GRASS5
         manager.frame->back_instances[BACK_ID_RM_GRASS5].push_back(this);
 #endif
-        image = get_internal_image(1476);
+        image = get_internal_image(1474);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
     }
 };
-FrameObject * create_rmgrass5_616(int x, int y)
+FrameObject * create_rmgrass5_618(int x, int y)
 {
-    return new (Backdrop::pool.create()) RMGrass5_616(x, y);
+    return new (Backdrop::pool.create()) RMGrass5_618(x, y);
 }
-class DVRockSlope4_617 : public Backdrop
+class DVRockSlope4_619 : public Backdrop
 {
 public:
-    DVRockSlope4_617(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    DVRockSlope4_619(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("DV_RockSlope 4", 14);
@@ -63,20 +307,20 @@ public:
 #ifdef BACK_ID_DV_ROCKSLOPE_4
         manager.frame->back_instances[BACK_ID_DV_ROCKSLOPE_4].push_back(this);
 #endif
-        image = get_internal_image(6681);
+        image = get_internal_image(6666);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_dvrockslope4_617(int x, int y)
+FrameObject * create_dvrockslope4_619(int x, int y)
 {
-    return new (Backdrop::pool.create()) DVRockSlope4_617(x, y);
+    return new (Backdrop::pool.create()) DVRockSlope4_619(x, y);
 }
-class TreehouseBenchNight_618 : public Backdrop
+class TreehouseBenchNight_620 : public Backdrop
 {
 public:
-    TreehouseBenchNight_618(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    TreehouseBenchNight_620(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Treehouse_BenchNight", 20);
@@ -86,19 +330,19 @@ public:
 #ifdef BACK_ID_TREEHOUSE_BENCHNIGHT
         manager.frame->back_instances[BACK_ID_TREEHOUSE_BENCHNIGHT].push_back(this);
 #endif
-        image = get_internal_image(4424);
+        image = get_internal_image(4425);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_treehousebenchnight_618(int x, int y)
+FrameObject * create_treehousebenchnight_620(int x, int y)
 {
-    return new (Backdrop::pool.create()) TreehouseBenchNight_618(x, y);
+    return new (Backdrop::pool.create()) TreehouseBenchNight_620(x, y);
 }
-class JCGrass5_619 : public Backdrop
+class JCGrass5_621 : public Backdrop
 {
 public:
-    JCGrass5_619(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    JCGrass5_621(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("JC_Grass 5", 10);
@@ -108,20 +352,20 @@ public:
 #ifdef BACK_ID_JC_GRASS_5
         manager.frame->back_instances[BACK_ID_JC_GRASS_5].push_back(this);
 #endif
-        image = get_internal_image(2871);
+        image = get_internal_image(2862);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_jcgrass5_619(int x, int y)
+FrameObject * create_jcgrass5_621(int x, int y)
 {
-    return new (Backdrop::pool.create()) JCGrass5_619(x, y);
+    return new (Backdrop::pool.create()) JCGrass5_621(x, y);
 }
-class LTNightGround3_620 : public Backdrop
+class LTNightGround3_622 : public Backdrop
 {
 public:
-    LTNightGround3_620(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LTNightGround3_622(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("LT_NightGround 3", 16);
@@ -131,20 +375,20 @@ public:
 #ifdef BACK_ID_LT_NIGHTGROUND_3
         manager.frame->back_instances[BACK_ID_LT_NIGHTGROUND_3].push_back(this);
 #endif
-        image = get_internal_image(3025);
+        image = get_internal_image(3018);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_ltnightground3_620(int x, int y)
+FrameObject * create_ltnightground3_622(int x, int y)
 {
-    return new (Backdrop::pool.create()) LTNightGround3_620(x, y);
+    return new (Backdrop::pool.create()) LTNightGround3_622(x, y);
 }
-class Backdrop3_621 : public Backdrop
+class Backdrop3_623 : public Backdrop
 {
 public:
-    Backdrop3_621(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop3_623(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 3", 10);
@@ -154,19 +398,19 @@ public:
 #ifdef BACK_ID_BACKDROP_3
         manager.frame->back_instances[BACK_ID_BACKDROP_3].push_back(this);
 #endif
-        image = get_internal_image(14435);
+        image = get_internal_image(14501);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop3_621(int x, int y)
+FrameObject * create_backdrop3_623(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop3_621(x, y);
+    return new (Backdrop::pool.create()) Backdrop3_623(x, y);
 }
-class HouseCeiling_622 : public Backdrop
+class HouseCeiling_624 : public Backdrop
 {
 public:
-    HouseCeiling_622(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    HouseCeiling_624(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("House_Ceiling", 13);
@@ -176,20 +420,20 @@ public:
 #ifdef BACK_ID_HOUSE_CEILING
         manager.frame->back_instances[BACK_ID_HOUSE_CEILING].push_back(this);
 #endif
-        image = get_internal_image(14427);
+        image = get_internal_image(14493);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
     }
 };
-FrameObject * create_houseceiling_622(int x, int y)
+FrameObject * create_houseceiling_624(int x, int y)
 {
-    return new (Backdrop::pool.create()) HouseCeiling_622(x, y);
+    return new (Backdrop::pool.create()) HouseCeiling_624(x, y);
 }
-class Backdrop2_623 : public Backdrop
+class Backdrop2_625 : public Backdrop
 {
 public:
-    Backdrop2_623(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop2_625(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 2", 10);
@@ -199,19 +443,19 @@ public:
 #ifdef BACK_ID_BACKDROP_2
         manager.frame->back_instances[BACK_ID_BACKDROP_2].push_back(this);
 #endif
-        image = get_internal_image(14425);
+        image = get_internal_image(14491);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop2_623(int x, int y)
+FrameObject * create_backdrop2_625(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop2_623(x, y);
+    return new (Backdrop::pool.create()) Backdrop2_625(x, y);
 }
-class TreehouseSolidBlack_624 : public QuickBackdrop
+class TreehouseSolidBlack_626 : public QuickBackdrop
 {
 public:
-    TreehouseSolidBlack_624(int x, int y) : QuickBackdrop(x, y, BACKGROUND_TYPE)
+    TreehouseSolidBlack_626(int x, int y) : QuickBackdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Treehouse_SolidBlack", 20);
@@ -226,14 +470,14 @@ public:
         collision = new InstanceBox(this);
     }
 };
-FrameObject * create_treehousesolidblack_624(int x, int y)
+FrameObject * create_treehousesolidblack_626(int x, int y)
 {
-    return new (QuickBackdrop::pool.create()) TreehouseSolidBlack_624(x, y);
+    return new (QuickBackdrop::pool.create()) TreehouseSolidBlack_626(x, y);
 }
-class HouseWallleft_625 : public Backdrop
+class HouseWallleft_627 : public Backdrop
 {
 public:
-    HouseWallleft_625(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    HouseWallleft_627(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("House_Wallleft", 14);
@@ -243,20 +487,20 @@ public:
 #ifdef BACK_ID_HOUSE_WALLLEFT
         manager.frame->back_instances[BACK_ID_HOUSE_WALLLEFT].push_back(this);
 #endif
-        image = get_internal_image(14428);
+        image = get_internal_image(14494);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_housewallleft_625(int x, int y)
+FrameObject * create_housewallleft_627(int x, int y)
 {
-    return new (Backdrop::pool.create()) HouseWallleft_625(x, y);
+    return new (Backdrop::pool.create()) HouseWallleft_627(x, y);
 }
-class LTNightGround2_626 : public Backdrop
+class LTNightGround2_628 : public Backdrop
 {
 public:
-    LTNightGround2_626(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LTNightGround2_628(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("LT_NightGround 2", 16);
@@ -266,20 +510,20 @@ public:
 #ifdef BACK_ID_LT_NIGHTGROUND_2
         manager.frame->back_instances[BACK_ID_LT_NIGHTGROUND_2].push_back(this);
 #endif
-        image = get_internal_image(3023);
+        image = get_internal_image(3016);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_ltnightground2_626(int x, int y)
+FrameObject * create_ltnightground2_628(int x, int y)
 {
-    return new (Backdrop::pool.create()) LTNightGround2_626(x, y);
+    return new (Backdrop::pool.create()) LTNightGround2_628(x, y);
 }
-class LTNightGround4_627 : public Backdrop
+class LTNightGround4_629 : public Backdrop
 {
 public:
-    LTNightGround4_627(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LTNightGround4_629(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("LT_NightGround 4", 16);
@@ -289,20 +533,20 @@ public:
 #ifdef BACK_ID_LT_NIGHTGROUND_4
         manager.frame->back_instances[BACK_ID_LT_NIGHTGROUND_4].push_back(this);
 #endif
-        image = get_internal_image(6179);
+        image = get_internal_image(6168);
         width = image->width;
         height = image->height;
         collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_ltnightground4_627(int x, int y)
+FrameObject * create_ltnightground4_629(int x, int y)
 {
-    return new (Backdrop::pool.create()) LTNightGround4_627(x, y);
+    return new (Backdrop::pool.create()) LTNightGround4_629(x, y);
 }
-class HeartTank_628 : public Backdrop
+class HeartTank_630 : public Backdrop
 {
 public:
-    HeartTank_628(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    HeartTank_630(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Heart tank", 10);
@@ -312,19 +556,19 @@ public:
 #ifdef BACK_ID_HEART_TANK
         manager.frame->back_instances[BACK_ID_HEART_TANK].push_back(this);
 #endif
-        image = get_internal_image(11904);
+        image = get_internal_image(11934);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_hearttank_628(int x, int y)
+FrameObject * create_hearttank_630(int x, int y)
 {
-    return new (Backdrop::pool.create()) HeartTank_628(x, y);
+    return new (Backdrop::pool.create()) HeartTank_630(x, y);
 }
-class Backdrop12_629 : public Backdrop
+class Backdrop12_631 : public Backdrop
 {
 public:
-    Backdrop12_629(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop12_631(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 12", 11);
@@ -334,19 +578,19 @@ public:
 #ifdef BACK_ID_BACKDROP_12
         manager.frame->back_instances[BACK_ID_BACKDROP_12].push_back(this);
 #endif
-        image = get_internal_image(14430);
+        image = get_internal_image(14496);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop12_629(int x, int y)
+FrameObject * create_backdrop12_631(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop12_629(x, y);
+    return new (Backdrop::pool.create()) Backdrop12_631(x, y);
 }
-class TentFloorFadeLeft_630 : public Backdrop
+class TentFloorFadeLeft_632 : public Backdrop
 {
 public:
-    TentFloorFadeLeft_630(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    TentFloorFadeLeft_632(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Tent_FloorFadeLeft", 18);
@@ -356,19 +600,19 @@ public:
 #ifdef BACK_ID_TENT_FLOORFADELEFT
         manager.frame->back_instances[BACK_ID_TENT_FLOORFADELEFT].push_back(this);
 #endif
-        image = get_internal_image(1624);
+        image = get_internal_image(1622);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_tentfloorfadeleft_630(int x, int y)
+FrameObject * create_tentfloorfadeleft_632(int x, int y)
 {
-    return new (Backdrop::pool.create()) TentFloorFadeLeft_630(x, y);
+    return new (Backdrop::pool.create()) TentFloorFadeLeft_632(x, y);
 }
-class TentFloorFadeRight_631 : public Backdrop
+class TentFloorFadeRight_633 : public Backdrop
 {
 public:
-    TentFloorFadeRight_631(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    TentFloorFadeRight_633(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Tent_FloorFadeRight", 19);
@@ -378,35 +622,35 @@ public:
 #ifdef BACK_ID_TENT_FLOORFADERIGHT
         manager.frame->back_instances[BACK_ID_TENT_FLOORFADERIGHT].push_back(this);
 #endif
-        image = get_internal_image(1628);
+        image = get_internal_image(1626);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_tentfloorfaderight_631(int x, int y)
+FrameObject * create_tentfloorfaderight_633(int x, int y)
 {
-    return new (Backdrop::pool.create()) TentFloorFadeRight_631(x, y);
+    return new (Backdrop::pool.create()) TentFloorFadeRight_633(x, y);
 }
-static Image* images_furniturefloor9_632_0_0[2];
-static Direction direction_furniturefloor9_632_0_0 = {0, 0, 0, 0, 1, images_furniturefloor9_632_0_0, 2};
-static Animation anim_furniturefloor9_632_0 = {&direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, NULL, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0, &direction_furniturefloor9_632_0_0};
-static Animation * anim_array_furniturefloor9_632[1] = {&anim_furniturefloor9_632_0};
-static Animations anim_furniturefloor9_632 = {1, &anim_array_furniturefloor9_632[0]};
-static bool anim_furniturefloor9_632_initialized;
-class FurnitureFloor9_632 : public Active
+static Image* images_furniturefloor9_634_0_0[2];
+static Direction direction_furniturefloor9_634_0_0 = {0, 0, 0, 0, 1, images_furniturefloor9_634_0_0, 2};
+static Animation anim_furniturefloor9_634_0 = {&direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, NULL, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0, &direction_furniturefloor9_634_0_0};
+static Animation * anim_array_furniturefloor9_634[1] = {&anim_furniturefloor9_634_0};
+static Animations anim_furniturefloor9_634 = {1, &anim_array_furniturefloor9_634[0]};
+static bool anim_furniturefloor9_634_initialized;
+class FurnitureFloor9_634 : public Active
 {
 public:
-    FurnitureFloor9_632(int x, int y) : Active(x, y, FurnitureFloor9_632_type)
+    FurnitureFloor9_634(int x, int y) : Active(x, y, FurnitureFloor9_634_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 9", 17);
 #endif
-        this->animations = &anim_furniturefloor9_632;
-        if (!anim_furniturefloor9_632_initialized) {
-            anim_furniturefloor9_632_initialized = true;
-            images_furniturefloor9_632_0_0[0] = get_internal_image(13738);
-            images_furniturefloor9_632_0_0[1] = get_internal_image(13740);
+        this->animations = &anim_furniturefloor9_634;
+        if (!anim_furniturefloor9_634_initialized) {
+            anim_furniturefloor9_634_initialized = true;
+            images_furniturefloor9_634_0_0[0] = get_internal_image(13796);
+            images_furniturefloor9_634_0_0[1] = get_internal_image(13798);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -415,31 +659,31 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor9_632(int x, int y)
+FrameObject * create_furniturefloor9_634(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor9_632(x, y);
+    return new (Active::pool.create()) FurnitureFloor9_634(x, y);
 }
-static Image* images_torqueshell_633_0_0[2];
-static Direction direction_torqueshell_633_0_0 = {0, 0, 0, 0, 1, images_torqueshell_633_0_0, 2};
-static Animation anim_torqueshell_633_0 = {&direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, NULL, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0, &direction_torqueshell_633_0_0};
-static Animation * anim_array_torqueshell_633[1] = {&anim_torqueshell_633_0};
-static Animations anim_torqueshell_633 = {1, &anim_array_torqueshell_633[0]};
-static bool anim_torqueshell_633_initialized;
-class TorqueShell_633 : public Active
+static Image* images_torqueshell_635_0_0[2];
+static Direction direction_torqueshell_635_0_0 = {0, 0, 0, 0, 1, images_torqueshell_635_0_0, 2};
+static Animation anim_torqueshell_635_0 = {&direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, NULL, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0, &direction_torqueshell_635_0_0};
+static Animation * anim_array_torqueshell_635[1] = {&anim_torqueshell_635_0};
+static Animations anim_torqueshell_635 = {1, &anim_array_torqueshell_635[0]};
+static bool anim_torqueshell_635_initialized;
+class TorqueShell_635 : public Active
 {
 public:
-    TorqueShell_633(int x, int y) : Active(x, y, TorqueShell_633_type)
+    TorqueShell_635(int x, int y) : Active(x, y, TorqueShell_635_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TorqueShell", 11);
 #endif
         set_visible(false);
-        this->animations = &anim_torqueshell_633;
-        if (!anim_torqueshell_633_initialized) {
-            anim_torqueshell_633_initialized = true;
-            images_torqueshell_633_0_0[0] = get_internal_image(16210);
-            images_torqueshell_633_0_0[1] = get_internal_image(16209);
+        this->animations = &anim_torqueshell_635;
+        if (!anim_torqueshell_635_initialized) {
+            anim_torqueshell_635_initialized = true;
+            images_torqueshell_635_0_0[0] = get_internal_image(16289);
+            images_torqueshell_635_0_0[1] = get_internal_image(16288);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -448,42 +692,42 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_torqueshell_633(int x, int y)
+FrameObject * create_torqueshell_635(int x, int y)
 {
-    return new (Active::pool.create()) TorqueShell_633(x, y);
+    return new (Active::pool.create()) TorqueShell_635(x, y);
 }
-static Image* images_tentlight_634_0_0[6];
-static Direction direction_tentlight_634_0_0 = {0, 14, 14, 0, -1, images_tentlight_634_0_0, 6};
-static Image* images_tentlight_634_0_8[1];
-static Direction direction_tentlight_634_0_8 = {8, 50, 50, 0, 1, images_tentlight_634_0_8, 1};
-static Animation anim_tentlight_634_0 = {&direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, NULL, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, &direction_tentlight_634_0_8, NULL, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0, &direction_tentlight_634_0_0};
-static Image* images_tentlight_634_7_0[2];
-static Direction direction_tentlight_634_7_0 = {0, 50, 50, 0, -1, images_tentlight_634_7_0, 2};
-static Animation anim_tentlight_634_7 = {&direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, NULL, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0, &direction_tentlight_634_7_0};
-static Animation * anim_array_tentlight_634[8] = {&anim_tentlight_634_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_tentlight_634_7};
-static Animations anim_tentlight_634 = {8, &anim_array_tentlight_634[0]};
-static bool anim_tentlight_634_initialized;
-class TentLight_634 : public Active
+static Image* images_tentlight_636_0_0[6];
+static Direction direction_tentlight_636_0_0 = {0, 14, 14, 0, -1, images_tentlight_636_0_0, 6};
+static Image* images_tentlight_636_0_8[1];
+static Direction direction_tentlight_636_0_8 = {8, 50, 50, 0, 1, images_tentlight_636_0_8, 1};
+static Animation anim_tentlight_636_0 = {&direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, NULL, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, &direction_tentlight_636_0_8, NULL, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0, &direction_tentlight_636_0_0};
+static Image* images_tentlight_636_7_0[2];
+static Direction direction_tentlight_636_7_0 = {0, 50, 50, 0, -1, images_tentlight_636_7_0, 2};
+static Animation anim_tentlight_636_7 = {&direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, NULL, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0, &direction_tentlight_636_7_0};
+static Animation * anim_array_tentlight_636[8] = {&anim_tentlight_636_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_tentlight_636_7};
+static Animations anim_tentlight_636 = {8, &anim_array_tentlight_636[0]};
+static bool anim_tentlight_636_initialized;
+class TentLight_636 : public Active
 {
 public:
-    TentLight_634(int x, int y) : Active(x, y, TentLight_634_type)
+    TentLight_636(int x, int y) : Active(x, y, TentLight_636_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TentLight", 9);
 #endif
-        this->animations = &anim_tentlight_634;
-        if (!anim_tentlight_634_initialized) {
-            anim_tentlight_634_initialized = true;
-            images_tentlight_634_0_0[0] = get_internal_image(13432);
-            images_tentlight_634_0_0[1] = get_internal_image(13430);
-            images_tentlight_634_0_0[2] = get_internal_image(13433);
-            images_tentlight_634_0_0[3] = get_internal_image(13434);
-            images_tentlight_634_0_0[4] = get_internal_image(13433);
-            images_tentlight_634_0_0[5] = get_internal_image(13430);
-            images_tentlight_634_0_8[0] = get_internal_image(13413);
-            images_tentlight_634_7_0[0] = get_internal_image(13432);
-            images_tentlight_634_7_0[1] = get_internal_image(13434);
+        this->animations = &anim_tentlight_636;
+        if (!anim_tentlight_636_initialized) {
+            anim_tentlight_636_initialized = true;
+            images_tentlight_636_0_0[0] = get_internal_image(13497);
+            images_tentlight_636_0_0[1] = get_internal_image(13495);
+            images_tentlight_636_0_0[2] = get_internal_image(13498);
+            images_tentlight_636_0_0[3] = get_internal_image(13499);
+            images_tentlight_636_0_0[4] = get_internal_image(13498);
+            images_tentlight_636_0_0[5] = get_internal_image(13495);
+            images_tentlight_636_0_8[0] = get_internal_image(13477);
+            images_tentlight_636_7_0[0] = get_internal_image(13497);
+            images_tentlight_636_7_0[1] = get_internal_image(13499);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -492,36 +736,36 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_tentlight_634(int x, int y)
+FrameObject * create_tentlight_636(int x, int y)
 {
-    return new (Active::pool.create()) TentLight_634(x, y);
+    return new (Active::pool.create()) TentLight_636(x, y);
 }
-static Image* images_furniturewall3_635_0_0[8];
-static Direction direction_furniturewall3_635_0_0 = {0, 0, 0, 0, 1, images_furniturewall3_635_0_0, 8};
-static Animation anim_furniturewall3_635_0 = {&direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, NULL, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0, &direction_furniturewall3_635_0_0};
-static Animation * anim_array_furniturewall3_635[1] = {&anim_furniturewall3_635_0};
-static Animations anim_furniturewall3_635 = {1, &anim_array_furniturewall3_635[0]};
-static bool anim_furniturewall3_635_initialized;
-class FurnitureWall3_635 : public Active
+static Image* images_furniturewall3_637_0_0[8];
+static Direction direction_furniturewall3_637_0_0 = {0, 0, 0, 0, 1, images_furniturewall3_637_0_0, 8};
+static Animation anim_furniturewall3_637_0 = {&direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, NULL, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0, &direction_furniturewall3_637_0_0};
+static Animation * anim_array_furniturewall3_637[1] = {&anim_furniturewall3_637_0};
+static Animations anim_furniturewall3_637 = {1, &anim_array_furniturewall3_637[0]};
+static bool anim_furniturewall3_637_initialized;
+class FurnitureWall3_637 : public Active
 {
 public:
-    FurnitureWall3_635(int x, int y) : Active(x, y, FurnitureWall3_635_type)
+    FurnitureWall3_637(int x, int y) : Active(x, y, FurnitureWall3_637_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Wall 3", 16);
 #endif
-        this->animations = &anim_furniturewall3_635;
-        if (!anim_furniturewall3_635_initialized) {
-            anim_furniturewall3_635_initialized = true;
-            images_furniturewall3_635_0_0[0] = get_internal_image(13380);
-            images_furniturewall3_635_0_0[1] = get_internal_image(13378);
-            images_furniturewall3_635_0_0[2] = get_internal_image(13363);
-            images_furniturewall3_635_0_0[3] = get_internal_image(13375);
-            images_furniturewall3_635_0_0[4] = get_internal_image(13361);
-            images_furniturewall3_635_0_0[5] = get_internal_image(13369);
-            images_furniturewall3_635_0_0[6] = get_internal_image(13374);
-            images_furniturewall3_635_0_0[7] = get_internal_image(13365);
+        this->animations = &anim_furniturewall3_637;
+        if (!anim_furniturewall3_637_initialized) {
+            anim_furniturewall3_637_initialized = true;
+            images_furniturewall3_637_0_0[0] = get_internal_image(13420);
+            images_furniturewall3_637_0_0[1] = get_internal_image(13409);
+            images_furniturewall3_637_0_0[2] = get_internal_image(13387);
+            images_furniturewall3_637_0_0[3] = get_internal_image(13406);
+            images_furniturewall3_637_0_0[4] = get_internal_image(13385);
+            images_furniturewall3_637_0_0[5] = get_internal_image(13400);
+            images_furniturewall3_637_0_0[6] = get_internal_image(13405);
+            images_furniturewall3_637_0_0[7] = get_internal_image(13396);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -530,29 +774,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturewall3_635(int x, int y)
+FrameObject * create_furniturewall3_637(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureWall3_635(x, y);
+    return new (Active::pool.create()) FurnitureWall3_637(x, y);
 }
-static Image* images_furniturefloor4_636_0_0[1];
-static Direction direction_furniturefloor4_636_0_0 = {0, 0, 0, 0, 1, images_furniturefloor4_636_0_0, 1};
-static Animation anim_furniturefloor4_636_0 = {&direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, NULL, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0, &direction_furniturefloor4_636_0_0};
-static Animation * anim_array_furniturefloor4_636[1] = {&anim_furniturefloor4_636_0};
-static Animations anim_furniturefloor4_636 = {1, &anim_array_furniturefloor4_636[0]};
-static bool anim_furniturefloor4_636_initialized;
-class FurnitureFloor4_636 : public Active
+static Image* images_furniturefloor4_638_0_0[1];
+static Direction direction_furniturefloor4_638_0_0 = {0, 0, 0, 0, 1, images_furniturefloor4_638_0_0, 1};
+static Animation anim_furniturefloor4_638_0 = {&direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, NULL, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0, &direction_furniturefloor4_638_0_0};
+static Animation * anim_array_furniturefloor4_638[1] = {&anim_furniturefloor4_638_0};
+static Animations anim_furniturefloor4_638 = {1, &anim_array_furniturefloor4_638[0]};
+static bool anim_furniturefloor4_638_initialized;
+class FurnitureFloor4_638 : public Active
 {
 public:
-    FurnitureFloor4_636(int x, int y) : Active(x, y, FurnitureFloor4_636_type)
+    FurnitureFloor4_638(int x, int y) : Active(x, y, FurnitureFloor4_638_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 4", 17);
 #endif
-        this->animations = &anim_furniturefloor4_636;
-        if (!anim_furniturefloor4_636_initialized) {
-            anim_furniturefloor4_636_initialized = true;
-            images_furniturefloor4_636_0_0[0] = get_internal_image(14448);
+        this->animations = &anim_furniturefloor4_638;
+        if (!anim_furniturefloor4_638_initialized) {
+            anim_furniturefloor4_638_initialized = true;
+            images_furniturefloor4_638_0_0[0] = get_internal_image(14514);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -561,29 +805,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor4_636(int x, int y)
+FrameObject * create_furniturefloor4_638(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor4_636(x, y);
+    return new (Active::pool.create()) FurnitureFloor4_638(x, y);
 }
-static Image* images_furniturefloor8_637_0_0[1];
-static Direction direction_furniturefloor8_637_0_0 = {0, 0, 0, 0, 1, images_furniturefloor8_637_0_0, 1};
-static Animation anim_furniturefloor8_637_0 = {&direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, NULL, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0, &direction_furniturefloor8_637_0_0};
-static Animation * anim_array_furniturefloor8_637[1] = {&anim_furniturefloor8_637_0};
-static Animations anim_furniturefloor8_637 = {1, &anim_array_furniturefloor8_637[0]};
-static bool anim_furniturefloor8_637_initialized;
-class FurnitureFloor8_637 : public Active
+static Image* images_furniturefloor8_639_0_0[1];
+static Direction direction_furniturefloor8_639_0_0 = {0, 0, 0, 0, 1, images_furniturefloor8_639_0_0, 1};
+static Animation anim_furniturefloor8_639_0 = {&direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, NULL, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0, &direction_furniturefloor8_639_0_0};
+static Animation * anim_array_furniturefloor8_639[1] = {&anim_furniturefloor8_639_0};
+static Animations anim_furniturefloor8_639 = {1, &anim_array_furniturefloor8_639[0]};
+static bool anim_furniturefloor8_639_initialized;
+class FurnitureFloor8_639 : public Active
 {
 public:
-    FurnitureFloor8_637(int x, int y) : Active(x, y, FurnitureFloor8_637_type)
+    FurnitureFloor8_639(int x, int y) : Active(x, y, FurnitureFloor8_639_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 8", 17);
 #endif
-        this->animations = &anim_furniturefloor8_637;
-        if (!anim_furniturefloor8_637_initialized) {
-            anim_furniturefloor8_637_initialized = true;
-            images_furniturefloor8_637_0_0[0] = get_internal_image(13731);
+        this->animations = &anim_furniturefloor8_639;
+        if (!anim_furniturefloor8_639_initialized) {
+            anim_furniturefloor8_639_initialized = true;
+            images_furniturefloor8_639_0_0[0] = get_internal_image(13789);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -592,30 +836,30 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor8_637(int x, int y)
+FrameObject * create_furniturefloor8_639(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor8_637(x, y);
+    return new (Active::pool.create()) FurnitureFloor8_639(x, y);
 }
-static Image* images_furniturefloor10_638_0_0[2];
-static Direction direction_furniturefloor10_638_0_0 = {0, 0, 0, 0, 1, images_furniturefloor10_638_0_0, 2};
-static Animation anim_furniturefloor10_638_0 = {&direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, NULL, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0, &direction_furniturefloor10_638_0_0};
-static Animation * anim_array_furniturefloor10_638[1] = {&anim_furniturefloor10_638_0};
-static Animations anim_furniturefloor10_638 = {1, &anim_array_furniturefloor10_638[0]};
-static bool anim_furniturefloor10_638_initialized;
-class FurnitureFloor10_638 : public Active
+static Image* images_furniturefloor10_640_0_0[2];
+static Direction direction_furniturefloor10_640_0_0 = {0, 0, 0, 0, 1, images_furniturefloor10_640_0_0, 2};
+static Animation anim_furniturefloor10_640_0 = {&direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, NULL, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0, &direction_furniturefloor10_640_0_0};
+static Animation * anim_array_furniturefloor10_640[1] = {&anim_furniturefloor10_640_0};
+static Animations anim_furniturefloor10_640 = {1, &anim_array_furniturefloor10_640[0]};
+static bool anim_furniturefloor10_640_initialized;
+class FurnitureFloor10_640 : public Active
 {
 public:
-    FurnitureFloor10_638(int x, int y) : Active(x, y, FurnitureFloor10_638_type)
+    FurnitureFloor10_640(int x, int y) : Active(x, y, FurnitureFloor10_640_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 10", 18);
 #endif
-        this->animations = &anim_furniturefloor10_638;
-        if (!anim_furniturefloor10_638_initialized) {
-            anim_furniturefloor10_638_initialized = true;
-            images_furniturefloor10_638_0_0[0] = get_internal_image(14419);
-            images_furniturefloor10_638_0_0[1] = get_internal_image(14417);
+        this->animations = &anim_furniturefloor10_640;
+        if (!anim_furniturefloor10_640_initialized) {
+            anim_furniturefloor10_640_initialized = true;
+            images_furniturefloor10_640_0_0[0] = get_internal_image(14485);
+            images_furniturefloor10_640_0_0[1] = get_internal_image(14483);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -624,29 +868,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor10_638(int x, int y)
+FrameObject * create_furniturefloor10_640(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor10_638(x, y);
+    return new (Active::pool.create()) FurnitureFloor10_640(x, y);
 }
-static Image* images_furniturefloor5_639_0_0[1];
-static Direction direction_furniturefloor5_639_0_0 = {0, 0, 0, 0, 1, images_furniturefloor5_639_0_0, 1};
-static Animation anim_furniturefloor5_639_0 = {&direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, NULL, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0, &direction_furniturefloor5_639_0_0};
-static Animation * anim_array_furniturefloor5_639[1] = {&anim_furniturefloor5_639_0};
-static Animations anim_furniturefloor5_639 = {1, &anim_array_furniturefloor5_639[0]};
-static bool anim_furniturefloor5_639_initialized;
-class FurnitureFloor5_639 : public Active
+static Image* images_furniturefloor5_641_0_0[1];
+static Direction direction_furniturefloor5_641_0_0 = {0, 0, 0, 0, 1, images_furniturefloor5_641_0_0, 1};
+static Animation anim_furniturefloor5_641_0 = {&direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, NULL, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0, &direction_furniturefloor5_641_0_0};
+static Animation * anim_array_furniturefloor5_641[1] = {&anim_furniturefloor5_641_0};
+static Animations anim_furniturefloor5_641 = {1, &anim_array_furniturefloor5_641[0]};
+static bool anim_furniturefloor5_641_initialized;
+class FurnitureFloor5_641 : public Active
 {
 public:
-    FurnitureFloor5_639(int x, int y) : Active(x, y, FurnitureFloor5_639_type)
+    FurnitureFloor5_641(int x, int y) : Active(x, y, FurnitureFloor5_641_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 5", 17);
 #endif
-        this->animations = &anim_furniturefloor5_639;
-        if (!anim_furniturefloor5_639_initialized) {
-            anim_furniturefloor5_639_initialized = true;
-            images_furniturefloor5_639_0_0[0] = get_internal_image(13377);
+        this->animations = &anim_furniturefloor5_641;
+        if (!anim_furniturefloor5_641_initialized) {
+            anim_furniturefloor5_641_initialized = true;
+            images_furniturefloor5_641_0_0[0] = get_internal_image(13408);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -655,29 +899,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor5_639(int x, int y)
+FrameObject * create_furniturefloor5_641(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor5_639(x, y);
+    return new (Active::pool.create()) FurnitureFloor5_641(x, y);
 }
-static Image* images_treehousedoor2_640_0_0[1];
-static Direction direction_treehousedoor2_640_0_0 = {0, 50, 50, 0, 1, images_treehousedoor2_640_0_0, 1};
-static Animation anim_treehousedoor2_640_0 = {&direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, NULL, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0, &direction_treehousedoor2_640_0_0};
-static Animation * anim_array_treehousedoor2_640[1] = {&anim_treehousedoor2_640_0};
-static Animations anim_treehousedoor2_640 = {1, &anim_array_treehousedoor2_640[0]};
-static bool anim_treehousedoor2_640_initialized;
-class TreehouseDoor2_640 : public Active
+static Image* images_treehousedoor2_642_0_0[1];
+static Direction direction_treehousedoor2_642_0_0 = {0, 50, 50, 0, 1, images_treehousedoor2_642_0_0, 1};
+static Animation anim_treehousedoor2_642_0 = {&direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, NULL, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0, &direction_treehousedoor2_642_0_0};
+static Animation * anim_array_treehousedoor2_642[1] = {&anim_treehousedoor2_642_0};
+static Animations anim_treehousedoor2_642 = {1, &anim_array_treehousedoor2_642[0]};
+static bool anim_treehousedoor2_642_initialized;
+class TreehouseDoor2_642 : public Active
 {
 public:
-    TreehouseDoor2_640(int x, int y) : Active(x, y, TreehouseDoor2_640_type)
+    TreehouseDoor2_642(int x, int y) : Active(x, y, TreehouseDoor2_642_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Treehouse_door 2", 16);
 #endif
-        this->animations = &anim_treehousedoor2_640;
-        if (!anim_treehousedoor2_640_initialized) {
-            anim_treehousedoor2_640_initialized = true;
-            images_treehousedoor2_640_0_0[0] = get_internal_image(12408);
+        this->animations = &anim_treehousedoor2_642;
+        if (!anim_treehousedoor2_642_initialized) {
+            anim_treehousedoor2_642_initialized = true;
+            images_treehousedoor2_642_0_0[0] = get_internal_image(12438);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -686,29 +930,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_treehousedoor2_640(int x, int y)
+FrameObject * create_treehousedoor2_642(int x, int y)
 {
-    return new (Active::pool.create()) TreehouseDoor2_640(x, y);
+    return new (Active::pool.create()) TreehouseDoor2_642(x, y);
 }
-static Image* images_furniturewall_641_0_0[1];
-static Direction direction_furniturewall_641_0_0 = {0, 0, 0, 0, 1, images_furniturewall_641_0_0, 1};
-static Animation anim_furniturewall_641_0 = {&direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, NULL, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0, &direction_furniturewall_641_0_0};
-static Animation * anim_array_furniturewall_641[1] = {&anim_furniturewall_641_0};
-static Animations anim_furniturewall_641 = {1, &anim_array_furniturewall_641[0]};
-static bool anim_furniturewall_641_initialized;
-class FurnitureWall_641 : public Active
+static Image* images_furniturewall_643_0_0[1];
+static Direction direction_furniturewall_643_0_0 = {0, 0, 0, 0, 1, images_furniturewall_643_0_0, 1};
+static Animation anim_furniturewall_643_0 = {&direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, NULL, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0, &direction_furniturewall_643_0_0};
+static Animation * anim_array_furniturewall_643[1] = {&anim_furniturewall_643_0};
+static Animations anim_furniturewall_643 = {1, &anim_array_furniturewall_643[0]};
+static bool anim_furniturewall_643_initialized;
+class FurnitureWall_643 : public Active
 {
 public:
-    FurnitureWall_641(int x, int y) : Active(x, y, FurnitureWall_641_type)
+    FurnitureWall_643(int x, int y) : Active(x, y, FurnitureWall_643_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Wall", 14);
 #endif
-        this->animations = &anim_furniturewall_641;
-        if (!anim_furniturewall_641_initialized) {
-            anim_furniturewall_641_initialized = true;
-            images_furniturewall_641_0_0[0] = get_internal_image(14437);
+        this->animations = &anim_furniturewall_643;
+        if (!anim_furniturewall_643_initialized) {
+            anim_furniturewall_643_initialized = true;
+            images_furniturewall_643_0_0[0] = get_internal_image(14503);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -717,29 +961,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturewall_641(int x, int y)
+FrameObject * create_furniturewall_643(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureWall_641(x, y);
+    return new (Active::pool.create()) FurnitureWall_643(x, y);
 }
-static Image* images_furniturewall2_642_0_0[1];
-static Direction direction_furniturewall2_642_0_0 = {0, 50, 50, 0, 1, images_furniturewall2_642_0_0, 1};
-static Animation anim_furniturewall2_642_0 = {&direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, NULL, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0, &direction_furniturewall2_642_0_0};
-static Animation * anim_array_furniturewall2_642[1] = {&anim_furniturewall2_642_0};
-static Animations anim_furniturewall2_642 = {1, &anim_array_furniturewall2_642[0]};
-static bool anim_furniturewall2_642_initialized;
-class FurnitureWall2_642 : public Active
+static Image* images_furniturewall2_644_0_0[1];
+static Direction direction_furniturewall2_644_0_0 = {0, 50, 50, 0, 1, images_furniturewall2_644_0_0, 1};
+static Animation anim_furniturewall2_644_0 = {&direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, NULL, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0, &direction_furniturewall2_644_0_0};
+static Animation * anim_array_furniturewall2_644[1] = {&anim_furniturewall2_644_0};
+static Animations anim_furniturewall2_644 = {1, &anim_array_furniturewall2_644[0]};
+static bool anim_furniturewall2_644_initialized;
+class FurnitureWall2_644 : public Active
 {
 public:
-    FurnitureWall2_642(int x, int y) : Active(x, y, FurnitureWall2_642_type)
+    FurnitureWall2_644(int x, int y) : Active(x, y, FurnitureWall2_644_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Wall 2", 16);
 #endif
-        this->animations = &anim_furniturewall2_642;
-        if (!anim_furniturewall2_642_initialized) {
-            anim_furniturewall2_642_initialized = true;
-            images_furniturewall2_642_0_0[0] = get_internal_image(14449);
+        this->animations = &anim_furniturewall2_644;
+        if (!anim_furniturewall2_644_initialized) {
+            anim_furniturewall2_644_initialized = true;
+            images_furniturewall2_644_0_0[0] = get_internal_image(14515);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -748,30 +992,30 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturewall2_642(int x, int y)
+FrameObject * create_furniturewall2_644(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureWall2_642(x, y);
+    return new (Active::pool.create()) FurnitureWall2_644(x, y);
 }
-static Image* images_furniturefloor_643_0_0[2];
-static Direction direction_furniturefloor_643_0_0 = {0, 0, 0, 0, 1, images_furniturefloor_643_0_0, 2};
-static Animation anim_furniturefloor_643_0 = {&direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, NULL, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0, &direction_furniturefloor_643_0_0};
-static Animation * anim_array_furniturefloor_643[1] = {&anim_furniturefloor_643_0};
-static Animations anim_furniturefloor_643 = {1, &anim_array_furniturefloor_643[0]};
-static bool anim_furniturefloor_643_initialized;
-class FurnitureFloor_643 : public Active
+static Image* images_furniturefloor_645_0_0[2];
+static Direction direction_furniturefloor_645_0_0 = {0, 0, 0, 0, 1, images_furniturefloor_645_0_0, 2};
+static Animation anim_furniturefloor_645_0 = {&direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, NULL, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0, &direction_furniturefloor_645_0_0};
+static Animation * anim_array_furniturefloor_645[1] = {&anim_furniturefloor_645_0};
+static Animations anim_furniturefloor_645 = {1, &anim_array_furniturefloor_645[0]};
+static bool anim_furniturefloor_645_initialized;
+class FurnitureFloor_645 : public Active
 {
 public:
-    FurnitureFloor_643(int x, int y) : Active(x, y, FurnitureFloor_643_type)
+    FurnitureFloor_645(int x, int y) : Active(x, y, FurnitureFloor_645_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor", 15);
 #endif
-        this->animations = &anim_furniturefloor_643;
-        if (!anim_furniturefloor_643_initialized) {
-            anim_furniturefloor_643_initialized = true;
-            images_furniturefloor_643_0_0[0] = get_internal_image(11547);
-            images_furniturefloor_643_0_0[1] = get_internal_image(7791);
+        this->animations = &anim_furniturefloor_645;
+        if (!anim_furniturefloor_645_initialized) {
+            anim_furniturefloor_645_initialized = true;
+            images_furniturefloor_645_0_0[0] = get_internal_image(11577);
+            images_furniturefloor_645_0_0[1] = get_internal_image(7735);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -780,33 +1024,33 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor_643(int x, int y)
+FrameObject * create_furniturefloor_645(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor_643(x, y);
+    return new (Active::pool.create()) FurnitureFloor_645(x, y);
 }
-static Image* images_furniturefloor2_644_0_0[2];
-static Direction direction_furniturefloor2_644_0_0 = {0, 0, 0, 0, 1, images_furniturefloor2_644_0_0, 2};
-static Image* images_furniturefloor2_644_0_8[1];
-static Direction direction_furniturefloor2_644_0_8 = {8, 50, 50, 0, 1, images_furniturefloor2_644_0_8, 1};
-static Animation anim_furniturefloor2_644_0 = {&direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, NULL, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, &direction_furniturefloor2_644_0_8, NULL, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0, &direction_furniturefloor2_644_0_0};
-static Animation * anim_array_furniturefloor2_644[1] = {&anim_furniturefloor2_644_0};
-static Animations anim_furniturefloor2_644 = {1, &anim_array_furniturefloor2_644[0]};
-static bool anim_furniturefloor2_644_initialized;
-class FurnitureFloor2_644 : public Active
+static Image* images_furniturefloor2_646_0_0[2];
+static Direction direction_furniturefloor2_646_0_0 = {0, 0, 0, 0, 1, images_furniturefloor2_646_0_0, 2};
+static Image* images_furniturefloor2_646_0_8[1];
+static Direction direction_furniturefloor2_646_0_8 = {8, 50, 50, 0, 1, images_furniturefloor2_646_0_8, 1};
+static Animation anim_furniturefloor2_646_0 = {&direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, NULL, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, &direction_furniturefloor2_646_0_8, NULL, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0, &direction_furniturefloor2_646_0_0};
+static Animation * anim_array_furniturefloor2_646[1] = {&anim_furniturefloor2_646_0};
+static Animations anim_furniturefloor2_646 = {1, &anim_array_furniturefloor2_646[0]};
+static bool anim_furniturefloor2_646_initialized;
+class FurnitureFloor2_646 : public Active
 {
 public:
-    FurnitureFloor2_644(int x, int y) : Active(x, y, FurnitureFloor2_644_type)
+    FurnitureFloor2_646(int x, int y) : Active(x, y, FurnitureFloor2_646_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 2", 17);
 #endif
-        this->animations = &anim_furniturefloor2_644;
-        if (!anim_furniturefloor2_644_initialized) {
-            anim_furniturefloor2_644_initialized = true;
-            images_furniturefloor2_644_0_0[0] = get_internal_image(10541);
-            images_furniturefloor2_644_0_0[1] = get_internal_image(7792);
-            images_furniturefloor2_644_0_8[0] = get_internal_image(3018);
+        this->animations = &anim_furniturefloor2_646;
+        if (!anim_furniturefloor2_646_initialized) {
+            anim_furniturefloor2_646_initialized = true;
+            images_furniturefloor2_646_0_0[0] = get_internal_image(10585);
+            images_furniturefloor2_646_0_0[1] = get_internal_image(7736);
+            images_furniturefloor2_646_0_8[0] = get_internal_image(3010);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -815,33 +1059,33 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor2_644(int x, int y)
+FrameObject * create_furniturefloor2_646(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor2_644(x, y);
+    return new (Active::pool.create()) FurnitureFloor2_646(x, y);
 }
-static Image* images_chips_645_0_0[1];
-static Direction direction_chips_645_0_0 = {0, 50, 50, 0, 1, images_chips_645_0_0, 1};
-static Image* images_chips_645_0_1[1];
-static Direction direction_chips_645_0_1 = {1, 50, 50, 0, 1, images_chips_645_0_1, 1};
-static Animation anim_chips_645_0 = {&direction_chips_645_0_0, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_1, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0, &direction_chips_645_0_0};
-static Animation * anim_array_chips_645[1] = {&anim_chips_645_0};
-static Animations anim_chips_645 = {1, &anim_array_chips_645[0]};
-static bool anim_chips_645_initialized;
-class Chips_645 : public Active
+static Image* images_chips_647_0_0[1];
+static Direction direction_chips_647_0_0 = {0, 50, 50, 0, 1, images_chips_647_0_0, 1};
+static Image* images_chips_647_0_1[1];
+static Direction direction_chips_647_0_1 = {1, 50, 50, 0, 1, images_chips_647_0_1, 1};
+static Animation anim_chips_647_0 = {&direction_chips_647_0_0, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_1, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0, &direction_chips_647_0_0};
+static Animation * anim_array_chips_647[1] = {&anim_chips_647_0};
+static Animations anim_chips_647 = {1, &anim_array_chips_647[0]};
+static bool anim_chips_647_initialized;
+class Chips_647 : public Active
 {
 public:
-    Chips_645(int x, int y) : Active(x, y, Chips_645_type)
+    Chips_647(int x, int y) : Active(x, y, Chips_647_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("chips", 5);
 #endif
         set_visible(false);
-        this->animations = &anim_chips_645;
-        if (!anim_chips_645_initialized) {
-            anim_chips_645_initialized = true;
-            images_chips_645_0_0[0] = get_internal_image(13381);
-            images_chips_645_0_1[0] = get_internal_image(13383);
+        this->animations = &anim_chips_647;
+        if (!anim_chips_647_initialized) {
+            anim_chips_647_initialized = true;
+            images_chips_647_0_0[0] = get_internal_image(13424);
+            images_chips_647_0_1[0] = get_internal_image(13429);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -850,83 +1094,83 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_chips_645(int x, int y)
+FrameObject * create_chips_647(int x, int y)
 {
-    return new (Active::pool.create()) Chips_645(x, y);
+    return new (Active::pool.create()) Chips_647(x, y);
 }
-static Image* images_npccouchcarol_646_0_0[9];
-static Direction direction_npccouchcarol_646_0_0 = {0, 0, 0, 0, -1, images_npccouchcarol_646_0_0, 9};
-static Image* images_npccouchcarol_646_0_1[5];
-static Direction direction_npccouchcarol_646_0_1 = {1, 30, 30, 0, -1, images_npccouchcarol_646_0_1, 5};
-static Image* images_npccouchcarol_646_0_8[2];
-static Direction direction_npccouchcarol_646_0_8 = {8, 50, 50, 0, 1, images_npccouchcarol_646_0_8, 2};
-static Animation anim_npccouchcarol_646_0 = {&direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_1, &direction_npccouchcarol_646_0_1, &direction_npccouchcarol_646_0_1, &direction_npccouchcarol_646_0_1, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, &direction_npccouchcarol_646_0_8, NULL, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0, &direction_npccouchcarol_646_0_0};
-static Image* images_npccouchcarol_646_5_0[2];
-static Direction direction_npccouchcarol_646_5_0 = {0, 12, 12, 0, -1, images_npccouchcarol_646_5_0, 2};
-static Animation anim_npccouchcarol_646_5 = {&direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, NULL, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0, &direction_npccouchcarol_646_5_0};
-static Image* images_npccouchcarol_646_7_0[9];
-static Direction direction_npccouchcarol_646_7_0 = {0, 16, 16, 0, 1, images_npccouchcarol_646_7_0, 9};
-static Animation anim_npccouchcarol_646_7 = {&direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, NULL, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0, &direction_npccouchcarol_646_7_0};
-static Image* images_npccouchcarol_646_8_0[8];
-static Direction direction_npccouchcarol_646_8_0 = {0, 9, 9, 0, -1, images_npccouchcarol_646_8_0, 8};
-static Animation anim_npccouchcarol_646_8 = {&direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, NULL, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0, &direction_npccouchcarol_646_8_0};
-static Image* images_npccouchcarol_646_9_0[3];
-static Direction direction_npccouchcarol_646_9_0 = {0, 5, 5, 0, 1, images_npccouchcarol_646_9_0, 3};
-static Animation anim_npccouchcarol_646_9 = {&direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, NULL, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0, &direction_npccouchcarol_646_9_0};
-static Animation * anim_array_npccouchcarol_646[10] = {&anim_npccouchcarol_646_0, NULL, NULL, NULL, NULL, &anim_npccouchcarol_646_5, NULL, &anim_npccouchcarol_646_7, &anim_npccouchcarol_646_8, &anim_npccouchcarol_646_9};
-static Animations anim_npccouchcarol_646 = {10, &anim_array_npccouchcarol_646[0]};
-static bool anim_npccouchcarol_646_initialized;
-class NPCCouchCarol_646 : public Active
+static Image* images_npccouchcarol_648_0_0[9];
+static Direction direction_npccouchcarol_648_0_0 = {0, 0, 0, 0, -1, images_npccouchcarol_648_0_0, 9};
+static Image* images_npccouchcarol_648_0_1[5];
+static Direction direction_npccouchcarol_648_0_1 = {1, 30, 30, 0, -1, images_npccouchcarol_648_0_1, 5};
+static Image* images_npccouchcarol_648_0_8[2];
+static Direction direction_npccouchcarol_648_0_8 = {8, 50, 50, 0, 1, images_npccouchcarol_648_0_8, 2};
+static Animation anim_npccouchcarol_648_0 = {&direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_1, &direction_npccouchcarol_648_0_1, &direction_npccouchcarol_648_0_1, &direction_npccouchcarol_648_0_1, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, &direction_npccouchcarol_648_0_8, NULL, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0, &direction_npccouchcarol_648_0_0};
+static Image* images_npccouchcarol_648_5_0[2];
+static Direction direction_npccouchcarol_648_5_0 = {0, 12, 12, 0, -1, images_npccouchcarol_648_5_0, 2};
+static Animation anim_npccouchcarol_648_5 = {&direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, NULL, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0, &direction_npccouchcarol_648_5_0};
+static Image* images_npccouchcarol_648_7_0[9];
+static Direction direction_npccouchcarol_648_7_0 = {0, 16, 16, 0, 1, images_npccouchcarol_648_7_0, 9};
+static Animation anim_npccouchcarol_648_7 = {&direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, NULL, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0, &direction_npccouchcarol_648_7_0};
+static Image* images_npccouchcarol_648_8_0[8];
+static Direction direction_npccouchcarol_648_8_0 = {0, 9, 9, 0, -1, images_npccouchcarol_648_8_0, 8};
+static Animation anim_npccouchcarol_648_8 = {&direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, NULL, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0, &direction_npccouchcarol_648_8_0};
+static Image* images_npccouchcarol_648_9_0[3];
+static Direction direction_npccouchcarol_648_9_0 = {0, 5, 5, 0, 1, images_npccouchcarol_648_9_0, 3};
+static Animation anim_npccouchcarol_648_9 = {&direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, NULL, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0, &direction_npccouchcarol_648_9_0};
+static Animation * anim_array_npccouchcarol_648[10] = {&anim_npccouchcarol_648_0, NULL, NULL, NULL, NULL, &anim_npccouchcarol_648_5, NULL, &anim_npccouchcarol_648_7, &anim_npccouchcarol_648_8, &anim_npccouchcarol_648_9};
+static Animations anim_npccouchcarol_648 = {10, &anim_array_npccouchcarol_648[0]};
+static bool anim_npccouchcarol_648_initialized;
+class NPCCouchCarol_648 : public Active
 {
 public:
-    NPCCouchCarol_646(int x, int y) : Active(x, y, NPCCouchCarol_646_type)
+    NPCCouchCarol_648(int x, int y) : Active(x, y, NPCCouchCarol_648_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("NPC_CouchCarol", 14);
 #endif
         set_visible(false);
-        this->animations = &anim_npccouchcarol_646;
-        if (!anim_npccouchcarol_646_initialized) {
-            anim_npccouchcarol_646_initialized = true;
-            images_npccouchcarol_646_0_0[0] = get_internal_image(5124);
-            images_npccouchcarol_646_0_0[1] = get_internal_image(13248);
-            images_npccouchcarol_646_0_0[2] = get_internal_image(13263);
-            images_npccouchcarol_646_0_0[3] = get_internal_image(11607);
-            images_npccouchcarol_646_0_0[4] = get_internal_image(13267);
-            images_npccouchcarol_646_0_0[5] = get_internal_image(13269);
-            images_npccouchcarol_646_0_0[6] = get_internal_image(13266);
-            images_npccouchcarol_646_0_0[7] = get_internal_image(13275);
-            images_npccouchcarol_646_0_0[8] = get_internal_image(13281);
-            images_npccouchcarol_646_0_1[0] = get_internal_image(11607);
-            images_npccouchcarol_646_0_1[1] = get_internal_image(11561);
-            images_npccouchcarol_646_0_1[2] = get_internal_image(11604);
-            images_npccouchcarol_646_0_1[3] = get_internal_image(6280);
-            images_npccouchcarol_646_0_1[4] = get_internal_image(11605);
-            images_npccouchcarol_646_0_8[0] = get_internal_image(5124);
-            images_npccouchcarol_646_0_8[1] = get_internal_image(4178);
-            images_npccouchcarol_646_5_0[0] = get_internal_image(13334);
-            images_npccouchcarol_646_5_0[1] = get_internal_image(13276);
-            images_npccouchcarol_646_7_0[0] = get_internal_image(5124);
-            images_npccouchcarol_646_7_0[1] = get_internal_image(11907);
-            images_npccouchcarol_646_7_0[2] = get_internal_image(11580);
-            images_npccouchcarol_646_7_0[3] = get_internal_image(11902);
-            images_npccouchcarol_646_7_0[4] = get_internal_image(13246);
-            images_npccouchcarol_646_7_0[5] = get_internal_image(13247);
-            images_npccouchcarol_646_7_0[6] = get_internal_image(13249);
-            images_npccouchcarol_646_7_0[7] = get_internal_image(13250);
-            images_npccouchcarol_646_7_0[8] = get_internal_image(13251);
-            images_npccouchcarol_646_8_0[0] = get_internal_image(14577);
-            images_npccouchcarol_646_8_0[1] = get_internal_image(14577);
-            images_npccouchcarol_646_8_0[2] = get_internal_image(14581);
-            images_npccouchcarol_646_8_0[3] = get_internal_image(14579);
-            images_npccouchcarol_646_8_0[4] = get_internal_image(14578);
-            images_npccouchcarol_646_8_0[5] = get_internal_image(14578);
-            images_npccouchcarol_646_8_0[6] = get_internal_image(14579);
-            images_npccouchcarol_646_8_0[7] = get_internal_image(14581);
-            images_npccouchcarol_646_9_0[0] = get_internal_image(14573);
-            images_npccouchcarol_646_9_0[1] = get_internal_image(14575);
-            images_npccouchcarol_646_9_0[2] = get_internal_image(14576);
+        this->animations = &anim_npccouchcarol_648;
+        if (!anim_npccouchcarol_648_initialized) {
+            anim_npccouchcarol_648_initialized = true;
+            images_npccouchcarol_648_0_0[0] = get_internal_image(5124);
+            images_npccouchcarol_648_0_0[1] = get_internal_image(13266);
+            images_npccouchcarol_648_0_0[2] = get_internal_image(13281);
+            images_npccouchcarol_648_0_0[3] = get_internal_image(11637);
+            images_npccouchcarol_648_0_0[4] = get_internal_image(13285);
+            images_npccouchcarol_648_0_0[5] = get_internal_image(13287);
+            images_npccouchcarol_648_0_0[6] = get_internal_image(13284);
+            images_npccouchcarol_648_0_0[7] = get_internal_image(13293);
+            images_npccouchcarol_648_0_0[8] = get_internal_image(13299);
+            images_npccouchcarol_648_0_1[0] = get_internal_image(11637);
+            images_npccouchcarol_648_0_1[1] = get_internal_image(11591);
+            images_npccouchcarol_648_0_1[2] = get_internal_image(11634);
+            images_npccouchcarol_648_0_1[3] = get_internal_image(6269);
+            images_npccouchcarol_648_0_1[4] = get_internal_image(11635);
+            images_npccouchcarol_648_0_8[0] = get_internal_image(5124);
+            images_npccouchcarol_648_0_8[1] = get_internal_image(4175);
+            images_npccouchcarol_648_5_0[0] = get_internal_image(13357);
+            images_npccouchcarol_648_5_0[1] = get_internal_image(13294);
+            images_npccouchcarol_648_7_0[0] = get_internal_image(5124);
+            images_npccouchcarol_648_7_0[1] = get_internal_image(11937);
+            images_npccouchcarol_648_7_0[2] = get_internal_image(11610);
+            images_npccouchcarol_648_7_0[3] = get_internal_image(11932);
+            images_npccouchcarol_648_7_0[4] = get_internal_image(13264);
+            images_npccouchcarol_648_7_0[5] = get_internal_image(13265);
+            images_npccouchcarol_648_7_0[6] = get_internal_image(13267);
+            images_npccouchcarol_648_7_0[7] = get_internal_image(13268);
+            images_npccouchcarol_648_7_0[8] = get_internal_image(13269);
+            images_npccouchcarol_648_8_0[0] = get_internal_image(14643);
+            images_npccouchcarol_648_8_0[1] = get_internal_image(14643);
+            images_npccouchcarol_648_8_0[2] = get_internal_image(14647);
+            images_npccouchcarol_648_8_0[3] = get_internal_image(14645);
+            images_npccouchcarol_648_8_0[4] = get_internal_image(14644);
+            images_npccouchcarol_648_8_0[5] = get_internal_image(14644);
+            images_npccouchcarol_648_8_0[6] = get_internal_image(14645);
+            images_npccouchcarol_648_8_0[7] = get_internal_image(14647);
+            images_npccouchcarol_648_9_0[0] = get_internal_image(14639);
+            images_npccouchcarol_648_9_0[1] = get_internal_image(14641);
+            images_npccouchcarol_648_9_0[2] = get_internal_image(14642);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -935,29 +1179,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_npccouchcarol_646(int x, int y)
+FrameObject * create_npccouchcarol_648(int x, int y)
 {
-    return new (Active::pool.create()) NPCCouchCarol_646(x, y);
+    return new (Active::pool.create()) NPCCouchCarol_648(x, y);
 }
-static Image* images_tentplatform_647_0_0[1];
-static Direction direction_tentplatform_647_0_0 = {0, 50, 50, 0, 1, images_tentplatform_647_0_0, 1};
-static Animation anim_tentplatform_647_0 = {&direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, NULL, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0, &direction_tentplatform_647_0_0};
-static Animation * anim_array_tentplatform_647[1] = {&anim_tentplatform_647_0};
-static Animations anim_tentplatform_647 = {1, &anim_array_tentplatform_647[0]};
-static bool anim_tentplatform_647_initialized;
-class TentPlatform_647 : public Active
+static Image* images_tentplatform_649_0_0[1];
+static Direction direction_tentplatform_649_0_0 = {0, 50, 50, 0, 1, images_tentplatform_649_0_0, 1};
+static Animation anim_tentplatform_649_0 = {&direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, NULL, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0, &direction_tentplatform_649_0_0};
+static Animation * anim_array_tentplatform_649[1] = {&anim_tentplatform_649_0};
+static Animations anim_tentplatform_649 = {1, &anim_array_tentplatform_649[0]};
+static bool anim_tentplatform_649_initialized;
+class TentPlatform_649 : public Active
 {
 public:
-    TentPlatform_647(int x, int y) : Active(x, y, TentPlatform_647_type)
+    TentPlatform_649(int x, int y) : Active(x, y, TentPlatform_649_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TentPlatform", 12);
 #endif
-        this->animations = &anim_tentplatform_647;
-        if (!anim_tentplatform_647_initialized) {
-            anim_tentplatform_647_initialized = true;
-            images_tentplatform_647_0_0[0] = get_internal_image(7293);
+        this->animations = &anim_tentplatform_649;
+        if (!anim_tentplatform_649_initialized) {
+            anim_tentplatform_649_initialized = true;
+            images_tentplatform_649_0_0[0] = get_internal_image(7279);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -966,29 +1210,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_tentplatform_647(int x, int y)
+FrameObject * create_tentplatform_649(int x, int y)
 {
-    return new (Active::pool.create()) TentPlatform_647(x, y);
+    return new (Active::pool.create()) TentPlatform_649(x, y);
 }
-static Image* images_furniturephone_648_0_0[1];
-static Direction direction_furniturephone_648_0_0 = {0, 0, 0, 0, 1, images_furniturephone_648_0_0, 1};
-static Animation anim_furniturephone_648_0 = {&direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, NULL, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0, &direction_furniturephone_648_0_0};
-static Animation * anim_array_furniturephone_648[1] = {&anim_furniturephone_648_0};
-static Animations anim_furniturephone_648 = {1, &anim_array_furniturephone_648[0]};
-static bool anim_furniturephone_648_initialized;
-class FurniturePhone_648 : public Active
+static Image* images_furniturephone_650_0_0[1];
+static Direction direction_furniturephone_650_0_0 = {0, 0, 0, 0, 1, images_furniturephone_650_0_0, 1};
+static Animation anim_furniturephone_650_0 = {&direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, NULL, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0, &direction_furniturephone_650_0_0};
+static Animation * anim_array_furniturephone_650[1] = {&anim_furniturephone_650_0};
+static Animations anim_furniturephone_650 = {1, &anim_array_furniturephone_650[0]};
+static bool anim_furniturephone_650_initialized;
+class FurniturePhone_650 : public Active
 {
 public:
-    FurniturePhone_648(int x, int y) : Active(x, y, FurniturePhone_648_type)
+    FurniturePhone_650(int x, int y) : Active(x, y, FurniturePhone_650_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Phone", 15);
 #endif
-        this->animations = &anim_furniturephone_648;
-        if (!anim_furniturephone_648_initialized) {
-            anim_furniturephone_648_initialized = true;
-            images_furniturephone_648_0_0[0] = get_internal_image(14081);
+        this->animations = &anim_furniturephone_650;
+        if (!anim_furniturephone_650_initialized) {
+            anim_furniturephone_650_initialized = true;
+            images_furniturephone_650_0_0[0] = get_internal_image(14147);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -997,30 +1241,30 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturephone_648(int x, int y)
+FrameObject * create_furniturephone_650(int x, int y)
 {
-    return new (Active::pool.create()) FurniturePhone_648(x, y);
+    return new (Active::pool.create()) FurniturePhone_650(x, y);
 }
-static Image* images_torquerocket_649_0_0[1];
-static Direction direction_torquerocket_649_0_0 = {0, 50, 50, 0, 1, images_torquerocket_649_0_0, 1};
-static Animation anim_torquerocket_649_0 = {&direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, NULL, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0, &direction_torquerocket_649_0_0};
-static Animation * anim_array_torquerocket_649[1] = {&anim_torquerocket_649_0};
-static Animations anim_torquerocket_649 = {1, &anim_array_torquerocket_649[0]};
-static bool anim_torquerocket_649_initialized;
-class TorqueRocket_649 : public Active
+static Image* images_torquerocket_651_0_0[1];
+static Direction direction_torquerocket_651_0_0 = {0, 50, 50, 0, 1, images_torquerocket_651_0_0, 1};
+static Animation anim_torquerocket_651_0 = {&direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, NULL, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0, &direction_torquerocket_651_0_0};
+static Animation * anim_array_torquerocket_651[1] = {&anim_torquerocket_651_0};
+static Animations anim_torquerocket_651 = {1, &anim_array_torquerocket_651[0]};
+static bool anim_torquerocket_651_initialized;
+class TorqueRocket_651 : public Active
 {
 public:
-    TorqueRocket_649(int x, int y) : Active(x, y, TorqueRocket_649_type)
+    TorqueRocket_651(int x, int y) : Active(x, y, TorqueRocket_651_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TorqueRocket", 12);
 #endif
         set_visible(false);
-        this->animations = &anim_torquerocket_649;
-        if (!anim_torquerocket_649_initialized) {
-            anim_torquerocket_649_initialized = true;
-            images_torquerocket_649_0_0[0] = get_internal_image(2949);
+        this->animations = &anim_torquerocket_651;
+        if (!anim_torquerocket_651_initialized) {
+            anim_torquerocket_651_initialized = true;
+            images_torquerocket_651_0_0[0] = get_internal_image(2940);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1029,32 +1273,32 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_torquerocket_649(int x, int y)
+FrameObject * create_torquerocket_651(int x, int y)
 {
-    return new (Active::pool.create()) TorqueRocket_649(x, y);
+    return new (Active::pool.create()) TorqueRocket_651(x, y);
 }
-static Image* images_gongshield_650_0_0[1];
-static Direction direction_gongshield_650_0_0 = {0, 50, 50, 0, 1, images_gongshield_650_0_0, 1};
-static Image* images_gongshield_650_0_16[1];
-static Direction direction_gongshield_650_0_16 = {16, 50, 50, 0, 1, images_gongshield_650_0_16, 1};
-static Animation anim_gongshield_650_0 = {&direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, NULL, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, &direction_gongshield_650_0_16, NULL, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0, &direction_gongshield_650_0_0};
-static Animation * anim_array_gongshield_650[1] = {&anim_gongshield_650_0};
-static Animations anim_gongshield_650 = {1, &anim_array_gongshield_650[0]};
-static bool anim_gongshield_650_initialized;
-class GongShield_650 : public Active
+static Image* images_gongshield_652_0_0[1];
+static Direction direction_gongshield_652_0_0 = {0, 50, 50, 0, 1, images_gongshield_652_0_0, 1};
+static Image* images_gongshield_652_0_16[1];
+static Direction direction_gongshield_652_0_16 = {16, 50, 50, 0, 1, images_gongshield_652_0_16, 1};
+static Animation anim_gongshield_652_0 = {&direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, NULL, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, &direction_gongshield_652_0_16, NULL, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0, &direction_gongshield_652_0_0};
+static Animation * anim_array_gongshield_652[1] = {&anim_gongshield_652_0};
+static Animations anim_gongshield_652 = {1, &anim_array_gongshield_652[0]};
+static bool anim_gongshield_652_initialized;
+class GongShield_652 : public Active
 {
 public:
-    GongShield_650(int x, int y) : Active(x, y, GongShield_650_type)
+    GongShield_652(int x, int y) : Active(x, y, GongShield_652_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("GongShield", 10);
 #endif
-        this->animations = &anim_gongshield_650;
-        if (!anim_gongshield_650_initialized) {
-            anim_gongshield_650_initialized = true;
-            images_gongshield_650_0_0[0] = get_internal_image(6847);
-            images_gongshield_650_0_16[0] = get_internal_image(5428);
+        this->animations = &anim_gongshield_652;
+        if (!anim_gongshield_652_initialized) {
+            anim_gongshield_652_initialized = true;
+            images_gongshield_652_0_0[0] = get_internal_image(6836);
+            images_gongshield_652_0_16[0] = get_internal_image(5424);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1063,124 +1307,124 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_gongshield_650(int x, int y)
+FrameObject * create_gongshield_652(int x, int y)
 {
-    return new (Active::pool.create()) GongShield_650(x, y);
+    return new (Active::pool.create()) GongShield_652(x, y);
 }
-static Image* images_npcgong_651_0_0[1];
-static Direction direction_npcgong_651_0_0 = {0, 50, 50, 0, 1, images_npcgong_651_0_0, 1};
-static Image* images_npcgong_651_0_16[1];
-static Direction direction_npcgong_651_0_16 = {16, 50, 50, 0, 1, images_npcgong_651_0_16, 1};
-static Animation anim_npcgong_651_0 = {&direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, NULL, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, &direction_npcgong_651_0_16, NULL, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0, &direction_npcgong_651_0_0};
-static Image* images_npcgong_651_1_0[8];
-static Direction direction_npcgong_651_1_0 = {0, 20, 20, 0, -1, images_npcgong_651_1_0, 8};
-static Image* images_npcgong_651_1_16[8];
-static Direction direction_npcgong_651_1_16 = {16, 20, 20, 0, -1, images_npcgong_651_1_16, 8};
-static Animation anim_npcgong_651_1 = {&direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, NULL, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, &direction_npcgong_651_1_16, NULL, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0, &direction_npcgong_651_1_0};
-static Image* images_npcgong_651_5_0[30];
-static Direction direction_npcgong_651_5_0 = {0, 50, 50, 0, 1, images_npcgong_651_5_0, 30};
-static Image* images_npcgong_651_5_1[1];
-static Direction direction_npcgong_651_5_1 = {1, 50, 50, 0, -1, images_npcgong_651_5_1, 1};
-static Image* images_npcgong_651_5_16[30];
-static Direction direction_npcgong_651_5_16 = {16, 50, 50, 0, 1, images_npcgong_651_5_16, 30};
-static Image* images_npcgong_651_5_17[1];
-static Direction direction_npcgong_651_5_17 = {17, 50, 50, 0, 1, images_npcgong_651_5_17, 1};
-static Animation anim_npcgong_651_5 = {&direction_npcgong_651_5_0, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_1, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_16, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_17, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0, &direction_npcgong_651_5_0};
-static Animation * anim_array_npcgong_651[6] = {&anim_npcgong_651_0, &anim_npcgong_651_1, NULL, NULL, NULL, &anim_npcgong_651_5};
-static Animations anim_npcgong_651 = {6, &anim_array_npcgong_651[0]};
-static bool anim_npcgong_651_initialized;
-class NPCGong_651 : public Active
+static Image* images_npcgong_653_0_0[1];
+static Direction direction_npcgong_653_0_0 = {0, 50, 50, 0, 1, images_npcgong_653_0_0, 1};
+static Image* images_npcgong_653_0_16[1];
+static Direction direction_npcgong_653_0_16 = {16, 50, 50, 0, 1, images_npcgong_653_0_16, 1};
+static Animation anim_npcgong_653_0 = {&direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, NULL, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, &direction_npcgong_653_0_16, NULL, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0, &direction_npcgong_653_0_0};
+static Image* images_npcgong_653_1_0[8];
+static Direction direction_npcgong_653_1_0 = {0, 20, 20, 0, -1, images_npcgong_653_1_0, 8};
+static Image* images_npcgong_653_1_16[8];
+static Direction direction_npcgong_653_1_16 = {16, 20, 20, 0, -1, images_npcgong_653_1_16, 8};
+static Animation anim_npcgong_653_1 = {&direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, NULL, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, &direction_npcgong_653_1_16, NULL, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0, &direction_npcgong_653_1_0};
+static Image* images_npcgong_653_5_0[30];
+static Direction direction_npcgong_653_5_0 = {0, 50, 50, 0, 1, images_npcgong_653_5_0, 30};
+static Image* images_npcgong_653_5_1[1];
+static Direction direction_npcgong_653_5_1 = {1, 50, 50, 0, -1, images_npcgong_653_5_1, 1};
+static Image* images_npcgong_653_5_16[30];
+static Direction direction_npcgong_653_5_16 = {16, 50, 50, 0, 1, images_npcgong_653_5_16, 30};
+static Image* images_npcgong_653_5_17[1];
+static Direction direction_npcgong_653_5_17 = {17, 50, 50, 0, 1, images_npcgong_653_5_17, 1};
+static Animation anim_npcgong_653_5 = {&direction_npcgong_653_5_0, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_1, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_16, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_17, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0, &direction_npcgong_653_5_0};
+static Animation * anim_array_npcgong_653[6] = {&anim_npcgong_653_0, &anim_npcgong_653_1, NULL, NULL, NULL, &anim_npcgong_653_5};
+static Animations anim_npcgong_653 = {6, &anim_array_npcgong_653[0]};
+static bool anim_npcgong_653_initialized;
+class NPCGong_653 : public Active
 {
 public:
-    NPCGong_651(int x, int y) : Active(x, y, NPCGong_651_type)
+    NPCGong_653(int x, int y) : Active(x, y, NPCGong_653_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("NPC_Gong", 8);
 #endif
-        this->animations = &anim_npcgong_651;
-        if (!anim_npcgong_651_initialized) {
-            anim_npcgong_651_initialized = true;
-            images_npcgong_651_0_0[0] = get_internal_image(7777);
-            images_npcgong_651_0_16[0] = get_internal_image(14348);
-            images_npcgong_651_1_0[0] = get_internal_image(11905);
-            images_npcgong_651_1_0[1] = get_internal_image(11951);
-            images_npcgong_651_1_0[2] = get_internal_image(11952);
-            images_npcgong_651_1_0[3] = get_internal_image(13320);
-            images_npcgong_651_1_0[4] = get_internal_image(14830);
-            images_npcgong_651_1_0[5] = get_internal_image(14831);
-            images_npcgong_651_1_0[6] = get_internal_image(14832);
-            images_npcgong_651_1_0[7] = get_internal_image(14833);
-            images_npcgong_651_1_16[0] = get_internal_image(14834);
-            images_npcgong_651_1_16[1] = get_internal_image(14838);
-            images_npcgong_651_1_16[2] = get_internal_image(14839);
-            images_npcgong_651_1_16[3] = get_internal_image(14840);
-            images_npcgong_651_1_16[4] = get_internal_image(14923);
-            images_npcgong_651_1_16[5] = get_internal_image(14930);
-            images_npcgong_651_1_16[6] = get_internal_image(15029);
-            images_npcgong_651_1_16[7] = get_internal_image(15030);
-            images_npcgong_651_5_0[0] = get_internal_image(7777);
-            images_npcgong_651_5_0[1] = get_internal_image(13949);
-            images_npcgong_651_5_0[2] = get_internal_image(13950);
-            images_npcgong_651_5_0[3] = get_internal_image(13322);
-            images_npcgong_651_5_0[4] = get_internal_image(13321);
-            images_npcgong_651_5_0[5] = get_internal_image(13323);
-            images_npcgong_651_5_0[6] = get_internal_image(13329);
-            images_npcgong_651_5_0[7] = get_internal_image(13327);
-            images_npcgong_651_5_0[8] = get_internal_image(13194);
-            images_npcgong_651_5_0[9] = get_internal_image(13951);
-            images_npcgong_651_5_0[10] = get_internal_image(13998);
-            images_npcgong_651_5_0[11] = get_internal_image(13993);
-            images_npcgong_651_5_0[12] = get_internal_image(14001);
-            images_npcgong_651_5_0[13] = get_internal_image(14017);
-            images_npcgong_651_5_0[14] = get_internal_image(14343);
-            images_npcgong_651_5_0[15] = get_internal_image(14018);
-            images_npcgong_651_5_0[16] = get_internal_image(14085);
-            images_npcgong_651_5_0[17] = get_internal_image(14086);
-            images_npcgong_651_5_0[18] = get_internal_image(14087);
-            images_npcgong_651_5_0[19] = get_internal_image(14088);
-            images_npcgong_651_5_0[20] = get_internal_image(14089);
-            images_npcgong_651_5_0[21] = get_internal_image(14090);
-            images_npcgong_651_5_0[22] = get_internal_image(14091);
-            images_npcgong_651_5_0[23] = get_internal_image(14092);
-            images_npcgong_651_5_0[24] = get_internal_image(14093);
-            images_npcgong_651_5_0[25] = get_internal_image(14094);
-            images_npcgong_651_5_0[26] = get_internal_image(14097);
-            images_npcgong_651_5_0[27] = get_internal_image(14344);
-            images_npcgong_651_5_0[28] = get_internal_image(14346);
-            images_npcgong_651_5_0[29] = get_internal_image(14345);
-            images_npcgong_651_5_1[0] = get_internal_image(13985);
-            images_npcgong_651_5_16[0] = get_internal_image(14348);
-            images_npcgong_651_5_16[1] = get_internal_image(11732);
-            images_npcgong_651_5_16[2] = get_internal_image(11903);
-            images_npcgong_651_5_16[3] = get_internal_image(13328);
-            images_npcgong_651_5_16[4] = get_internal_image(13330);
-            images_npcgong_651_5_16[5] = get_internal_image(13331);
-            images_npcgong_651_5_16[6] = get_internal_image(13332);
-            images_npcgong_651_5_16[7] = get_internal_image(13333);
-            images_npcgong_651_5_16[8] = get_internal_image(13947);
-            images_npcgong_651_5_16[9] = get_internal_image(13702);
-            images_npcgong_651_5_16[10] = get_internal_image(14350);
-            images_npcgong_651_5_16[11] = get_internal_image(14390);
-            images_npcgong_651_5_16[12] = get_internal_image(14391);
-            images_npcgong_651_5_16[13] = get_internal_image(14534);
-            images_npcgong_651_5_16[14] = get_internal_image(14545);
-            images_npcgong_651_5_16[15] = get_internal_image(14546);
-            images_npcgong_651_5_16[16] = get_internal_image(14547);
-            images_npcgong_651_5_16[17] = get_internal_image(14548);
-            images_npcgong_651_5_16[18] = get_internal_image(14549);
-            images_npcgong_651_5_16[19] = get_internal_image(14550);
-            images_npcgong_651_5_16[20] = get_internal_image(14766);
-            images_npcgong_651_5_16[21] = get_internal_image(14791);
-            images_npcgong_651_5_16[22] = get_internal_image(14809);
-            images_npcgong_651_5_16[23] = get_internal_image(14823);
-            images_npcgong_651_5_16[24] = get_internal_image(14824);
-            images_npcgong_651_5_16[25] = get_internal_image(14825);
-            images_npcgong_651_5_16[26] = get_internal_image(14826);
-            images_npcgong_651_5_16[27] = get_internal_image(14827);
-            images_npcgong_651_5_16[28] = get_internal_image(14828);
-            images_npcgong_651_5_16[29] = get_internal_image(14829);
-            images_npcgong_651_5_17[0] = get_internal_image(14347);
+        this->animations = &anim_npcgong_653;
+        if (!anim_npcgong_653_initialized) {
+            anim_npcgong_653_initialized = true;
+            images_npcgong_653_0_0[0] = get_internal_image(7721);
+            images_npcgong_653_0_16[0] = get_internal_image(14414);
+            images_npcgong_653_1_0[0] = get_internal_image(11935);
+            images_npcgong_653_1_0[1] = get_internal_image(11981);
+            images_npcgong_653_1_0[2] = get_internal_image(11982);
+            images_npcgong_653_1_0[3] = get_internal_image(13342);
+            images_npcgong_653_1_0[4] = get_internal_image(14886);
+            images_npcgong_653_1_0[5] = get_internal_image(14887);
+            images_npcgong_653_1_0[6] = get_internal_image(14888);
+            images_npcgong_653_1_0[7] = get_internal_image(14889);
+            images_npcgong_653_1_16[0] = get_internal_image(14890);
+            images_npcgong_653_1_16[1] = get_internal_image(14894);
+            images_npcgong_653_1_16[2] = get_internal_image(14895);
+            images_npcgong_653_1_16[3] = get_internal_image(14896);
+            images_npcgong_653_1_16[4] = get_internal_image(14979);
+            images_npcgong_653_1_16[5] = get_internal_image(14986);
+            images_npcgong_653_1_16[6] = get_internal_image(15085);
+            images_npcgong_653_1_16[7] = get_internal_image(15086);
+            images_npcgong_653_5_0[0] = get_internal_image(7721);
+            images_npcgong_653_5_0[1] = get_internal_image(14009);
+            images_npcgong_653_5_0[2] = get_internal_image(14010);
+            images_npcgong_653_5_0[3] = get_internal_image(13345);
+            images_npcgong_653_5_0[4] = get_internal_image(13344);
+            images_npcgong_653_5_0[5] = get_internal_image(13346);
+            images_npcgong_653_5_0[6] = get_internal_image(13352);
+            images_npcgong_653_5_0[7] = get_internal_image(13350);
+            images_npcgong_653_5_0[8] = get_internal_image(13212);
+            images_npcgong_653_5_0[9] = get_internal_image(14014);
+            images_npcgong_653_5_0[10] = get_internal_image(14064);
+            images_npcgong_653_5_0[11] = get_internal_image(14059);
+            images_npcgong_653_5_0[12] = get_internal_image(14067);
+            images_npcgong_653_5_0[13] = get_internal_image(14083);
+            images_npcgong_653_5_0[14] = get_internal_image(14409);
+            images_npcgong_653_5_0[15] = get_internal_image(14084);
+            images_npcgong_653_5_0[16] = get_internal_image(14151);
+            images_npcgong_653_5_0[17] = get_internal_image(14152);
+            images_npcgong_653_5_0[18] = get_internal_image(14153);
+            images_npcgong_653_5_0[19] = get_internal_image(14154);
+            images_npcgong_653_5_0[20] = get_internal_image(14155);
+            images_npcgong_653_5_0[21] = get_internal_image(14156);
+            images_npcgong_653_5_0[22] = get_internal_image(14157);
+            images_npcgong_653_5_0[23] = get_internal_image(14158);
+            images_npcgong_653_5_0[24] = get_internal_image(14159);
+            images_npcgong_653_5_0[25] = get_internal_image(14160);
+            images_npcgong_653_5_0[26] = get_internal_image(14163);
+            images_npcgong_653_5_0[27] = get_internal_image(14410);
+            images_npcgong_653_5_0[28] = get_internal_image(14412);
+            images_npcgong_653_5_0[29] = get_internal_image(14411);
+            images_npcgong_653_5_1[0] = get_internal_image(14051);
+            images_npcgong_653_5_16[0] = get_internal_image(14414);
+            images_npcgong_653_5_16[1] = get_internal_image(11762);
+            images_npcgong_653_5_16[2] = get_internal_image(11933);
+            images_npcgong_653_5_16[3] = get_internal_image(13351);
+            images_npcgong_653_5_16[4] = get_internal_image(13353);
+            images_npcgong_653_5_16[5] = get_internal_image(13354);
+            images_npcgong_653_5_16[6] = get_internal_image(13355);
+            images_npcgong_653_5_16[7] = get_internal_image(13356);
+            images_npcgong_653_5_16[8] = get_internal_image(14007);
+            images_npcgong_653_5_16[9] = get_internal_image(13760);
+            images_npcgong_653_5_16[10] = get_internal_image(14416);
+            images_npcgong_653_5_16[11] = get_internal_image(14456);
+            images_npcgong_653_5_16[12] = get_internal_image(14457);
+            images_npcgong_653_5_16[13] = get_internal_image(14600);
+            images_npcgong_653_5_16[14] = get_internal_image(14611);
+            images_npcgong_653_5_16[15] = get_internal_image(14612);
+            images_npcgong_653_5_16[16] = get_internal_image(14613);
+            images_npcgong_653_5_16[17] = get_internal_image(14614);
+            images_npcgong_653_5_16[18] = get_internal_image(14615);
+            images_npcgong_653_5_16[19] = get_internal_image(14616);
+            images_npcgong_653_5_16[20] = get_internal_image(14822);
+            images_npcgong_653_5_16[21] = get_internal_image(14847);
+            images_npcgong_653_5_16[22] = get_internal_image(14865);
+            images_npcgong_653_5_16[23] = get_internal_image(14879);
+            images_npcgong_653_5_16[24] = get_internal_image(14880);
+            images_npcgong_653_5_16[25] = get_internal_image(14881);
+            images_npcgong_653_5_16[26] = get_internal_image(14882);
+            images_npcgong_653_5_16[27] = get_internal_image(14883);
+            images_npcgong_653_5_16[28] = get_internal_image(14884);
+            images_npcgong_653_5_16[29] = get_internal_image(14885);
+            images_npcgong_653_5_17[0] = get_internal_image(14413);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1189,14 +1433,47 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_npcgong_651(int x, int y)
+FrameObject * create_npcgong_653(int x, int y)
 {
-    return new (Active::pool.create()) NPCGong_651(x, y);
+    return new (Active::pool.create()) NPCGong_653(x, y);
 }
-class HouseWallrightFront_652 : public Backdrop
+static Image* images_npctransformbubble_654_0_0[1];
+static Direction direction_npctransformbubble_654_0_0 = {0, 50, 50, 0, 1, images_npctransformbubble_654_0_0, 1};
+static Animation anim_npctransformbubble_654_0 = {&direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, NULL, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0, &direction_npctransformbubble_654_0_0};
+static Animation * anim_array_npctransformbubble_654[1] = {&anim_npctransformbubble_654_0};
+static Animations anim_npctransformbubble_654 = {1, &anim_array_npctransformbubble_654[0]};
+static bool anim_npctransformbubble_654_initialized;
+class NPCTransformBubble_654 : public Active
 {
 public:
-    HouseWallrightFront_652(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    NPCTransformBubble_654(int x, int y) : Active(x, y, NPCTransformBubble_654_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("NPC_TransformBubble", 19);
+#endif
+        this->animations = &anim_npctransformbubble_654;
+        if (!anim_npctransformbubble_654_initialized) {
+            anim_npctransformbubble_654_initialized = true;
+            images_npctransformbubble_654_0_0[0] = get_internal_image(6315);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+        alterables->values.set(1, 240);
+        alterables->values.set(2, 10);
+    }
+};
+FrameObject * create_npctransformbubble_654(int x, int y)
+{
+    return new (Active::pool.create()) NPCTransformBubble_654(x, y);
+}
+class HouseWallrightFront_655 : public Backdrop
+{
+public:
+    HouseWallrightFront_655(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("House_Wallright front", 21);
@@ -1206,19 +1483,19 @@ public:
 #ifdef BACK_ID_HOUSE_WALLRIGHT_FRONT
         manager.frame->back_instances[BACK_ID_HOUSE_WALLRIGHT_FRONT].push_back(this);
 #endif
-        image = get_internal_image(14429);
+        image = get_internal_image(14495);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_housewallrightfront_652(int x, int y)
+FrameObject * create_housewallrightfront_655(int x, int y)
 {
-    return new (Backdrop::pool.create()) HouseWallrightFront_652(x, y);
+    return new (Backdrop::pool.create()) HouseWallrightFront_655(x, y);
 }
-class TreehouseSolidBlack2_653 : public QuickBackdrop
+class TreehouseSolidBlack2_656 : public QuickBackdrop
 {
 public:
-    TreehouseSolidBlack2_653(int x, int y) : QuickBackdrop(x, y, BACKGROUND_TYPE)
+    TreehouseSolidBlack2_656(int x, int y) : QuickBackdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Treehouse_SolidBlack 2", 22);
@@ -1233,33 +1510,33 @@ public:
         collision = new InstanceBox(this);
     }
 };
-FrameObject * create_treehousesolidblack2_653(int x, int y)
+FrameObject * create_treehousesolidblack2_656(int x, int y)
 {
-    return new (QuickBackdrop::pool.create()) TreehouseSolidBlack2_653(x, y);
+    return new (QuickBackdrop::pool.create()) TreehouseSolidBlack2_656(x, y);
 }
-static Image* images_furniturefloor6_654_0_0[1];
-static Direction direction_furniturefloor6_654_0_0 = {0, 0, 0, 0, 1, images_furniturefloor6_654_0_0, 1};
-static Image* images_furniturefloor6_654_0_1[2];
-static Direction direction_furniturefloor6_654_0_1 = {1, 14, 14, 0, -1, images_furniturefloor6_654_0_1, 2};
-static Animation anim_furniturefloor6_654_0 = {&direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_1, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0, &direction_furniturefloor6_654_0_0};
-static Animation * anim_array_furniturefloor6_654[1] = {&anim_furniturefloor6_654_0};
-static Animations anim_furniturefloor6_654 = {1, &anim_array_furniturefloor6_654[0]};
-static bool anim_furniturefloor6_654_initialized;
-class FurnitureFloor6_654 : public Active
+static Image* images_furniturefloor6_657_0_0[1];
+static Direction direction_furniturefloor6_657_0_0 = {0, 0, 0, 0, 1, images_furniturefloor6_657_0_0, 1};
+static Image* images_furniturefloor6_657_0_1[2];
+static Direction direction_furniturefloor6_657_0_1 = {1, 14, 14, 0, -1, images_furniturefloor6_657_0_1, 2};
+static Animation anim_furniturefloor6_657_0 = {&direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_1, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0, &direction_furniturefloor6_657_0_0};
+static Animation * anim_array_furniturefloor6_657[1] = {&anim_furniturefloor6_657_0};
+static Animations anim_furniturefloor6_657 = {1, &anim_array_furniturefloor6_657[0]};
+static bool anim_furniturefloor6_657_initialized;
+class FurnitureFloor6_657 : public Active
 {
 public:
-    FurnitureFloor6_654(int x, int y) : Active(x, y, FurnitureFloor6_654_type)
+    FurnitureFloor6_657(int x, int y) : Active(x, y, FurnitureFloor6_657_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 6", 17);
 #endif
-        this->animations = &anim_furniturefloor6_654;
-        if (!anim_furniturefloor6_654_initialized) {
-            anim_furniturefloor6_654_initialized = true;
-            images_furniturefloor6_654_0_0[0] = get_internal_image(14438);
-            images_furniturefloor6_654_0_1[0] = get_internal_image(2298);
-            images_furniturefloor6_654_0_1[1] = get_internal_image(2596);
+        this->animations = &anim_furniturefloor6_657;
+        if (!anim_furniturefloor6_657_initialized) {
+            anim_furniturefloor6_657_initialized = true;
+            images_furniturefloor6_657_0_0[0] = get_internal_image(14504);
+            images_furniturefloor6_657_0_1[0] = get_internal_image(2295);
+            images_furniturefloor6_657_0_1[1] = get_internal_image(2591);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1268,30 +1545,30 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor6_654(int x, int y)
+FrameObject * create_furniturefloor6_657(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor6_654(x, y);
+    return new (Active::pool.create()) FurnitureFloor6_657(x, y);
 }
-static Image* images_objecttententrance_655_0_0[1];
-static Direction direction_objecttententrance_655_0_0 = {0, 50, 50, 0, 1, images_objecttententrance_655_0_0, 1};
-static Animation anim_objecttententrance_655_0 = {&direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, NULL, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0, &direction_objecttententrance_655_0_0};
-static Animation * anim_array_objecttententrance_655[1] = {&anim_objecttententrance_655_0};
-static Animations anim_objecttententrance_655 = {1, &anim_array_objecttententrance_655[0]};
-static bool anim_objecttententrance_655_initialized;
-class ObjectTentEntrance_655 : public Active
+static Image* images_objecttententrance_658_0_0[1];
+static Direction direction_objecttententrance_658_0_0 = {0, 50, 50, 0, 1, images_objecttententrance_658_0_0, 1};
+static Animation anim_objecttententrance_658_0 = {&direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, NULL, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0, &direction_objecttententrance_658_0_0};
+static Animation * anim_array_objecttententrance_658[1] = {&anim_objecttententrance_658_0};
+static Animations anim_objecttententrance_658 = {1, &anim_array_objecttententrance_658[0]};
+static bool anim_objecttententrance_658_initialized;
+class ObjectTentEntrance_658 : public Active
 {
 public:
-    ObjectTentEntrance_655(int x, int y) : Active(x, y, ObjectTentEntrance_655_type)
+    ObjectTentEntrance_658(int x, int y) : Active(x, y, ObjectTentEntrance_658_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Object_TentEntrance", 19);
 #endif
         set_visible(false);
-        this->animations = &anim_objecttententrance_655;
-        if (!anim_objecttententrance_655_initialized) {
-            anim_objecttententrance_655_initialized = true;
-            images_objecttententrance_655_0_0[0] = get_internal_image(6775);
+        this->animations = &anim_objecttententrance_658;
+        if (!anim_objecttententrance_658_initialized) {
+            anim_objecttententrance_658_initialized = true;
+            images_objecttententrance_658_0_0[0] = get_internal_image(6763);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1300,29 +1577,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_objecttententrance_655(int x, int y)
+FrameObject * create_objecttententrance_658(int x, int y)
 {
-    return new (Active::pool.create()) ObjectTentEntrance_655(x, y);
+    return new (Active::pool.create()) ObjectTentEntrance_658(x, y);
 }
-static Image* images_furniturefloor7_656_0_0[1];
-static Direction direction_furniturefloor7_656_0_0 = {0, 0, 0, 0, 1, images_furniturefloor7_656_0_0, 1};
-static Animation anim_furniturefloor7_656_0 = {&direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, NULL, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0, &direction_furniturefloor7_656_0_0};
-static Animation * anim_array_furniturefloor7_656[1] = {&anim_furniturefloor7_656_0};
-static Animations anim_furniturefloor7_656 = {1, &anim_array_furniturefloor7_656[0]};
-static bool anim_furniturefloor7_656_initialized;
-class FurnitureFloor7_656 : public Active
+static Image* images_furniturefloor7_659_0_0[1];
+static Direction direction_furniturefloor7_659_0_0 = {0, 0, 0, 0, 1, images_furniturefloor7_659_0_0, 1};
+static Animation anim_furniturefloor7_659_0 = {&direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, NULL, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0, &direction_furniturefloor7_659_0_0};
+static Animation * anim_array_furniturefloor7_659[1] = {&anim_furniturefloor7_659_0};
+static Animations anim_furniturefloor7_659 = {1, &anim_array_furniturefloor7_659[0]};
+static bool anim_furniturefloor7_659_initialized;
+class FurnitureFloor7_659 : public Active
 {
 public:
-    FurnitureFloor7_656(int x, int y) : Active(x, y, FurnitureFloor7_656_type)
+    FurnitureFloor7_659(int x, int y) : Active(x, y, FurnitureFloor7_659_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Furniture_Floor 7", 17);
 #endif
-        this->animations = &anim_furniturefloor7_656;
-        if (!anim_furniturefloor7_656_initialized) {
-            anim_furniturefloor7_656_initialized = true;
-            images_furniturefloor7_656_0_0[0] = get_internal_image(13376);
+        this->animations = &anim_furniturefloor7_659;
+        if (!anim_furniturefloor7_659_initialized) {
+            anim_furniturefloor7_659_initialized = true;
+            images_furniturefloor7_659_0_0[0] = get_internal_image(13407);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1331,30 +1608,75 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_furniturefloor7_656(int x, int y)
+FrameObject * create_furniturefloor7_659(int x, int y)
 {
-    return new (Active::pool.create()) FurnitureFloor7_656(x, y);
+    return new (Active::pool.create()) FurnitureFloor7_659(x, y);
 }
-static Image* images_torquerocket3_657_0_0[1];
-static Direction direction_torquerocket3_657_0_0 = {0, 50, 50, 0, 1, images_torquerocket3_657_0_0, 1};
-static Animation anim_torquerocket3_657_0 = {&direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, NULL, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0, &direction_torquerocket3_657_0_0};
-static Animation * anim_array_torquerocket3_657[1] = {&anim_torquerocket3_657_0};
-static Animations anim_torquerocket3_657 = {1, &anim_array_torquerocket3_657[0]};
-static bool anim_torquerocket3_657_initialized;
-class TorqueRocket3_657 : public Active
+static Image* images_npccouchmilla_660_0_0[6];
+static Direction direction_npccouchmilla_660_0_0 = {0, 4, 4, 0, -1, images_npccouchmilla_660_0_0, 6};
+static Image* images_npccouchmilla_660_0_1[1];
+static Direction direction_npccouchmilla_660_0_1 = {1, 50, 50, 0, 1, images_npccouchmilla_660_0_1, 1};
+static Image* images_npccouchmilla_660_0_31[4];
+static Direction direction_npccouchmilla_660_0_31 = {31, 6, 6, 0, 1, images_npccouchmilla_660_0_31, 4};
+static Animation anim_npccouchmilla_660_0 = {&direction_npccouchmilla_660_0_0, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, &direction_npccouchmilla_660_0_1, NULL, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31, &direction_npccouchmilla_660_0_31};
+static Animation * anim_array_npccouchmilla_660[1] = {&anim_npccouchmilla_660_0};
+static Animations anim_npccouchmilla_660 = {1, &anim_array_npccouchmilla_660[0]};
+static bool anim_npccouchmilla_660_initialized;
+class NPCCouchMilla_660 : public Active
 {
 public:
-    TorqueRocket3_657(int x, int y) : Active(x, y, TorqueRocket3_657_type)
+    NPCCouchMilla_660(int x, int y) : Active(x, y, NPCCouchMilla_660_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("NPC_CouchMilla", 14);
+#endif
+        this->animations = &anim_npccouchmilla_660;
+        if (!anim_npccouchmilla_660_initialized) {
+            anim_npccouchmilla_660_initialized = true;
+            images_npccouchmilla_660_0_0[0] = get_internal_image(13386);
+            images_npccouchmilla_660_0_0[1] = get_internal_image(13386);
+            images_npccouchmilla_660_0_0[2] = get_internal_image(13436);
+            images_npccouchmilla_660_0_0[3] = get_internal_image(13454);
+            images_npccouchmilla_660_0_0[4] = get_internal_image(13454);
+            images_npccouchmilla_660_0_0[5] = get_internal_image(13436);
+            images_npccouchmilla_660_0_1[0] = get_internal_image(14654);
+            images_npccouchmilla_660_0_31[0] = get_internal_image(13386);
+            images_npccouchmilla_660_0_31[1] = get_internal_image(13386);
+            images_npccouchmilla_660_0_31[2] = get_internal_image(5368);
+            images_npccouchmilla_660_0_31[3] = get_internal_image(4226);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(true);
+        create_alterables();
+    }
+};
+FrameObject * create_npccouchmilla_660(int x, int y)
+{
+    return new (Active::pool.create()) NPCCouchMilla_660(x, y);
+}
+static Image* images_torquerocket3_661_0_0[1];
+static Direction direction_torquerocket3_661_0_0 = {0, 50, 50, 0, 1, images_torquerocket3_661_0_0, 1};
+static Animation anim_torquerocket3_661_0 = {&direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, NULL, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0, &direction_torquerocket3_661_0_0};
+static Animation * anim_array_torquerocket3_661[1] = {&anim_torquerocket3_661_0};
+static Animations anim_torquerocket3_661 = {1, &anim_array_torquerocket3_661[0]};
+static bool anim_torquerocket3_661_initialized;
+class TorqueRocket3_661 : public Active
+{
+public:
+    TorqueRocket3_661(int x, int y) : Active(x, y, TorqueRocket3_661_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TorqueRocket 3", 14);
 #endif
         set_visible(false);
-        this->animations = &anim_torquerocket3_657;
-        if (!anim_torquerocket3_657_initialized) {
-            anim_torquerocket3_657_initialized = true;
-            images_torquerocket3_657_0_0[0] = get_internal_image(139);
+        this->animations = &anim_torquerocket3_661;
+        if (!anim_torquerocket3_661_initialized) {
+            anim_torquerocket3_661_initialized = true;
+            images_torquerocket3_661_0_0[0] = get_internal_image(139);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1363,43 +1685,43 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_torquerocket3_657(int x, int y)
+FrameObject * create_torquerocket3_661(int x, int y)
 {
-    return new (Active::pool.create()) TorqueRocket3_657(x, y);
+    return new (Active::pool.create()) TorqueRocket3_661(x, y);
 }
-static Image* images_torquerocket2_658_0_0[1];
-static Direction direction_torquerocket2_658_0_0 = {0, 50, 50, 0, 1, images_torquerocket2_658_0_0, 1};
-static Image* images_torquerocket2_658_0_1[11];
-static Direction direction_torquerocket2_658_0_1 = {1, 100, 100, 0, 1, images_torquerocket2_658_0_1, 11};
-static Animation anim_torquerocket2_658_0 = {&direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_1, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0, &direction_torquerocket2_658_0_0};
-static Animation * anim_array_torquerocket2_658[1] = {&anim_torquerocket2_658_0};
-static Animations anim_torquerocket2_658 = {1, &anim_array_torquerocket2_658[0]};
-static bool anim_torquerocket2_658_initialized;
-class TorqueRocket2_658 : public Active
+static Image* images_torquerocket2_662_0_0[1];
+static Direction direction_torquerocket2_662_0_0 = {0, 50, 50, 0, 1, images_torquerocket2_662_0_0, 1};
+static Image* images_torquerocket2_662_0_1[11];
+static Direction direction_torquerocket2_662_0_1 = {1, 100, 100, 0, 1, images_torquerocket2_662_0_1, 11};
+static Animation anim_torquerocket2_662_0 = {&direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_1, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0, &direction_torquerocket2_662_0_0};
+static Animation * anim_array_torquerocket2_662[1] = {&anim_torquerocket2_662_0};
+static Animations anim_torquerocket2_662 = {1, &anim_array_torquerocket2_662[0]};
+static bool anim_torquerocket2_662_initialized;
+class TorqueRocket2_662 : public Active
 {
 public:
-    TorqueRocket2_658(int x, int y) : Active(x, y, TorqueRocket2_658_type)
+    TorqueRocket2_662(int x, int y) : Active(x, y, TorqueRocket2_662_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("TorqueRocket 2", 14);
 #endif
         set_visible(false);
-        this->animations = &anim_torquerocket2_658;
-        if (!anim_torquerocket2_658_initialized) {
-            anim_torquerocket2_658_initialized = true;
-            images_torquerocket2_658_0_0[0] = get_internal_image(1500);
-            images_torquerocket2_658_0_1[0] = get_internal_image(1500);
-            images_torquerocket2_658_0_1[1] = get_internal_image(2947);
-            images_torquerocket2_658_0_1[2] = get_internal_image(5869);
-            images_torquerocket2_658_0_1[3] = get_internal_image(5305);
-            images_torquerocket2_658_0_1[4] = get_internal_image(3056);
-            images_torquerocket2_658_0_1[5] = get_internal_image(3058);
-            images_torquerocket2_658_0_1[6] = get_internal_image(6142);
-            images_torquerocket2_658_0_1[7] = get_internal_image(3092);
-            images_torquerocket2_658_0_1[8] = get_internal_image(5588);
-            images_torquerocket2_658_0_1[9] = get_internal_image(5870);
-            images_torquerocket2_658_0_1[10] = get_internal_image(1500);
+        this->animations = &anim_torquerocket2_662;
+        if (!anim_torquerocket2_662_initialized) {
+            anim_torquerocket2_662_initialized = true;
+            images_torquerocket2_662_0_0[0] = get_internal_image(1498);
+            images_torquerocket2_662_0_1[0] = get_internal_image(1498);
+            images_torquerocket2_662_0_1[1] = get_internal_image(2938);
+            images_torquerocket2_662_0_1[2] = get_internal_image(5866);
+            images_torquerocket2_662_0_1[3] = get_internal_image(5300);
+            images_torquerocket2_662_0_1[4] = get_internal_image(3049);
+            images_torquerocket2_662_0_1[5] = get_internal_image(3051);
+            images_torquerocket2_662_0_1[6] = get_internal_image(6131);
+            images_torquerocket2_662_0_1[7] = get_internal_image(3085);
+            images_torquerocket2_662_0_1[8] = get_internal_image(5584);
+            images_torquerocket2_662_0_1[9] = get_internal_image(5867);
+            images_torquerocket2_662_0_1[10] = get_internal_image(1498);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1408,14 +1730,14 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_torquerocket2_658(int x, int y)
+FrameObject * create_torquerocket2_662(int x, int y)
 {
-    return new (Active::pool.create()) TorqueRocket2_658(x, y);
+    return new (Active::pool.create()) TorqueRocket2_662(x, y);
 }
-class Backdrop9_659 : public Backdrop
+class Backdrop9_663 : public Backdrop
 {
 public:
-    Backdrop9_659(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop9_663(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 9", 10);
@@ -1425,19 +1747,19 @@ public:
 #ifdef BACK_ID_BACKDROP_9
         manager.frame->back_instances[BACK_ID_BACKDROP_9].push_back(this);
 #endif
-        image = get_internal_image(7793);
+        image = get_internal_image(7737);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop9_659(int x, int y)
+FrameObject * create_backdrop9_663(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop9_659(x, y);
+    return new (Backdrop::pool.create()) Backdrop9_663(x, y);
 }
-class Backdrop10_660 : public Backdrop
+class Backdrop10_664 : public Backdrop
 {
 public:
-    Backdrop10_660(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop10_664(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 10", 11);
@@ -1447,19 +1769,19 @@ public:
 #ifdef BACK_ID_BACKDROP_10
         manager.frame->back_instances[BACK_ID_BACKDROP_10].push_back(this);
 #endif
-        image = get_internal_image(3854);
+        image = get_internal_image(3848);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop10_660(int x, int y)
+FrameObject * create_backdrop10_664(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop10_660(x, y);
+    return new (Backdrop::pool.create()) Backdrop10_664(x, y);
 }
-class Backdrop11_661 : public Backdrop
+class Backdrop11_665 : public Backdrop
 {
 public:
-    Backdrop11_661(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    Backdrop11_665(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("Backdrop 11", 11);
@@ -1469,19 +1791,19 @@ public:
 #ifdef BACK_ID_BACKDROP_11
         manager.frame->back_instances[BACK_ID_BACKDROP_11].push_back(this);
 #endif
-        image = get_internal_image(3881);
+        image = get_internal_image(3875);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_backdrop11_661(int x, int y)
+FrameObject * create_backdrop11_665(int x, int y)
 {
-    return new (Backdrop::pool.create()) Backdrop11_661(x, y);
+    return new (Backdrop::pool.create()) Backdrop11_665(x, y);
 }
-class DialogData_662 : public Text
+class DialogData_666 : public Text
 {
 public:
-    DialogData_662(int x, int y) : Text(x, y, DialogData_662_type)
+    DialogData_666(int x, int y) : Text(x, y, DialogData_666_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
@@ -1614,20 +1936,20 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_dialogdata_662(int x, int y)
+FrameObject * create_dialogdata_666(int x, int y)
 {
-    return new (Text::pool.create()) DialogData_662(x, y);
+    return new (Text::pool.create()) DialogData_666(x, y);
 }
-static Image* images_no_663_0_0[1];
-static Direction direction_no_663_0_0 = {0, 50, 50, 0, 1, images_no_663_0_0, 1};
-static Animation anim_no_663_0 = {&direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, NULL, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0, &direction_no_663_0_0};
-static Animation * anim_array_no_663[1] = {&anim_no_663_0};
-static Animations anim_no_663 = {1, &anim_array_no_663[0]};
-static bool anim_no_663_initialized;
-class No_663 : public Active
+static Image* images_no_667_0_0[1];
+static Direction direction_no_667_0_0 = {0, 50, 50, 0, 1, images_no_667_0_0, 1};
+static Animation anim_no_667_0 = {&direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, NULL, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0, &direction_no_667_0_0};
+static Animation * anim_array_no_667[1] = {&anim_no_667_0};
+static Animations anim_no_667 = {1, &anim_array_no_667[0]};
+static bool anim_no_667_initialized;
+class No_667 : public Active
 {
 public:
-    No_663(int x, int y) : Active(x, y, No_663_type)
+    No_667(int x, int y) : Active(x, y, No_667_type)
     {
         // qualifiers: 1
 #ifndef NDEBUG
@@ -1635,10 +1957,10 @@ public:
 #endif
         set_visible(false);
         flags &= ~SCROLL;
-        this->animations = &anim_no_663;
-        if (!anim_no_663_initialized) {
-            anim_no_663_initialized = true;
-            images_no_663_0_0[0] = get_internal_image(2391);
+        this->animations = &anim_no_667;
+        if (!anim_no_667_initialized) {
+            anim_no_667_initialized = true;
+            images_no_667_0_0[0] = get_internal_image(2388);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1647,20 +1969,20 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_no_663(int x, int y)
+FrameObject * create_no_667(int x, int y)
 {
-    return new (Active::pool.create()) No_663(x, y);
+    return new (Active::pool.create()) No_667(x, y);
 }
-static Image* images_yes_664_0_0[1];
-static Direction direction_yes_664_0_0 = {0, 50, 50, 0, 1, images_yes_664_0_0, 1};
-static Animation anim_yes_664_0 = {&direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, NULL, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0, &direction_yes_664_0_0};
-static Animation * anim_array_yes_664[1] = {&anim_yes_664_0};
-static Animations anim_yes_664 = {1, &anim_array_yes_664[0]};
-static bool anim_yes_664_initialized;
-class Yes_664 : public Active
+static Image* images_yes_668_0_0[1];
+static Direction direction_yes_668_0_0 = {0, 50, 50, 0, 1, images_yes_668_0_0, 1};
+static Animation anim_yes_668_0 = {&direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, NULL, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0, &direction_yes_668_0_0};
+static Animation * anim_array_yes_668[1] = {&anim_yes_668_0};
+static Animations anim_yes_668 = {1, &anim_array_yes_668[0]};
+static bool anim_yes_668_initialized;
+class Yes_668 : public Active
 {
 public:
-    Yes_664(int x, int y) : Active(x, y, Yes_664_type)
+    Yes_668(int x, int y) : Active(x, y, Yes_668_type)
     {
         // qualifiers: 1
 #ifndef NDEBUG
@@ -1668,10 +1990,10 @@ public:
 #endif
         set_visible(false);
         flags &= ~SCROLL;
-        this->animations = &anim_yes_664;
-        if (!anim_yes_664_initialized) {
-            anim_yes_664_initialized = true;
-            images_yes_664_0_0[0] = get_internal_image(3410);
+        this->animations = &anim_yes_668;
+        if (!anim_yes_668_initialized) {
+            anim_yes_668_initialized = true;
+            images_yes_668_0_0[0] = get_internal_image(3401);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1680,14 +2002,14 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_yes_664(int x, int y)
+FrameObject * create_yes_668(int x, int y)
 {
-    return new (Active::pool.create()) Yes_664(x, y);
+    return new (Active::pool.create()) Yes_668(x, y);
 }
-class LevelParallaxPiece6_665 : public SystemBox
+class LevelParallaxPiece6_669 : public SystemBox
 {
 public:
-    LevelParallaxPiece6_665(int x, int y) : SystemBox(x, y, LevelParallaxPiece6_665_type)
+    LevelParallaxPiece6_669(int x, int y) : SystemBox(x, y, LevelParallaxPiece6_669_type)
     {
         // qualifiers: 99
 #ifndef NDEBUG
@@ -1696,19 +2018,19 @@ public:
         flags |= BACKGROUND;
         width = 128;
         height = 800;
-        image = get_internal_image(2531);
+        image = get_internal_image(2526);
         type = PATTERN_IMAGE;
         create_alterables();
     }
 };
-FrameObject * create_levelparallaxpiece6_665(int x, int y)
+FrameObject * create_levelparallaxpiece6_669(int x, int y)
 {
-    return new (SystemBox::pool.create()) LevelParallaxPiece6_665(x, y);
+    return new (SystemBox::pool.create()) LevelParallaxPiece6_669(x, y);
 }
-class LevelParallaxPiece2_666 : public SystemBox
+class LevelParallaxPiece2_670 : public SystemBox
 {
 public:
-    LevelParallaxPiece2_666(int x, int y) : SystemBox(x, y, LevelParallaxPiece2_666_type)
+    LevelParallaxPiece2_670(int x, int y) : SystemBox(x, y, LevelParallaxPiece2_670_type)
     {
         // qualifiers: 99
 #ifndef NDEBUG
@@ -1717,19 +2039,19 @@ public:
         flags |= BACKGROUND;
         width = 156;
         height = 960;
-        image = get_internal_image(2428);
+        image = get_internal_image(2425);
         type = PATTERN_IMAGE;
         create_alterables();
     }
 };
-FrameObject * create_levelparallaxpiece2_666(int x, int y)
+FrameObject * create_levelparallaxpiece2_670(int x, int y)
 {
-    return new (SystemBox::pool.create()) LevelParallaxPiece2_666(x, y);
+    return new (SystemBox::pool.create()) LevelParallaxPiece2_670(x, y);
 }
-class LevelParallaxPiece5_667 : public SystemBox
+class LevelParallaxPiece5_671 : public SystemBox
 {
 public:
-    LevelParallaxPiece5_667(int x, int y) : SystemBox(x, y, LevelParallaxPiece5_667_type)
+    LevelParallaxPiece5_671(int x, int y) : SystemBox(x, y, LevelParallaxPiece5_671_type)
     {
         // qualifiers: 99
 #ifndef NDEBUG
@@ -1738,34 +2060,34 @@ public:
         flags |= BACKGROUND;
         width = 312;
         height = 1105;
-        image = get_internal_image(7120);
+        image = get_internal_image(7106);
         type = PATTERN_IMAGE;
         create_alterables();
     }
 };
-FrameObject * create_levelparallaxpiece5_667(int x, int y)
+FrameObject * create_levelparallaxpiece5_671(int x, int y)
 {
-    return new (SystemBox::pool.create()) LevelParallaxPiece5_667(x, y);
+    return new (SystemBox::pool.create()) LevelParallaxPiece5_671(x, y);
 }
-static Image* images_breakableaquabrickpiece_668_0_0[1];
-static Direction direction_breakableaquabrickpiece_668_0_0 = {0, 50, 50, 0, 1, images_breakableaquabrickpiece_668_0_0, 1};
-static Animation anim_breakableaquabrickpiece_668_0 = {&direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, NULL, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0, &direction_breakableaquabrickpiece_668_0_0};
-static Animation * anim_array_breakableaquabrickpiece_668[1] = {&anim_breakableaquabrickpiece_668_0};
-static Animations anim_breakableaquabrickpiece_668 = {1, &anim_array_breakableaquabrickpiece_668[0]};
-static bool anim_breakableaquabrickpiece_668_initialized;
-class BreakableAquaBrickPiece_668 : public Active
+static Image* images_breakableaquabrickpiece_672_0_0[1];
+static Direction direction_breakableaquabrickpiece_672_0_0 = {0, 50, 50, 0, 1, images_breakableaquabrickpiece_672_0_0, 1};
+static Animation anim_breakableaquabrickpiece_672_0 = {&direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, NULL, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0, &direction_breakableaquabrickpiece_672_0_0};
+static Animation * anim_array_breakableaquabrickpiece_672[1] = {&anim_breakableaquabrickpiece_672_0};
+static Animations anim_breakableaquabrickpiece_672 = {1, &anim_array_breakableaquabrickpiece_672[0]};
+static bool anim_breakableaquabrickpiece_672_initialized;
+class BreakableAquaBrickPiece_672 : public Active
 {
 public:
-    BreakableAquaBrickPiece_668(int x, int y) : Active(x, y, BreakableAquaBrickPiece_668_type)
+    BreakableAquaBrickPiece_672(int x, int y) : Active(x, y, BreakableAquaBrickPiece_672_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("BreakableAquaBrick_piece", 24);
 #endif
-        this->animations = &anim_breakableaquabrickpiece_668;
-        if (!anim_breakableaquabrickpiece_668_initialized) {
-            anim_breakableaquabrickpiece_668_initialized = true;
-            images_breakableaquabrickpiece_668_0_0[0] = get_internal_image(4893);
+        this->animations = &anim_breakableaquabrickpiece_672;
+        if (!anim_breakableaquabrickpiece_672_initialized) {
+            anim_breakableaquabrickpiece_672_initialized = true;
+            images_breakableaquabrickpiece_672_0_0[0] = get_internal_image(4895);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1775,37 +2097,37 @@ public:
         alterables->values.set(2, 1);
     }
 };
-FrameObject * create_breakableaquabrickpiece_668(int x, int y)
+FrameObject * create_breakableaquabrickpiece_672(int x, int y)
 {
-    return new (Active::pool.create()) BreakableAquaBrickPiece_668(x, y);
+    return new (Active::pool.create()) BreakableAquaBrickPiece_672(x, y);
 }
-static Image* images_enemyslimeburst_669_0_0[2];
-static Direction direction_enemyslimeburst_669_0_0 = {0, 15, 15, 0, -1, images_enemyslimeburst_669_0_0, 2};
-static Animation anim_enemyslimeburst_669_0 = {&direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, NULL, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0, &direction_enemyslimeburst_669_0_0};
-static Image* images_enemyslimeburst_669_7_0[4];
-static Direction direction_enemyslimeburst_669_7_0 = {0, 50, 50, 0, 3, images_enemyslimeburst_669_7_0, 4};
-static Animation anim_enemyslimeburst_669_7 = {&direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, NULL, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0, &direction_enemyslimeburst_669_7_0};
-static Animation * anim_array_enemyslimeburst_669[8] = {&anim_enemyslimeburst_669_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_enemyslimeburst_669_7};
-static Animations anim_enemyslimeburst_669 = {8, &anim_array_enemyslimeburst_669[0]};
-static bool anim_enemyslimeburst_669_initialized;
-class EnemySlimeburst_669 : public Active
+static Image* images_enemyslimeburst_673_0_0[2];
+static Direction direction_enemyslimeburst_673_0_0 = {0, 15, 15, 0, -1, images_enemyslimeburst_673_0_0, 2};
+static Animation anim_enemyslimeburst_673_0 = {&direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, NULL, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0, &direction_enemyslimeburst_673_0_0};
+static Image* images_enemyslimeburst_673_7_0[4];
+static Direction direction_enemyslimeburst_673_7_0 = {0, 50, 50, 0, 3, images_enemyslimeburst_673_7_0, 4};
+static Animation anim_enemyslimeburst_673_7 = {&direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, NULL, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0, &direction_enemyslimeburst_673_7_0};
+static Animation * anim_array_enemyslimeburst_673[8] = {&anim_enemyslimeburst_673_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_enemyslimeburst_673_7};
+static Animations anim_enemyslimeburst_673 = {8, &anim_array_enemyslimeburst_673[0]};
+static bool anim_enemyslimeburst_673_initialized;
+class EnemySlimeburst_673 : public Active
 {
 public:
-    EnemySlimeburst_669(int x, int y) : Active(x, y, EnemySlimeburst_669_type)
+    EnemySlimeburst_673(int x, int y) : Active(x, y, EnemySlimeburst_673_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Enemy_Slimeburst", 16);
 #endif
-        this->animations = &anim_enemyslimeburst_669;
-        if (!anim_enemyslimeburst_669_initialized) {
-            anim_enemyslimeburst_669_initialized = true;
-            images_enemyslimeburst_669_0_0[0] = get_internal_image(7138);
-            images_enemyslimeburst_669_0_0[1] = get_internal_image(7142);
-            images_enemyslimeburst_669_7_0[0] = get_internal_image(7147);
-            images_enemyslimeburst_669_7_0[1] = get_internal_image(7148);
-            images_enemyslimeburst_669_7_0[2] = get_internal_image(7149);
-            images_enemyslimeburst_669_7_0[3] = get_internal_image(7116);
+        this->animations = &anim_enemyslimeburst_673;
+        if (!anim_enemyslimeburst_673_initialized) {
+            anim_enemyslimeburst_673_initialized = true;
+            images_enemyslimeburst_673_0_0[0] = get_internal_image(7124);
+            images_enemyslimeburst_673_0_0[1] = get_internal_image(7128);
+            images_enemyslimeburst_673_7_0[0] = get_internal_image(7133);
+            images_enemyslimeburst_673_7_0[1] = get_internal_image(7134);
+            images_enemyslimeburst_673_7_0[2] = get_internal_image(7135);
+            images_enemyslimeburst_673_7_0[3] = get_internal_image(7102);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1814,35 +2136,35 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_enemyslimeburst_669(int x, int y)
+FrameObject * create_enemyslimeburst_673(int x, int y)
 {
-    return new (Active::pool.create()) EnemySlimeburst_669(x, y);
+    return new (Active::pool.create()) EnemySlimeburst_673(x, y);
 }
-static Image* images_levelaxelplatform1_670_0_0[7];
-static Direction direction_levelaxelplatform1_670_0_0 = {0, 25, 25, 0, -1, images_levelaxelplatform1_670_0_0, 7};
-static Animation anim_levelaxelplatform1_670_0 = {&direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, NULL, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0, &direction_levelaxelplatform1_670_0_0};
-static Animation * anim_array_levelaxelplatform1_670[1] = {&anim_levelaxelplatform1_670_0};
-static Animations anim_levelaxelplatform1_670 = {1, &anim_array_levelaxelplatform1_670[0]};
-static bool anim_levelaxelplatform1_670_initialized;
-class LevelAxelPlatform1_670 : public Active
+static Image* images_levelaxelplatform1_674_0_0[7];
+static Direction direction_levelaxelplatform1_674_0_0 = {0, 25, 25, 0, -1, images_levelaxelplatform1_674_0_0, 7};
+static Animation anim_levelaxelplatform1_674_0 = {&direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, NULL, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0, &direction_levelaxelplatform1_674_0_0};
+static Animation * anim_array_levelaxelplatform1_674[1] = {&anim_levelaxelplatform1_674_0};
+static Animations anim_levelaxelplatform1_674 = {1, &anim_array_levelaxelplatform1_674[0]};
+static bool anim_levelaxelplatform1_674_initialized;
+class LevelAxelPlatform1_674 : public Active
 {
 public:
-    LevelAxelPlatform1_670(int x, int y) : Active(x, y, LevelAxelPlatform1_670_type)
+    LevelAxelPlatform1_674(int x, int y) : Active(x, y, LevelAxelPlatform1_674_type)
     {
         // qualifiers: 15, 16, 19, 20
 #ifndef NDEBUG
         name = std::string("Level_AxelPlatform 1", 20);
 #endif
-        this->animations = &anim_levelaxelplatform1_670;
-        if (!anim_levelaxelplatform1_670_initialized) {
-            anim_levelaxelplatform1_670_initialized = true;
-            images_levelaxelplatform1_670_0_0[0] = get_internal_image(4840);
-            images_levelaxelplatform1_670_0_0[1] = get_internal_image(4835);
-            images_levelaxelplatform1_670_0_0[2] = get_internal_image(4831);
-            images_levelaxelplatform1_670_0_0[3] = get_internal_image(4832);
-            images_levelaxelplatform1_670_0_0[4] = get_internal_image(4833);
-            images_levelaxelplatform1_670_0_0[5] = get_internal_image(4834);
-            images_levelaxelplatform1_670_0_0[6] = get_internal_image(4830);
+        this->animations = &anim_levelaxelplatform1_674;
+        if (!anim_levelaxelplatform1_674_initialized) {
+            anim_levelaxelplatform1_674_initialized = true;
+            images_levelaxelplatform1_674_0_0[0] = get_internal_image(4844);
+            images_levelaxelplatform1_674_0_0[1] = get_internal_image(4839);
+            images_levelaxelplatform1_674_0_0[2] = get_internal_image(4835);
+            images_levelaxelplatform1_674_0_0[3] = get_internal_image(4836);
+            images_levelaxelplatform1_674_0_0[4] = get_internal_image(4837);
+            images_levelaxelplatform1_674_0_0[5] = get_internal_image(4838);
+            images_levelaxelplatform1_674_0_0[6] = get_internal_image(4834);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1853,35 +2175,35 @@ public:
         alterables->values.set(2, 64);
     }
 };
-FrameObject * create_levelaxelplatform1_670(int x, int y)
+FrameObject * create_levelaxelplatform1_674(int x, int y)
 {
-    return new (Active::pool.create()) LevelAxelPlatform1_670(x, y);
+    return new (Active::pool.create()) LevelAxelPlatform1_674(x, y);
 }
-static Image* images_levelaxelplatform2_671_0_0[7];
-static Direction direction_levelaxelplatform2_671_0_0 = {0, 25, 25, 0, -1, images_levelaxelplatform2_671_0_0, 7};
-static Animation anim_levelaxelplatform2_671_0 = {&direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, NULL, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0, &direction_levelaxelplatform2_671_0_0};
-static Animation * anim_array_levelaxelplatform2_671[1] = {&anim_levelaxelplatform2_671_0};
-static Animations anim_levelaxelplatform2_671 = {1, &anim_array_levelaxelplatform2_671[0]};
-static bool anim_levelaxelplatform2_671_initialized;
-class LevelAxelPlatform2_671 : public Active
+static Image* images_levelaxelplatform2_675_0_0[7];
+static Direction direction_levelaxelplatform2_675_0_0 = {0, 25, 25, 0, -1, images_levelaxelplatform2_675_0_0, 7};
+static Animation anim_levelaxelplatform2_675_0 = {&direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, NULL, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0, &direction_levelaxelplatform2_675_0_0};
+static Animation * anim_array_levelaxelplatform2_675[1] = {&anim_levelaxelplatform2_675_0};
+static Animations anim_levelaxelplatform2_675 = {1, &anim_array_levelaxelplatform2_675[0]};
+static bool anim_levelaxelplatform2_675_initialized;
+class LevelAxelPlatform2_675 : public Active
 {
 public:
-    LevelAxelPlatform2_671(int x, int y) : Active(x, y, LevelAxelPlatform2_671_type)
+    LevelAxelPlatform2_675(int x, int y) : Active(x, y, LevelAxelPlatform2_675_type)
     {
         // qualifiers: 15, 16, 19, 20
 #ifndef NDEBUG
         name = std::string("Level_AxelPlatform 2", 20);
 #endif
-        this->animations = &anim_levelaxelplatform2_671;
-        if (!anim_levelaxelplatform2_671_initialized) {
-            anim_levelaxelplatform2_671_initialized = true;
-            images_levelaxelplatform2_671_0_0[0] = get_internal_image(4766);
-            images_levelaxelplatform2_671_0_0[1] = get_internal_image(4767);
-            images_levelaxelplatform2_671_0_0[2] = get_internal_image(4829);
-            images_levelaxelplatform2_671_0_0[3] = get_internal_image(4587);
-            images_levelaxelplatform2_671_0_0[4] = get_internal_image(4769);
-            images_levelaxelplatform2_671_0_0[5] = get_internal_image(4768);
-            images_levelaxelplatform2_671_0_0[6] = get_internal_image(4823);
+        this->animations = &anim_levelaxelplatform2_675;
+        if (!anim_levelaxelplatform2_675_initialized) {
+            anim_levelaxelplatform2_675_initialized = true;
+            images_levelaxelplatform2_675_0_0[0] = get_internal_image(4771);
+            images_levelaxelplatform2_675_0_0[1] = get_internal_image(4772);
+            images_levelaxelplatform2_675_0_0[2] = get_internal_image(4833);
+            images_levelaxelplatform2_675_0_0[3] = get_internal_image(4590);
+            images_levelaxelplatform2_675_0_0[4] = get_internal_image(4774);
+            images_levelaxelplatform2_675_0_0[5] = get_internal_image(4773);
+            images_levelaxelplatform2_675_0_0[6] = get_internal_image(4827);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1892,33 +2214,33 @@ public:
         alterables->values.set(2, 64);
     }
 };
-FrameObject * create_levelaxelplatform2_671(int x, int y)
+FrameObject * create_levelaxelplatform2_675(int x, int y)
 {
-    return new (Active::pool.create()) LevelAxelPlatform2_671(x, y);
+    return new (Active::pool.create()) LevelAxelPlatform2_675(x, y);
 }
-static Image* images_effectswaterhit_672_4_0[5];
-static Direction direction_effectswaterhit_672_4_0 = {0, 50, 50, 0, 1, images_effectswaterhit_672_4_0, 5};
-static Animation anim_effectswaterhit_672_4 = {&direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, NULL, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0, &direction_effectswaterhit_672_4_0};
-static Animation * anim_array_effectswaterhit_672[5] = {NULL, NULL, NULL, NULL, &anim_effectswaterhit_672_4};
-static Animations anim_effectswaterhit_672 = {5, &anim_array_effectswaterhit_672[0]};
-static bool anim_effectswaterhit_672_initialized;
-class EffectsWaterHit_672 : public Active
+static Image* images_effectswaterhit_676_4_0[5];
+static Direction direction_effectswaterhit_676_4_0 = {0, 50, 50, 0, 1, images_effectswaterhit_676_4_0, 5};
+static Animation anim_effectswaterhit_676_4 = {&direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, NULL, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0, &direction_effectswaterhit_676_4_0};
+static Animation * anim_array_effectswaterhit_676[5] = {NULL, NULL, NULL, NULL, &anim_effectswaterhit_676_4};
+static Animations anim_effectswaterhit_676 = {5, &anim_array_effectswaterhit_676[0]};
+static bool anim_effectswaterhit_676_initialized;
+class EffectsWaterHit_676 : public Active
 {
 public:
-    EffectsWaterHit_672(int x, int y) : Active(x, y, EffectsWaterHit_672_type)
+    EffectsWaterHit_676(int x, int y) : Active(x, y, EffectsWaterHit_676_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Effects_WaterHit", 16);
 #endif
-        this->animations = &anim_effectswaterhit_672;
-        if (!anim_effectswaterhit_672_initialized) {
-            anim_effectswaterhit_672_initialized = true;
-            images_effectswaterhit_672_4_0[0] = get_internal_image(1508);
-            images_effectswaterhit_672_4_0[1] = get_internal_image(1509);
-            images_effectswaterhit_672_4_0[2] = get_internal_image(1511);
-            images_effectswaterhit_672_4_0[3] = get_internal_image(1512);
-            images_effectswaterhit_672_4_0[4] = get_internal_image(1668);
+        this->animations = &anim_effectswaterhit_676;
+        if (!anim_effectswaterhit_676_initialized) {
+            anim_effectswaterhit_676_initialized = true;
+            images_effectswaterhit_676_4_0[0] = get_internal_image(1506);
+            images_effectswaterhit_676_4_0[1] = get_internal_image(1507);
+            images_effectswaterhit_676_4_0[2] = get_internal_image(1509);
+            images_effectswaterhit_676_4_0[3] = get_internal_image(1510);
+            images_effectswaterhit_676_4_0[4] = get_internal_image(1666);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -1929,29 +2251,29 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_effectswaterhit_672(int x, int y)
+FrameObject * create_effectswaterhit_676(int x, int y)
 {
-    return new (Active::pool.create()) EffectsWaterHit_672(x, y);
+    return new (Active::pool.create()) EffectsWaterHit_676(x, y);
 }
-static Image* images_effectwhisp_673_0_0[1];
-static Direction direction_effectwhisp_673_0_0 = {0, 50, 50, 0, 1, images_effectwhisp_673_0_0, 1};
-static Animation anim_effectwhisp_673_0 = {&direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, NULL, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0, &direction_effectwhisp_673_0_0};
-static Animation * anim_array_effectwhisp_673[1] = {&anim_effectwhisp_673_0};
-static Animations anim_effectwhisp_673 = {1, &anim_array_effectwhisp_673[0]};
-static bool anim_effectwhisp_673_initialized;
-class EffectWhisp_673 : public Active
+static Image* images_effectwhisp_677_0_0[1];
+static Direction direction_effectwhisp_677_0_0 = {0, 50, 50, 0, 1, images_effectwhisp_677_0_0, 1};
+static Animation anim_effectwhisp_677_0 = {&direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, NULL, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0, &direction_effectwhisp_677_0_0};
+static Animation * anim_array_effectwhisp_677[1] = {&anim_effectwhisp_677_0};
+static Animations anim_effectwhisp_677 = {1, &anim_array_effectwhisp_677[0]};
+static bool anim_effectwhisp_677_initialized;
+class EffectWhisp_677 : public Active
 {
 public:
-    EffectWhisp_673(int x, int y) : Active(x, y, EffectWhisp_673_type)
+    EffectWhisp_677(int x, int y) : Active(x, y, EffectWhisp_677_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Effect_Whisp", 12);
 #endif
-        this->animations = &anim_effectwhisp_673;
-        if (!anim_effectwhisp_673_initialized) {
-            anim_effectwhisp_673_initialized = true;
-            images_effectwhisp_673_0_0[0] = get_internal_image(8620);
+        this->animations = &anim_effectwhisp_677;
+        if (!anim_effectwhisp_677_initialized) {
+            anim_effectwhisp_677_initialized = true;
+            images_effectwhisp_677_0_0[0] = get_internal_image(8628);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1968,38 +2290,38 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_effectwhisp_673(int x, int y)
+FrameObject * create_effectwhisp_677(int x, int y)
 {
-    return new (Active::pool.create()) EffectWhisp_673(x, y);
+    return new (Active::pool.create()) EffectWhisp_677(x, y);
 }
-static Image* images_enemyrock_674_0_0[1];
-static Direction direction_enemyrock_674_0_0 = {0, 50, 50, 0, 1, images_enemyrock_674_0_0, 1};
-static Animation anim_enemyrock_674_0 = {&direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, NULL, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0, &direction_enemyrock_674_0_0};
-static Image* images_enemyrock_674_7_0[6];
-static Direction direction_enemyrock_674_7_0 = {0, 25, 25, 0, 1, images_enemyrock_674_7_0, 6};
-static Animation anim_enemyrock_674_7 = {&direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, NULL, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0, &direction_enemyrock_674_7_0};
-static Animation * anim_array_enemyrock_674[8] = {&anim_enemyrock_674_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_enemyrock_674_7};
-static Animations anim_enemyrock_674 = {8, &anim_array_enemyrock_674[0]};
-static bool anim_enemyrock_674_initialized;
-class EnemyRock_674 : public Active
+static Image* images_enemyrock_678_0_0[1];
+static Direction direction_enemyrock_678_0_0 = {0, 50, 50, 0, 1, images_enemyrock_678_0_0, 1};
+static Animation anim_enemyrock_678_0 = {&direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, NULL, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0, &direction_enemyrock_678_0_0};
+static Image* images_enemyrock_678_7_0[6];
+static Direction direction_enemyrock_678_7_0 = {0, 25, 25, 0, 1, images_enemyrock_678_7_0, 6};
+static Animation anim_enemyrock_678_7 = {&direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, NULL, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0, &direction_enemyrock_678_7_0};
+static Animation * anim_array_enemyrock_678[8] = {&anim_enemyrock_678_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_enemyrock_678_7};
+static Animations anim_enemyrock_678 = {8, &anim_array_enemyrock_678[0]};
+static bool anim_enemyrock_678_initialized;
+class EnemyRock_678 : public Active
 {
 public:
-    EnemyRock_674(int x, int y) : Active(x, y, EnemyRock_674_type)
+    EnemyRock_678(int x, int y) : Active(x, y, EnemyRock_678_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Enemy_Rock", 10);
 #endif
-        this->animations = &anim_enemyrock_674;
-        if (!anim_enemyrock_674_initialized) {
-            anim_enemyrock_674_initialized = true;
-            images_enemyrock_674_0_0[0] = get_internal_image(8662);
-            images_enemyrock_674_7_0[0] = get_internal_image(1320);
-            images_enemyrock_674_7_0[1] = get_internal_image(1321);
-            images_enemyrock_674_7_0[2] = get_internal_image(1322);
-            images_enemyrock_674_7_0[3] = get_internal_image(1328);
-            images_enemyrock_674_7_0[4] = get_internal_image(1340);
-            images_enemyrock_674_7_0[5] = get_internal_image(1347);
+        this->animations = &anim_enemyrock_678;
+        if (!anim_enemyrock_678_initialized) {
+            anim_enemyrock_678_initialized = true;
+            images_enemyrock_678_0_0[0] = get_internal_image(8670);
+            images_enemyrock_678_7_0[0] = get_internal_image(1318);
+            images_enemyrock_678_7_0[1] = get_internal_image(1319);
+            images_enemyrock_678_7_0[2] = get_internal_image(1320);
+            images_enemyrock_678_7_0[3] = get_internal_image(1326);
+            images_enemyrock_678_7_0[4] = get_internal_image(1338);
+            images_enemyrock_678_7_0[5] = get_internal_image(1345);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2022,40 +2344,40 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_enemyrock_674(int x, int y)
+FrameObject * create_enemyrock_678(int x, int y)
 {
-    return new (Active::pool.create()) EnemyRock_674(x, y);
+    return new (Active::pool.create()) EnemyRock_678(x, y);
 }
-static Image* images_minibossacid_675_0_0[1];
-static Direction direction_minibossacid_675_0_0 = {0, 100, 100, 0, 1, images_minibossacid_675_0_0, 1};
-static Animation anim_minibossacid_675_0 = {&direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, NULL, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0, &direction_minibossacid_675_0_0};
-static Image* images_minibossacid_675_10_0[8];
-static Direction direction_minibossacid_675_10_0 = {0, 50, 50, 0, 1, images_minibossacid_675_10_0, 8};
-static Animation anim_minibossacid_675_10 = {&direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, NULL, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0, &direction_minibossacid_675_10_0};
-static Animation * anim_array_minibossacid_675[11] = {&anim_minibossacid_675_0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossacid_675_10};
-static Animations anim_minibossacid_675 = {11, &anim_array_minibossacid_675[0]};
-static bool anim_minibossacid_675_initialized;
-class MinibossAcid_675 : public Active
+static Image* images_minibossacid_679_0_0[1];
+static Direction direction_minibossacid_679_0_0 = {0, 100, 100, 0, 1, images_minibossacid_679_0_0, 1};
+static Animation anim_minibossacid_679_0 = {&direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, NULL, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0, &direction_minibossacid_679_0_0};
+static Image* images_minibossacid_679_10_0[8];
+static Direction direction_minibossacid_679_10_0 = {0, 50, 50, 0, 1, images_minibossacid_679_10_0, 8};
+static Animation anim_minibossacid_679_10 = {&direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, NULL, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0, &direction_minibossacid_679_10_0};
+static Animation * anim_array_minibossacid_679[11] = {&anim_minibossacid_679_0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossacid_679_10};
+static Animations anim_minibossacid_679 = {11, &anim_array_minibossacid_679[0]};
+static bool anim_minibossacid_679_initialized;
+class MinibossAcid_679 : public Active
 {
 public:
-    MinibossAcid_675(int x, int y) : Active(x, y, MinibossAcid_675_type)
+    MinibossAcid_679(int x, int y) : Active(x, y, MinibossAcid_679_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Miniboss_Acid", 13);
 #endif
-        this->animations = &anim_minibossacid_675;
-        if (!anim_minibossacid_675_initialized) {
-            anim_minibossacid_675_initialized = true;
-            images_minibossacid_675_0_0[0] = get_internal_image(8652);
-            images_minibossacid_675_10_0[0] = get_internal_image(8653);
-            images_minibossacid_675_10_0[1] = get_internal_image(8654);
-            images_minibossacid_675_10_0[2] = get_internal_image(8655);
-            images_minibossacid_675_10_0[3] = get_internal_image(8656);
-            images_minibossacid_675_10_0[4] = get_internal_image(8657);
-            images_minibossacid_675_10_0[5] = get_internal_image(8658);
-            images_minibossacid_675_10_0[6] = get_internal_image(8659);
-            images_minibossacid_675_10_0[7] = get_internal_image(8660);
+        this->animations = &anim_minibossacid_679;
+        if (!anim_minibossacid_679_initialized) {
+            anim_minibossacid_679_initialized = true;
+            images_minibossacid_679_0_0[0] = get_internal_image(8660);
+            images_minibossacid_679_10_0[0] = get_internal_image(8661);
+            images_minibossacid_679_10_0[1] = get_internal_image(8662);
+            images_minibossacid_679_10_0[2] = get_internal_image(8663);
+            images_minibossacid_679_10_0[3] = get_internal_image(8664);
+            images_minibossacid_679_10_0[4] = get_internal_image(8665);
+            images_minibossacid_679_10_0[5] = get_internal_image(8666);
+            images_minibossacid_679_10_0[6] = get_internal_image(8667);
+            images_minibossacid_679_10_0[7] = get_internal_image(8668);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2073,14 +2395,14 @@ public:
         alterables->values.set(3, 5);
     }
 };
-FrameObject * create_minibossacid_675(int x, int y)
+FrameObject * create_minibossacid_679(int x, int y)
 {
-    return new (Active::pool.create()) MinibossAcid_675(x, y);
+    return new (Active::pool.create()) MinibossAcid_679(x, y);
 }
-class LightRay1_676 : public Backdrop
+class LightRay1_680 : public Backdrop
 {
 public:
-    LightRay1_676(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LightRay1_680(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("LightRay 1", 10);
@@ -2090,20 +2412,20 @@ public:
 #ifdef BACK_ID_LIGHTRAY_1
         manager.frame->back_instances[BACK_ID_LIGHTRAY_1].push_back(this);
 #endif
-        image = get_internal_image(8382);
+        image = get_internal_image(8387);
         width = image->width;
         height = image->height;
         set_shader(Render::ADDITIVE);
     }
 };
-FrameObject * create_lightray1_676(int x, int y)
+FrameObject * create_lightray1_680(int x, int y)
 {
-    return new (Backdrop::pool.create()) LightRay1_676(x, y);
+    return new (Backdrop::pool.create()) LightRay1_680(x, y);
 }
-class AquaBrickBack6_677 : public Backdrop
+class AquaBrickBack6_681 : public Backdrop
 {
 public:
-    AquaBrickBack6_677(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack6_681(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 6", 15);
@@ -2113,19 +2435,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_6
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_6].push_back(this);
 #endif
-        image = get_internal_image(2992);
+        image = get_internal_image(2983);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback6_677(int x, int y)
+FrameObject * create_aquabrickback6_681(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack6_677(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack6_681(x, y);
 }
-class AquaBrickBack1_678 : public Backdrop
+class AquaBrickBack1_682 : public Backdrop
 {
 public:
-    AquaBrickBack1_678(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack1_682(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 1", 15);
@@ -2135,19 +2457,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_1
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_1].push_back(this);
 #endif
-        image = get_internal_image(8392);
+        image = get_internal_image(8400);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback1_678(int x, int y)
+FrameObject * create_aquabrickback1_682(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack1_678(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack1_682(x, y);
 }
-class AquaBrickBack7_679 : public Backdrop
+class AquaBrickBack7_683 : public Backdrop
 {
 public:
-    AquaBrickBack7_679(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack7_683(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 7", 15);
@@ -2157,19 +2479,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_7
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_7].push_back(this);
 #endif
-        image = get_internal_image(8489);
+        image = get_internal_image(8497);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback7_679(int x, int y)
+FrameObject * create_aquabrickback7_683(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack7_679(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack7_683(x, y);
 }
-class AquaBrickBack8_680 : public Backdrop
+class AquaBrickBack8_684 : public Backdrop
 {
 public:
-    AquaBrickBack8_680(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack8_684(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 8", 15);
@@ -2179,19 +2501,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_8
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_8].push_back(this);
 #endif
-        image = get_internal_image(8399);
+        image = get_internal_image(8407);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback8_680(int x, int y)
+FrameObject * create_aquabrickback8_684(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack8_680(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack8_684(x, y);
 }
-class AquaBrickBack10_681 : public Backdrop
+class AquaBrickBack10_685 : public Backdrop
 {
 public:
-    AquaBrickBack10_681(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack10_685(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 10", 16);
@@ -2201,19 +2523,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_10
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_10].push_back(this);
 #endif
-        image = get_internal_image(7084);
+        image = get_internal_image(7070);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback10_681(int x, int y)
+FrameObject * create_aquabrickback10_685(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack10_681(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack10_685(x, y);
 }
-class AquaBrickBack9_682 : public Backdrop
+class AquaBrickBack9_686 : public Backdrop
 {
 public:
-    AquaBrickBack9_682(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickBack9_686(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickBack 9", 15);
@@ -2223,19 +2545,19 @@ public:
 #ifdef BACK_ID_AQUABRICKBACK_9
         manager.frame->back_instances[BACK_ID_AQUABRICKBACK_9].push_back(this);
 #endif
-        image = get_internal_image(4588);
+        image = get_internal_image(4591);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickback9_682(int x, int y)
+FrameObject * create_aquabrickback9_686(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickBack9_682(x, y);
+    return new (Backdrop::pool.create()) AquaBrickBack9_686(x, y);
 }
-class LightRay2_683 : public Backdrop
+class LightRay2_687 : public Backdrop
 {
 public:
-    LightRay2_683(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    LightRay2_687(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("LightRay 2", 10);
@@ -2245,35 +2567,35 @@ public:
 #ifdef BACK_ID_LIGHTRAY_2
         manager.frame->back_instances[BACK_ID_LIGHTRAY_2].push_back(this);
 #endif
-        image = get_internal_image(8389);
+        image = get_internal_image(8397);
         width = image->width;
         height = image->height;
         set_shader(Render::ADDITIVE);
     }
 };
-FrameObject * create_lightray2_683(int x, int y)
+FrameObject * create_lightray2_687(int x, int y)
 {
-    return new (Backdrop::pool.create()) LightRay2_683(x, y);
+    return new (Backdrop::pool.create()) LightRay2_687(x, y);
 }
-static Image* images_gimmickcollapsingplatformleftbrick02_684_0_0[1];
-static Direction direction_gimmickcollapsingplatformleftbrick02_684_0_0 = {0, 50, 50, 0, 1, images_gimmickcollapsingplatformleftbrick02_684_0_0, 1};
-static Animation anim_gimmickcollapsingplatformleftbrick02_684_0 = {&direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, NULL, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0, &direction_gimmickcollapsingplatformleftbrick02_684_0_0};
-static Animation * anim_array_gimmickcollapsingplatformleftbrick02_684[1] = {&anim_gimmickcollapsingplatformleftbrick02_684_0};
-static Animations anim_gimmickcollapsingplatformleftbrick02_684 = {1, &anim_array_gimmickcollapsingplatformleftbrick02_684[0]};
-static bool anim_gimmickcollapsingplatformleftbrick02_684_initialized;
-class GimmickCollapsingPlatformLeftBrick02_684 : public Active
+static Image* images_gimmickcollapsingplatformleftbrick02_688_0_0[1];
+static Direction direction_gimmickcollapsingplatformleftbrick02_688_0_0 = {0, 50, 50, 0, 1, images_gimmickcollapsingplatformleftbrick02_688_0_0, 1};
+static Animation anim_gimmickcollapsingplatformleftbrick02_688_0 = {&direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, NULL, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0, &direction_gimmickcollapsingplatformleftbrick02_688_0_0};
+static Animation * anim_array_gimmickcollapsingplatformleftbrick02_688[1] = {&anim_gimmickcollapsingplatformleftbrick02_688_0};
+static Animations anim_gimmickcollapsingplatformleftbrick02_688 = {1, &anim_array_gimmickcollapsingplatformleftbrick02_688[0]};
+static bool anim_gimmickcollapsingplatformleftbrick02_688_initialized;
+class GimmickCollapsingPlatformLeftBrick02_688 : public Active
 {
 public:
-    GimmickCollapsingPlatformLeftBrick02_684(int x, int y) : Active(x, y, GimmickCollapsingPlatformLeftBrick02_684_type)
+    GimmickCollapsingPlatformLeftBrick02_688(int x, int y) : Active(x, y, GimmickCollapsingPlatformLeftBrick02_688_type)
     {
         // qualifiers: 15, 16
 #ifndef NDEBUG
         name = std::string("Gimmick_CollapsingPlatform_Left_Brick02", 39);
 #endif
-        this->animations = &anim_gimmickcollapsingplatformleftbrick02_684;
-        if (!anim_gimmickcollapsingplatformleftbrick02_684_initialized) {
-            anim_gimmickcollapsingplatformleftbrick02_684_initialized = true;
-            images_gimmickcollapsingplatformleftbrick02_684_0_0[0] = get_internal_image(0);
+        this->animations = &anim_gimmickcollapsingplatformleftbrick02_688;
+        if (!anim_gimmickcollapsingplatformleftbrick02_688_initialized) {
+            anim_gimmickcollapsingplatformleftbrick02_688_initialized = true;
+            images_gimmickcollapsingplatformleftbrick02_688_0_0[0] = get_internal_image(0);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2283,14 +2605,14 @@ public:
         alterables->values.set(1, 120);
     }
 };
-FrameObject * create_gimmickcollapsingplatformleftbrick02_684(int x, int y)
+FrameObject * create_gimmickcollapsingplatformleftbrick02_688(int x, int y)
 {
-    return new (Active::pool.create()) GimmickCollapsingPlatformLeftBrick02_684(x, y);
+    return new (Active::pool.create()) GimmickCollapsingPlatformLeftBrick02_688(x, y);
 }
-class ATSewerPipe9_685 : public Backdrop
+class ATSewerPipe9_689 : public Backdrop
 {
 public:
-    ATSewerPipe9_685(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    ATSewerPipe9_689(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AT_SewerPipe9", 13);
@@ -2300,19 +2622,19 @@ public:
 #ifdef BACK_ID_AT_SEWERPIPE9
         manager.frame->back_instances[BACK_ID_AT_SEWERPIPE9].push_back(this);
 #endif
-        image = get_internal_image(4052);
+        image = get_internal_image(4046);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_atsewerpipe9_685(int x, int y)
+FrameObject * create_atsewerpipe9_689(int x, int y)
 {
-    return new (Backdrop::pool.create()) ATSewerPipe9_685(x, y);
+    return new (Backdrop::pool.create()) ATSewerPipe9_689(x, y);
 }
-class AquaBrickArch1_686 : public Backdrop
+class AquaBrickArch1_690 : public Backdrop
 {
 public:
-    AquaBrickArch1_686(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrickArch1_690(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaBrickArch 1", 15);
@@ -2322,19 +2644,19 @@ public:
 #ifdef BACK_ID_AQUABRICKARCH_1
         manager.frame->back_instances[BACK_ID_AQUABRICKARCH_1].push_back(this);
 #endif
-        image = get_internal_image(8408);
+        image = get_internal_image(8416);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquabrickarch1_686(int x, int y)
+FrameObject * create_aquabrickarch1_690(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickArch1_686(x, y);
+    return new (Backdrop::pool.create()) AquaBrickArch1_690(x, y);
 }
-class AquaPlant1_687 : public Backdrop
+class AquaPlant1_691 : public Backdrop
 {
 public:
-    AquaPlant1_687(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaPlant1_691(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaPlant 1", 11);
@@ -2344,19 +2666,19 @@ public:
 #ifdef BACK_ID_AQUAPLANT_1
         manager.frame->back_instances[BACK_ID_AQUAPLANT_1].push_back(this);
 #endif
-        image = get_internal_image(3486);
+        image = get_internal_image(3480);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquaplant1_687(int x, int y)
+FrameObject * create_aquaplant1_691(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaPlant1_687(x, y);
+    return new (Backdrop::pool.create()) AquaPlant1_691(x, y);
 }
-class ATSewerPipe1_688 : public Backdrop
+class ATSewerPipe1_692 : public Backdrop
 {
 public:
-    ATSewerPipe1_688(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    ATSewerPipe1_692(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AT_SewerPipe1", 13);
@@ -2366,19 +2688,19 @@ public:
 #ifdef BACK_ID_AT_SEWERPIPE1
         manager.frame->back_instances[BACK_ID_AT_SEWERPIPE1].push_back(this);
 #endif
-        image = get_internal_image(4688);
+        image = get_internal_image(4691);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_atsewerpipe1_688(int x, int y)
+FrameObject * create_atsewerpipe1_692(int x, int y)
 {
-    return new (Backdrop::pool.create()) ATSewerPipe1_688(x, y);
+    return new (Backdrop::pool.create()) ATSewerPipe1_692(x, y);
 }
-class ATSewerPipe6_689 : public Backdrop
+class ATSewerPipe6_693 : public Backdrop
 {
 public:
-    ATSewerPipe6_689(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    ATSewerPipe6_693(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AT_SewerPipe6", 13);
@@ -2388,34 +2710,34 @@ public:
 #ifdef BACK_ID_AT_SEWERPIPE6
         manager.frame->back_instances[BACK_ID_AT_SEWERPIPE6].push_back(this);
 #endif
-        image = get_internal_image(8508);
+        image = get_internal_image(8516);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_atsewerpipe6_689(int x, int y)
+FrameObject * create_atsewerpipe6_693(int x, int y)
 {
-    return new (Backdrop::pool.create()) ATSewerPipe6_689(x, y);
+    return new (Backdrop::pool.create()) ATSewerPipe6_693(x, y);
 }
-static Image* images_waterjetright_690_0_0[1];
-static Direction direction_waterjetright_690_0_0 = {0, 100, 100, 0, -1, images_waterjetright_690_0_0, 1};
-static Animation anim_waterjetright_690_0 = {&direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, NULL, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0, &direction_waterjetright_690_0_0};
-static Animation * anim_array_waterjetright_690[1] = {&anim_waterjetright_690_0};
-static Animations anim_waterjetright_690 = {1, &anim_array_waterjetright_690[0]};
-static bool anim_waterjetright_690_initialized;
-class WaterJetRight_690 : public Active
+static Image* images_waterjetright_694_0_0[1];
+static Direction direction_waterjetright_694_0_0 = {0, 100, 100, 0, -1, images_waterjetright_694_0_0, 1};
+static Animation anim_waterjetright_694_0 = {&direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, NULL, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0, &direction_waterjetright_694_0_0};
+static Animation * anim_array_waterjetright_694[1] = {&anim_waterjetright_694_0};
+static Animations anim_waterjetright_694 = {1, &anim_array_waterjetright_694[0]};
+static bool anim_waterjetright_694_initialized;
+class WaterJetRight_694 : public Active
 {
 public:
-    WaterJetRight_690(int x, int y) : Active(x, y, WaterJetRight_690_type)
+    WaterJetRight_694(int x, int y) : Active(x, y, WaterJetRight_694_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("WaterJet_Right", 14);
 #endif
-        this->animations = &anim_waterjetright_690;
-        if (!anim_waterjetright_690_initialized) {
-            anim_waterjetright_690_initialized = true;
-            images_waterjetright_690_0_0[0] = get_internal_image(8618);
+        this->animations = &anim_waterjetright_694;
+        if (!anim_waterjetright_694_initialized) {
+            anim_waterjetright_694_initialized = true;
+            images_waterjetright_694_0_0[0] = get_internal_image(8626);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2424,41 +2746,41 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_waterjetright_690(int x, int y)
+FrameObject * create_waterjetright_694(int x, int y)
 {
-    return new (Active::pool.create()) WaterJetRight_690(x, y);
+    return new (Active::pool.create()) WaterJetRight_694(x, y);
 }
-static Image* images_minibossironwormsegment_691_0_0[1];
-static Direction direction_minibossironwormsegment_691_0_0 = {0, 50, 50, 0, 1, images_minibossironwormsegment_691_0_0, 1};
-static Image* images_minibossironwormsegment_691_0_16[1];
-static Direction direction_minibossironwormsegment_691_0_16 = {16, 50, 50, 0, 1, images_minibossironwormsegment_691_0_16, 1};
-static Animation anim_minibossironwormsegment_691_0 = {&direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, NULL, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, &direction_minibossironwormsegment_691_0_16, NULL, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0, &direction_minibossironwormsegment_691_0_0};
-static Image* images_minibossironwormsegment_691_10_0[2];
-static Direction direction_minibossironwormsegment_691_10_0 = {0, 50, 50, 0, -1, images_minibossironwormsegment_691_10_0, 2};
-static Image* images_minibossironwormsegment_691_10_16[2];
-static Direction direction_minibossironwormsegment_691_10_16 = {16, 50, 50, 0, -1, images_minibossironwormsegment_691_10_16, 2};
-static Animation anim_minibossironwormsegment_691_10 = {&direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, NULL, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, &direction_minibossironwormsegment_691_10_16, NULL, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0, &direction_minibossironwormsegment_691_10_0};
-static Animation * anim_array_minibossironwormsegment_691[11] = {&anim_minibossironwormsegment_691_0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossironwormsegment_691_10};
-static Animations anim_minibossironwormsegment_691 = {11, &anim_array_minibossironwormsegment_691[0]};
-static bool anim_minibossironwormsegment_691_initialized;
-class MinibossIronWormSegment_691 : public Active
+static Image* images_minibossironwormsegment_695_0_0[1];
+static Direction direction_minibossironwormsegment_695_0_0 = {0, 50, 50, 0, 1, images_minibossironwormsegment_695_0_0, 1};
+static Image* images_minibossironwormsegment_695_0_16[1];
+static Direction direction_minibossironwormsegment_695_0_16 = {16, 50, 50, 0, 1, images_minibossironwormsegment_695_0_16, 1};
+static Animation anim_minibossironwormsegment_695_0 = {&direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, NULL, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, &direction_minibossironwormsegment_695_0_16, NULL, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0, &direction_minibossironwormsegment_695_0_0};
+static Image* images_minibossironwormsegment_695_10_0[2];
+static Direction direction_minibossironwormsegment_695_10_0 = {0, 50, 50, 0, -1, images_minibossironwormsegment_695_10_0, 2};
+static Image* images_minibossironwormsegment_695_10_16[2];
+static Direction direction_minibossironwormsegment_695_10_16 = {16, 50, 50, 0, -1, images_minibossironwormsegment_695_10_16, 2};
+static Animation anim_minibossironwormsegment_695_10 = {&direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, NULL, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, &direction_minibossironwormsegment_695_10_16, NULL, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0, &direction_minibossironwormsegment_695_10_0};
+static Animation * anim_array_minibossironwormsegment_695[11] = {&anim_minibossironwormsegment_695_0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossironwormsegment_695_10};
+static Animations anim_minibossironwormsegment_695 = {11, &anim_array_minibossironwormsegment_695[0]};
+static bool anim_minibossironwormsegment_695_initialized;
+class MinibossIronWormSegment_695 : public Active
 {
 public:
-    MinibossIronWormSegment_691(int x, int y) : Active(x, y, MinibossIronWormSegment_691_type)
+    MinibossIronWormSegment_695(int x, int y) : Active(x, y, MinibossIronWormSegment_695_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Miniboss_IronWormSegment", 24);
 #endif
-        this->animations = &anim_minibossironwormsegment_691;
-        if (!anim_minibossironwormsegment_691_initialized) {
-            anim_minibossironwormsegment_691_initialized = true;
-            images_minibossironwormsegment_691_0_0[0] = get_internal_image(8628);
-            images_minibossironwormsegment_691_0_16[0] = get_internal_image(8629);
-            images_minibossironwormsegment_691_10_0[0] = get_internal_image(8630);
-            images_minibossironwormsegment_691_10_0[1] = get_internal_image(8628);
-            images_minibossironwormsegment_691_10_16[0] = get_internal_image(8631);
-            images_minibossironwormsegment_691_10_16[1] = get_internal_image(8629);
+        this->animations = &anim_minibossironwormsegment_695;
+        if (!anim_minibossironwormsegment_695_initialized) {
+            anim_minibossironwormsegment_695_initialized = true;
+            images_minibossironwormsegment_695_0_0[0] = get_internal_image(8636);
+            images_minibossironwormsegment_695_0_16[0] = get_internal_image(8637);
+            images_minibossironwormsegment_695_10_0[0] = get_internal_image(8638);
+            images_minibossironwormsegment_695_10_0[1] = get_internal_image(8636);
+            images_minibossironwormsegment_695_10_16[0] = get_internal_image(8639);
+            images_minibossironwormsegment_695_10_16[1] = get_internal_image(8637);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2468,77 +2790,77 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_minibossironwormsegment_691(int x, int y)
+FrameObject * create_minibossironwormsegment_695(int x, int y)
 {
-    return new (Active::pool.create()) MinibossIronWormSegment_691(x, y);
+    return new (Active::pool.create()) MinibossIronWormSegment_695(x, y);
 }
-static Image* images_minibossironworm_692_0_0[1];
-static Direction direction_minibossironworm_692_0_0 = {0, 50, 50, 0, 1, images_minibossironworm_692_0_0, 1};
-static Image* images_minibossironworm_692_0_8[4];
-static Direction direction_minibossironworm_692_0_8 = {8, 50, 50, 0, 1, images_minibossironworm_692_0_8, 4};
-static Image* images_minibossironworm_692_0_16[1];
-static Direction direction_minibossironworm_692_0_16 = {16, 50, 50, 0, 1, images_minibossironworm_692_0_16, 1};
-static Animation anim_minibossironworm_692_0 = {&direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, NULL, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, &direction_minibossironworm_692_0_8, NULL, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, &direction_minibossironworm_692_0_16, NULL, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0, &direction_minibossironworm_692_0_0};
-static Image* images_minibossironworm_692_7_0[5];
-static Direction direction_minibossironworm_692_7_0 = {0, 50, 50, 4, -1, images_minibossironworm_692_7_0, 5};
-static Image* images_minibossironworm_692_7_16[5];
-static Direction direction_minibossironworm_692_7_16 = {16, 50, 50, 4, -1, images_minibossironworm_692_7_16, 5};
-static Animation anim_minibossironworm_692_7 = {&direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, NULL, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, &direction_minibossironworm_692_7_16, NULL, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0, &direction_minibossironworm_692_7_0};
-static Image* images_minibossironworm_692_8_0[5];
-static Direction direction_minibossironworm_692_8_0 = {0, 50, 50, 4, 1, images_minibossironworm_692_8_0, 5};
-static Image* images_minibossironworm_692_8_16[5];
-static Direction direction_minibossironworm_692_8_16 = {16, 50, 50, 4, 1, images_minibossironworm_692_8_16, 5};
-static Animation anim_minibossironworm_692_8 = {&direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, NULL, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, &direction_minibossironworm_692_8_16, NULL, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0, &direction_minibossironworm_692_8_0};
-static Image* images_minibossironworm_692_10_0[2];
-static Direction direction_minibossironworm_692_10_0 = {0, 50, 50, 0, -1, images_minibossironworm_692_10_0, 2};
-static Image* images_minibossironworm_692_10_16[2];
-static Direction direction_minibossironworm_692_10_16 = {16, 50, 50, 0, -1, images_minibossironworm_692_10_16, 2};
-static Animation anim_minibossironworm_692_10 = {&direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, NULL, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, &direction_minibossironworm_692_10_16, NULL, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0, &direction_minibossironworm_692_10_0};
-static Animation * anim_array_minibossironworm_692[11] = {&anim_minibossironworm_692_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossironworm_692_7, &anim_minibossironworm_692_8, NULL, &anim_minibossironworm_692_10};
-static Animations anim_minibossironworm_692 = {11, &anim_array_minibossironworm_692[0]};
-static bool anim_minibossironworm_692_initialized;
-class MinibossIronWorm_692 : public Active
+static Image* images_minibossironworm_696_0_0[1];
+static Direction direction_minibossironworm_696_0_0 = {0, 50, 50, 0, 1, images_minibossironworm_696_0_0, 1};
+static Image* images_minibossironworm_696_0_8[4];
+static Direction direction_minibossironworm_696_0_8 = {8, 50, 50, 0, 1, images_minibossironworm_696_0_8, 4};
+static Image* images_minibossironworm_696_0_16[1];
+static Direction direction_minibossironworm_696_0_16 = {16, 50, 50, 0, 1, images_minibossironworm_696_0_16, 1};
+static Animation anim_minibossironworm_696_0 = {&direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, NULL, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, &direction_minibossironworm_696_0_8, NULL, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, &direction_minibossironworm_696_0_16, NULL, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0, &direction_minibossironworm_696_0_0};
+static Image* images_minibossironworm_696_7_0[5];
+static Direction direction_minibossironworm_696_7_0 = {0, 50, 50, 4, -1, images_minibossironworm_696_7_0, 5};
+static Image* images_minibossironworm_696_7_16[5];
+static Direction direction_minibossironworm_696_7_16 = {16, 50, 50, 4, -1, images_minibossironworm_696_7_16, 5};
+static Animation anim_minibossironworm_696_7 = {&direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, NULL, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, &direction_minibossironworm_696_7_16, NULL, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0, &direction_minibossironworm_696_7_0};
+static Image* images_minibossironworm_696_8_0[5];
+static Direction direction_minibossironworm_696_8_0 = {0, 50, 50, 4, 1, images_minibossironworm_696_8_0, 5};
+static Image* images_minibossironworm_696_8_16[5];
+static Direction direction_minibossironworm_696_8_16 = {16, 50, 50, 4, 1, images_minibossironworm_696_8_16, 5};
+static Animation anim_minibossironworm_696_8 = {&direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, NULL, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, &direction_minibossironworm_696_8_16, NULL, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0, &direction_minibossironworm_696_8_0};
+static Image* images_minibossironworm_696_10_0[2];
+static Direction direction_minibossironworm_696_10_0 = {0, 50, 50, 0, -1, images_minibossironworm_696_10_0, 2};
+static Image* images_minibossironworm_696_10_16[2];
+static Direction direction_minibossironworm_696_10_16 = {16, 50, 50, 0, -1, images_minibossironworm_696_10_16, 2};
+static Animation anim_minibossironworm_696_10 = {&direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, NULL, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, &direction_minibossironworm_696_10_16, NULL, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0, &direction_minibossironworm_696_10_0};
+static Animation * anim_array_minibossironworm_696[11] = {&anim_minibossironworm_696_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_minibossironworm_696_7, &anim_minibossironworm_696_8, NULL, &anim_minibossironworm_696_10};
+static Animations anim_minibossironworm_696 = {11, &anim_array_minibossironworm_696[0]};
+static bool anim_minibossironworm_696_initialized;
+class MinibossIronWorm_696 : public Active
 {
 public:
-    MinibossIronWorm_692(int x, int y) : Active(x, y, MinibossIronWorm_692_type)
+    MinibossIronWorm_696(int x, int y) : Active(x, y, MinibossIronWorm_696_type)
     {
         // qualifiers: 97
 #ifndef NDEBUG
         name = std::string("Miniboss_IronWorm", 17);
 #endif
-        this->animations = &anim_minibossironworm_692;
-        if (!anim_minibossironworm_692_initialized) {
-            anim_minibossironworm_692_initialized = true;
-            images_minibossironworm_692_0_0[0] = get_internal_image(8632);
-            images_minibossironworm_692_0_8[0] = get_internal_image(8633);
-            images_minibossironworm_692_0_8[1] = get_internal_image(8636);
-            images_minibossironworm_692_0_8[2] = get_internal_image(8637);
-            images_minibossironworm_692_0_8[3] = get_internal_image(8638);
-            images_minibossironworm_692_0_16[0] = get_internal_image(8639);
-            images_minibossironworm_692_7_0[0] = get_internal_image(8640);
-            images_minibossironworm_692_7_0[1] = get_internal_image(8641);
-            images_minibossironworm_692_7_0[2] = get_internal_image(8642);
-            images_minibossironworm_692_7_0[3] = get_internal_image(8643);
-            images_minibossironworm_692_7_0[4] = get_internal_image(8644);
-            images_minibossironworm_692_7_16[0] = get_internal_image(8645);
-            images_minibossironworm_692_7_16[1] = get_internal_image(8646);
-            images_minibossironworm_692_7_16[2] = get_internal_image(8647);
-            images_minibossironworm_692_7_16[3] = get_internal_image(8648);
-            images_minibossironworm_692_7_16[4] = get_internal_image(8649);
-            images_minibossironworm_692_8_0[0] = get_internal_image(8644);
-            images_minibossironworm_692_8_0[1] = get_internal_image(8643);
-            images_minibossironworm_692_8_0[2] = get_internal_image(8642);
-            images_minibossironworm_692_8_0[3] = get_internal_image(8641);
-            images_minibossironworm_692_8_0[4] = get_internal_image(8640);
-            images_minibossironworm_692_8_16[0] = get_internal_image(8649);
-            images_minibossironworm_692_8_16[1] = get_internal_image(8648);
-            images_minibossironworm_692_8_16[2] = get_internal_image(8647);
-            images_minibossironworm_692_8_16[3] = get_internal_image(8646);
-            images_minibossironworm_692_8_16[4] = get_internal_image(8645);
-            images_minibossironworm_692_10_0[0] = get_internal_image(8650);
-            images_minibossironworm_692_10_0[1] = get_internal_image(8632);
-            images_minibossironworm_692_10_16[0] = get_internal_image(8651);
-            images_minibossironworm_692_10_16[1] = get_internal_image(8639);
+        this->animations = &anim_minibossironworm_696;
+        if (!anim_minibossironworm_696_initialized) {
+            anim_minibossironworm_696_initialized = true;
+            images_minibossironworm_696_0_0[0] = get_internal_image(8640);
+            images_minibossironworm_696_0_8[0] = get_internal_image(8641);
+            images_minibossironworm_696_0_8[1] = get_internal_image(8644);
+            images_minibossironworm_696_0_8[2] = get_internal_image(8645);
+            images_minibossironworm_696_0_8[3] = get_internal_image(8646);
+            images_minibossironworm_696_0_16[0] = get_internal_image(8647);
+            images_minibossironworm_696_7_0[0] = get_internal_image(8648);
+            images_minibossironworm_696_7_0[1] = get_internal_image(8649);
+            images_minibossironworm_696_7_0[2] = get_internal_image(8650);
+            images_minibossironworm_696_7_0[3] = get_internal_image(8651);
+            images_minibossironworm_696_7_0[4] = get_internal_image(8652);
+            images_minibossironworm_696_7_16[0] = get_internal_image(8653);
+            images_minibossironworm_696_7_16[1] = get_internal_image(8654);
+            images_minibossironworm_696_7_16[2] = get_internal_image(8655);
+            images_minibossironworm_696_7_16[3] = get_internal_image(8656);
+            images_minibossironworm_696_7_16[4] = get_internal_image(8657);
+            images_minibossironworm_696_8_0[0] = get_internal_image(8652);
+            images_minibossironworm_696_8_0[1] = get_internal_image(8651);
+            images_minibossironworm_696_8_0[2] = get_internal_image(8650);
+            images_minibossironworm_696_8_0[3] = get_internal_image(8649);
+            images_minibossironworm_696_8_0[4] = get_internal_image(8648);
+            images_minibossironworm_696_8_16[0] = get_internal_image(8657);
+            images_minibossironworm_696_8_16[1] = get_internal_image(8656);
+            images_minibossironworm_696_8_16[2] = get_internal_image(8655);
+            images_minibossironworm_696_8_16[3] = get_internal_image(8654);
+            images_minibossironworm_696_8_16[4] = get_internal_image(8653);
+            images_minibossironworm_696_10_0[0] = get_internal_image(8658);
+            images_minibossironworm_696_10_0[1] = get_internal_image(8640);
+            images_minibossironworm_696_10_16[0] = get_internal_image(8659);
+            images_minibossironworm_696_10_16[1] = get_internal_image(8647);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2554,377 +2876,14 @@ public:
         alterables->values.set(9, -1);
     }
 };
-FrameObject * create_minibossironworm_692(int x, int y)
+FrameObject * create_minibossironworm_696(int x, int y)
 {
-    return new (Active::pool.create()) MinibossIronWorm_692(x, y);
+    return new (Active::pool.create()) MinibossIronWorm_696(x, y);
 }
-class AquaBrick1_693 : public Backdrop
+class AquaDirt2_697 : public Backdrop
 {
 public:
-    AquaBrick1_693(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 1", 11);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_1
-        manager.frame->back_instances[BACK_ID_AQUABRICK_1].push_back(this);
-#endif
-        image = get_internal_image(4493);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick1_693(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick1_693(x, y);
-}
-class AquaBrick10_694 : public Backdrop
-{
-public:
-    AquaBrick10_694(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 10", 12);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_10
-        manager.frame->back_instances[BACK_ID_AQUABRICK_10].push_back(this);
-#endif
-        image = get_internal_image(4496);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick10_694(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick10_694(x, y);
-}
-class AquaDirt6_695 : public Backdrop
-{
-public:
-    AquaDirt6_695(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaDirt 6", 10);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUADIRT_6
-        manager.frame->back_instances[BACK_ID_AQUADIRT_6].push_back(this);
-#endif
-        image = get_internal_image(4683);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquadirt6_695(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaDirt6_695(x, y);
-}
-class ATSewerPipe11_696 : public Backdrop
-{
-public:
-    ATSewerPipe11_696(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AT_SewerPipe11", 14);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AT_SEWERPIPE11
-        manager.frame->back_instances[BACK_ID_AT_SEWERPIPE11].push_back(this);
-#endif
-        image = get_internal_image(4729);
-        width = image->width;
-        height = image->height;
-    }
-};
-FrameObject * create_atsewerpipe11_696(int x, int y)
-{
-    return new (Backdrop::pool.create()) ATSewerPipe11_696(x, y);
-}
-class ATSewerPipe8_697 : public Backdrop
-{
-public:
-    ATSewerPipe8_697(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AT_SewerPipe8", 13);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AT_SEWERPIPE8
-        manager.frame->back_instances[BACK_ID_AT_SEWERPIPE8].push_back(this);
-#endif
-        image = get_internal_image(4876);
-        width = image->width;
-        height = image->height;
-    }
-};
-FrameObject * create_atsewerpipe8_697(int x, int y)
-{
-    return new (Backdrop::pool.create()) ATSewerPipe8_697(x, y);
-}
-class ATWaterFaucet3_698 : public Backdrop
-{
-public:
-    ATWaterFaucet3_698(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AT_WaterFaucet3", 15);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AT_WATERFAUCET3
-        manager.frame->back_instances[BACK_ID_AT_WATERFAUCET3].push_back(this);
-#endif
-        image = get_internal_image(724);
-        width = image->width;
-        height = image->height;
-    }
-};
-FrameObject * create_atwaterfaucet3_698(int x, int y)
-{
-    return new (Backdrop::pool.create()) ATWaterFaucet3_698(x, y);
-}
-class AquaBrick5_699 : public Backdrop
-{
-public:
-    AquaBrick5_699(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 5", 11);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_5
-        manager.frame->back_instances[BACK_ID_AQUABRICK_5].push_back(this);
-#endif
-        image = get_internal_image(4583);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick5_699(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick5_699(x, y);
-}
-class AquaBrick21_700 : public Backdrop
-{
-public:
-    AquaBrick21_700(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 21", 12);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_21
-        manager.frame->back_instances[BACK_ID_AQUABRICK_21].push_back(this);
-#endif
-        image = get_internal_image(4540);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick21_700(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick21_700(x, y);
-}
-class AquaBrick16_701 : public Backdrop
-{
-public:
-    AquaBrick16_701(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 16", 12);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_16
-        manager.frame->back_instances[BACK_ID_AQUABRICK_16].push_back(this);
-#endif
-        image = get_internal_image(4524);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick16_701(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick16_701(x, y);
-}
-class AquaBrick15_702 : public Backdrop
-{
-public:
-    AquaBrick15_702(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 15", 12);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_15
-        manager.frame->back_instances[BACK_ID_AQUABRICK_15].push_back(this);
-#endif
-        image = get_internal_image(4523);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick15_702(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick15_702(x, y);
-}
-class AquaTree2_703 : public Backdrop
-{
-public:
-    AquaTree2_703(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaTree 2", 10);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUATREE_2
-        manager.frame->back_instances[BACK_ID_AQUATREE_2].push_back(this);
-#endif
-        image = get_internal_image(3763);
-        width = image->width;
-        height = image->height;
-    }
-};
-FrameObject * create_aquatree2_703(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaTree2_703(x, y);
-}
-class SwitchBase_704 : public Backdrop
-{
-public:
-    SwitchBase_704(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("Switch_Base", 11);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_SWITCH_BASE
-        manager.frame->back_instances[BACK_ID_SWITCH_BASE].push_back(this);
-#endif
-        image = get_internal_image(4741);
-        width = image->width;
-        height = image->height;
-        collision = new BackdropCollision(this, image);
-    }
-};
-FrameObject * create_switchbase_704(int x, int y)
-{
-    return new (Backdrop::pool.create()) SwitchBase_704(x, y);
-}
-class AquaBrick11_705 : public Backdrop
-{
-public:
-    AquaBrick11_705(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 11", 12);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_11
-        manager.frame->back_instances[BACK_ID_AQUABRICK_11].push_back(this);
-#endif
-        image = get_internal_image(4498);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick11_705(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick11_705(x, y);
-}
-class AquaDirt_706 : public Backdrop
-{
-public:
-    AquaDirt_706(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaDirt", 8);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUADIRT
-        manager.frame->back_instances[BACK_ID_AQUADIRT].push_back(this);
-#endif
-        image = get_internal_image(4681);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquadirt_706(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaDirt_706(x, y);
-}
-class AquaBrickArch2_707 : public Backdrop
-{
-public:
-    AquaBrickArch2_707(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrickArch 2", 15);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICKARCH_2
-        manager.frame->back_instances[BACK_ID_AQUABRICKARCH_2].push_back(this);
-#endif
-        image = get_internal_image(8405);
-        width = image->width;
-        height = image->height;
-    }
-};
-FrameObject * create_aquabrickarch2_707(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrickArch2_707(x, y);
-}
-class AquaBrick3_708 : public Backdrop
-{
-public:
-    AquaBrick3_708(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
-    {
-#ifndef NDEBUG
-        name = std::string("AquaBrick 3", 11);
-#endif
-        flags |= BACKGROUND;
-        flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_3
-        manager.frame->back_instances[BACK_ID_AQUABRICK_3].push_back(this);
-#endif
-        image = get_internal_image(4580);
-        width = image->width;
-        height = image->height;
-        collision = new InstanceBox(this);
-    }
-};
-FrameObject * create_aquabrick3_708(int x, int y)
-{
-    return new (Backdrop::pool.create()) AquaBrick3_708(x, y);
-}
-class AquaDirt2_709 : public Backdrop
-{
-public:
-    AquaDirt2_709(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaDirt2_697(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
         name = std::string("AquaDirt 2", 10);
@@ -2934,126 +2893,193 @@ public:
 #ifdef BACK_ID_AQUADIRT_2
         manager.frame->back_instances[BACK_ID_AQUADIRT_2].push_back(this);
 #endif
-        image = get_internal_image(3641);
+        image = get_internal_image(3634);
         width = image->width;
         height = image->height;
     }
 };
-FrameObject * create_aquadirt2_709(int x, int y)
+FrameObject * create_aquadirt2_697(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaDirt2_709(x, y);
+    return new (Backdrop::pool.create()) AquaDirt2_697(x, y);
 }
-class AquaBrick14_710 : public Backdrop
+class AquaBrick21_698 : public Backdrop
 {
 public:
-    AquaBrick14_710(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrick21_698(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
-        name = std::string("AquaBrick 14", 12);
+        name = std::string("AquaBrick 21", 12);
 #endif
         flags |= BACKGROUND;
         flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICK_14
-        manager.frame->back_instances[BACK_ID_AQUABRICK_14].push_back(this);
+#ifdef BACK_ID_AQUABRICK_21
+        manager.frame->back_instances[BACK_ID_AQUABRICK_21].push_back(this);
 #endif
-        image = get_internal_image(4522);
+        image = get_internal_image(4543);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
     }
 };
-FrameObject * create_aquabrick14_710(int x, int y)
+FrameObject * create_aquabrick21_698(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrick14_710(x, y);
+    return new (Backdrop::pool.create()) AquaBrick21_698(x, y);
 }
-class AquaPlant2_711 : public Backdrop
+class AquaBrick4_699 : public Backdrop
 {
 public:
-    AquaPlant2_711(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrick4_699(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
-        name = std::string("AquaPlant 2", 11);
+        name = std::string("AquaBrick 4", 11);
 #endif
         flags |= BACKGROUND;
         flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUAPLANT_2
-        manager.frame->back_instances[BACK_ID_AQUAPLANT_2].push_back(this);
+#ifdef BACK_ID_AQUABRICK_4
+        manager.frame->back_instances[BACK_ID_AQUABRICK_4].push_back(this);
 #endif
-        image = get_internal_image(3520);
+        image = get_internal_image(4585);
         width = image->width;
         height = image->height;
+        collision = new InstanceBox(this);
     }
 };
-FrameObject * create_aquaplant2_711(int x, int y)
+FrameObject * create_aquabrick4_699(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaPlant2_711(x, y);
+    return new (Backdrop::pool.create()) AquaBrick4_699(x, y);
 }
-class AquaDirt5_712 : public Backdrop
+class AquaBrick1_700 : public Backdrop
 {
 public:
-    AquaDirt5_712(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    AquaBrick1_700(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
-        name = std::string("AquaDirt 5", 10);
+        name = std::string("AquaBrick 1", 11);
 #endif
         flags |= BACKGROUND;
         flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUADIRT_5
-        manager.frame->back_instances[BACK_ID_AQUADIRT_5].push_back(this);
+#ifdef BACK_ID_AQUABRICK_1
+        manager.frame->back_instances[BACK_ID_AQUABRICK_1].push_back(this);
+#endif
+        image = get_internal_image(4496);
+        width = image->width;
+        height = image->height;
+        collision = new InstanceBox(this);
+    }
+};
+FrameObject * create_aquabrick1_700(int x, int y)
+{
+    return new (Backdrop::pool.create()) AquaBrick1_700(x, y);
+}
+class AquaBrick10_701 : public Backdrop
+{
+public:
+    AquaBrick10_701(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("AquaBrick 10", 12);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_AQUABRICK_10
+        manager.frame->back_instances[BACK_ID_AQUABRICK_10].push_back(this);
+#endif
+        image = get_internal_image(4499);
+        width = image->width;
+        height = image->height;
+        collision = new InstanceBox(this);
+    }
+};
+FrameObject * create_aquabrick10_701(int x, int y)
+{
+    return new (Backdrop::pool.create()) AquaBrick10_701(x, y);
+}
+class AquaDirt6_702 : public Backdrop
+{
+public:
+    AquaDirt6_702(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("AquaDirt 6", 10);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_AQUADIRT_6
+        manager.frame->back_instances[BACK_ID_AQUADIRT_6].push_back(this);
 #endif
         image = get_internal_image(4686);
         width = image->width;
         height = image->height;
-        collision = new BackdropCollision(this, image);
+        collision = new InstanceBox(this);
     }
 };
-FrameObject * create_aquadirt5_712(int x, int y)
+FrameObject * create_aquadirt6_702(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaDirt5_712(x, y);
+    return new (Backdrop::pool.create()) AquaDirt6_702(x, y);
 }
-class ATWaterFaucet5_713 : public Backdrop
+class ATSewerPipe11_703 : public Backdrop
 {
 public:
-    ATWaterFaucet5_713(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    ATSewerPipe11_703(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
-        name = std::string("AT_WaterFaucet5", 15);
+        name = std::string("AT_SewerPipe11", 14);
 #endif
         flags |= BACKGROUND;
         flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AT_WATERFAUCET5
-        manager.frame->back_instances[BACK_ID_AT_WATERFAUCET5].push_back(this);
+#ifdef BACK_ID_AT_SEWERPIPE11
+        manager.frame->back_instances[BACK_ID_AT_SEWERPIPE11].push_back(this);
 #endif
-        image = get_internal_image(4672);
+        image = get_internal_image(4734);
         width = image->width;
         height = image->height;
-        collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_atwaterfaucet5_713(int x, int y)
+FrameObject * create_atsewerpipe11_703(int x, int y)
 {
-    return new (Backdrop::pool.create()) ATWaterFaucet5_713(x, y);
+    return new (Backdrop::pool.create()) ATSewerPipe11_703(x, y);
 }
-class AquaBrickSlope1_714 : public Backdrop
+class ATSewerPipe8_704 : public Backdrop
 {
 public:
-    AquaBrickSlope1_714(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    ATSewerPipe8_704(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
     {
 #ifndef NDEBUG
-        name = std::string("AquaBrickSlope 1", 16);
+        name = std::string("AT_SewerPipe8", 13);
 #endif
         flags |= BACKGROUND;
         flags |= BACKGROUND_COL;
-#ifdef BACK_ID_AQUABRICKSLOPE_1
-        manager.frame->back_instances[BACK_ID_AQUABRICKSLOPE_1].push_back(this);
+#ifdef BACK_ID_AT_SEWERPIPE8
+        manager.frame->back_instances[BACK_ID_AT_SEWERPIPE8].push_back(this);
 #endif
-        image = get_internal_image(3843);
+        image = get_internal_image(4878);
         width = image->width;
         height = image->height;
-        collision = new BackdropCollision(this, image);
     }
 };
-FrameObject * create_aquabrickslope1_714(int x, int y)
+FrameObject * create_atsewerpipe8_704(int x, int y)
 {
-    return new (Backdrop::pool.create()) AquaBrickSlope1_714(x, y);
+    return new (Backdrop::pool.create()) ATSewerPipe8_704(x, y);
+}
+class ATWaterFaucet3_705 : public Backdrop
+{
+public:
+    ATWaterFaucet3_705(int x, int y) : Backdrop(x, y, BACKGROUND_TYPE)
+    {
+#ifndef NDEBUG
+        name = std::string("AT_WaterFaucet3", 15);
+#endif
+        flags |= BACKGROUND;
+        flags |= BACKGROUND_COL;
+#ifdef BACK_ID_AT_WATERFAUCET3
+        manager.frame->back_instances[BACK_ID_AT_WATERFAUCET3].push_back(this);
+#endif
+        image = get_internal_image(721);
+        width = image->width;
+        height = image->height;
+    }
+};
+FrameObject * create_atwaterfaucet3_705(int x, int y)
+{
+    return new (Backdrop::pool.create()) ATWaterFaucet3_705(x, y);
 }

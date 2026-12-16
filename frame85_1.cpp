@@ -4,7 +4,7 @@
 Frame85::Frame85()
 : FrameData()
 {
-    name = std::string("Scene - Space", 13);
+    name = std::string("Scene - Battle Glacier", 22);
 }
 void Frame85::init()
 {

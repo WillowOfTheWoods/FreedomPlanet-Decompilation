@@ -5,1807 +5,1669 @@
 #include "objects.h"
 #include "bitarray.h"
 
-void Frames::event_func_14492()
+void Frames::event_func_14582()
 {
-    // event 1958_66
+    // event 1827_64
+    bool or_result_1827_64 = false;
+    bool or_temp_result_1827_64_0 = false;
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1958_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(2)) < (1))) goto event_1958_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (0))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto or_event_1827_64_0_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (40))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(13)) < (2))) { it.deselect(); continue; }
         }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1958_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 0);
-            ((Active*)*it)->force_frame(0);
+        if (!bossdailcard_3376_instances.has_selection()) goto or_event_1827_64_0_end;
+        or_result_1827_64 = true;
+        or_temp_result_1827_64_0 = true;
+    }
+    or_event_1827_64_0_end: ;
+    bossdailcard_3376_instances.clear_saved_selection();
+    if (or_temp_result_1827_64_0) {
+        bossdailcard_3376_instances.save_selection();
+    }
+    // event 1827_64
+    bool or_temp_result_1827_64_1 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto or_event_1827_64_1_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (3))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (20))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(13)) < (2))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto or_event_1827_64_1_end;
+        or_result_1827_64 = true;
+        or_temp_result_1827_64_1 = true;
+        or_event_1827_64_1_end: ;
+        if (or_temp_result_1827_64_1) {
+            bossdailcard_3376_instances.save_selection();
+        }
+        if (!or_result_1827_64) goto or_final_or_event_1827_64_1_end;
+        bossdailcard_3376_instances.clear_selection();
+        if (or_temp_result_1827_64_0 || or_temp_result_1827_64_1) {
+            bossdailcard_3376_instances.restore_selection();
+        }
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(8, ((Active*)*it)->alterables->values.get(8)+get_max(get_min(((((get_angle_int(((Active*)*it)->get_x()-((Active*)get_instance(player_406_instances))->get_x(), ((Active*)*it)->get_y()-((Active*)get_instance(player_406_instances))->get_y())-180)-((Active*)*it)->alterables->values.get(8)+540)%MathHelper()%360)-180), 45), -1*45));
+            ((Active*)*it)->alterables->values.set(12, 0-((Active*)*it)->alterables->values.get(12));
+            ((Active*)*it)->alterables->values.add(13, 1);
         }
     }
-    event_1958_66_end: ;
+    or_final_or_event_1827_64_1_end: ;
 }
-void Frames::event_func_14493()
+void Frames::event_func_14583()
 {
-    // event 1959_66
+    // event 1828_64
+    bool or_result_1828_64 = false;
+    bool or_temp_result_1828_64_0 = false;
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1959_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(2)) >= (1))) goto event_1959_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 1);
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto or_event_1828_64_0_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (40))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto or_event_1828_64_0_end;
+        or_result_1828_64 = true;
+        or_temp_result_1828_64_0 = true;
+    }
+    or_event_1828_64_0_end: ;
+    bossdailcard_3376_instances.clear_saved_selection();
+    if (or_temp_result_1828_64_0) {
+        bossdailcard_3376_instances.save_selection();
+    }
+    // event 1828_64
+    bool or_temp_result_1828_64_1 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto or_event_1828_64_1_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (3))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (20))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto or_event_1828_64_1_end;
+        or_result_1828_64 = true;
+        or_temp_result_1828_64_1 = true;
+        or_event_1828_64_1_end: ;
+        if (or_temp_result_1828_64_1) {
+            bossdailcard_3376_instances.save_selection();
+        }
+        if (!or_result_1828_64) goto or_final_or_event_1828_64_1_end;
+        bossdailcard_3376_instances.clear_selection();
+        if (or_temp_result_1828_64_0 || or_temp_result_1828_64_1) {
+            bossdailcard_3376_instances.restore_selection();
+        }
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(7, 0);
+            ((Active*)*it)->alterables->values.set(9, 2);
+            ((Active*)*it)->alterables->values.set(2, cos_deg(((Active*)*it)->alterables->values.get(8))*8);
+            ((Active*)*it)->alterables->values.set(3, sin_deg(((Active*)*it)->alterables->values.get(8))*-8);
+            ((Active*)*it)->alterables->values.set(10, ((Active*)*it)->alterables->values.get(0));
+            ((Active*)*it)->alterables->values.set(11, ((Active*)*it)->alterables->values.get(1));
         }
     }
-    event_1959_66_end: ;
+    or_final_or_event_1828_64_1_end: ;
 }
-void Frames::event_func_14494()
+void Frames::event_func_14584()
 {
-    // event 1960_66
+    // event 1829_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1960_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (41))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1829_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (2))) { it.deselect(); continue; }
         }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1960_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_frame((((Active*)*it)->alterables->values.get(0)/MathHelper()/2)%MathHelper()%2);
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1829_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(7, 1);
         }
     }
-    event_1960_66_end: ;
+    event_1829_64_end: ;
 }
-void Frames::event_func_14495()
+void Frames::event_func_14585()
 {
-    // event 1961_66
+    // event 1830_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1961_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (30))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1830_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (15))) { it.deselect(); continue; }
         }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1961_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 1);
-        }
-        FrameObject * single_instance_1961_66_0; single_instance_1961_66_0 = NULL;
-        // select single: true false false
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator p_it(bossmorpherhead_3611_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_bosstrainbream_3581(parent->x + 16, parent->y + 0), parent->layer);
-                if (single_instance_1961_66_0 == NULL)
-                    single_instance_1961_66_0 = new_obj;
-            }
-        }
-        if (single_instance_1961_66_0 == NULL) {
-            single_instance_1961_66_0 = add_object(create_bosstrainbream_3581(0, 0), 0);
-            single_instance_1961_66_0->destroy();
-        }
-        ((Active*)((Active*)single_instance_1961_66_0))->move_back();
-        media.play_id(SOUND_MORPHER3_386, -1, 1);
-    }
-    event_1961_66_end: ;
-}
-void Frames::event_func_14496()
-{
-    // event 1962_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1962_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (80))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1962_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 0);
-        }
-    }
-    event_1962_66_end: ;
-}
-void Frames::event_func_14497()
-{
-    // event 1963_66
-    bool or_result_1963_66 = false;
-    bool or_temp_result_1963_66_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1963_66_0_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) > (30))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) < (180))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1963_66_0_end;
-        or_result_1963_66 = true;
-        or_temp_result_1963_66_0 = true;
-    }
-    or_event_1963_66_0_end: ;
-    bosssyntaxvalues_3598_instances.clear_saved_selection();
-    if (or_temp_result_1963_66_0) {
-        bosssyntaxvalues_3598_instances.save_selection();
-    }
-    // event 1963_66
-    bool or_temp_result_1963_66_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1963_66_1_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) > (270))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1963_66_1_end;
-        or_result_1963_66 = true;
-        or_temp_result_1963_66_1 = true;
-        or_event_1963_66_1_end: ;
-        if (or_temp_result_1963_66_1) {
-            bosssyntaxvalues_3598_instances.save_selection();
-        }
-        if (!or_result_1963_66) goto or_final_or_event_1963_66_1_end;
-        bosssyntaxvalues_3598_instances.empty_selection();
-        if (or_temp_result_1963_66_0 || or_temp_result_1963_66_1) {
-            bosssyntaxvalues_3598_instances.restore_selection();
-        }
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.disable(1);
-        }
-    }
-    or_final_or_event_1963_66_1_end: ;
-}
-void Frames::event_func_14498()
-{
-    // event 1964_66
-    bool or_result_1964_66 = false;
-    bool or_temp_result_1964_66_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1964_66_0_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) >= (180))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) < (270))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1964_66_0_end;
-        or_result_1964_66 = true;
-        or_temp_result_1964_66_0 = true;
-    }
-    or_event_1964_66_0_end: ;
-    bosssyntaxvalues_3598_instances.clear_saved_selection();
-    if (or_temp_result_1964_66_0) {
-        bosssyntaxvalues_3598_instances.save_selection();
-    }
-    // event 1964_66
-    bool or_temp_result_1964_66_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1964_66_1_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) < (30))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1964_66_1_end;
-        or_result_1964_66 = true;
-        or_temp_result_1964_66_1 = true;
-        or_event_1964_66_1_end: ;
-        if (or_temp_result_1964_66_1) {
-            bosssyntaxvalues_3598_instances.save_selection();
-        }
-        if (!or_result_1964_66) goto or_final_or_event_1964_66_1_end;
-        bosssyntaxvalues_3598_instances.empty_selection();
-        if (or_temp_result_1964_66_0 || or_temp_result_1964_66_1) {
-            bosssyntaxvalues_3598_instances.restore_selection();
-        }
-        FrameObject * single_instance_1964_66_0; single_instance_1964_66_0 = NULL;
-        // select single: true false false
-        bossmorphernode2_3608_instances.clear_selection();
-        for (ObjectIterator p_it(bossmorphernode2_3608_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_hazardshockwave_1648(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1964_66_0 == NULL)
-                    single_instance_1964_66_0 = new_obj;
-            }
-        }
-        if (single_instance_1964_66_0 == NULL) {
-            single_instance_1964_66_0 = add_object(create_hazardshockwave_1648(0, 0), 0);
-            single_instance_1964_66_0->destroy();
-        }
-        ((Active*)((Active*)single_instance_1964_66_0))->set_y(((Active*)get_single(bosssyntaxvalues_3598_instances, default_active_instance))->get_y());
-        ((Active*)((Active*)single_instance_1964_66_0))->set_direction(0);
-        ((Active*)((Active*)single_instance_1964_66_0))->alterables->values.set(1, 40);
-    }
-    or_final_or_event_1964_66_1_end: ;
-}
-void Frames::event_func_14499()
-{
-    // event 1965_66
-    bool or_result_1965_66 = false;
-    bool or_temp_result_1965_66_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1965_66_0_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) >= (180))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) < (270))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1965_66_0_end;
-        or_result_1965_66 = true;
-        or_temp_result_1965_66_0 = true;
-    }
-    or_event_1965_66_0_end: ;
-    bosssyntaxvalues_3598_instances.clear_saved_selection();
-    if (or_temp_result_1965_66_0) {
-        bosssyntaxvalues_3598_instances.save_selection();
-    }
-    // event 1965_66
-    bool or_temp_result_1965_66_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1965_66_1_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) > (0.5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) < (30))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1965_66_1_end;
-        or_result_1965_66 = true;
-        or_temp_result_1965_66_1 = true;
-        or_event_1965_66_1_end: ;
-        if (or_temp_result_1965_66_1) {
-            bosssyntaxvalues_3598_instances.save_selection();
-        }
-        if (!or_result_1965_66) goto or_final_or_event_1965_66_1_end;
-        bosssyntaxvalues_3598_instances.empty_selection();
-        if (or_temp_result_1965_66_0 || or_temp_result_1965_66_1) {
-            bosssyntaxvalues_3598_instances.restore_selection();
-        }
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(1);
-        }
-        FrameObject * single_instance_1965_66_0; single_instance_1965_66_0 = NULL;
-        // select single: true false false
-        bossmorphernode1_3609_instances.clear_selection();
-        for (ObjectIterator p_it(bossmorphernode1_3609_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_effectsexplosion01_326(parent->x + 4, parent->y + 8), parent->layer);
-                if (single_instance_1965_66_0 == NULL)
-                    single_instance_1965_66_0 = new_obj;
-            }
-        }
-        if (single_instance_1965_66_0 == NULL) {
-            single_instance_1965_66_0 = add_object(create_effectsexplosion01_326(0, 0), 0);
-            single_instance_1965_66_0->destroy();
-        }
-        ((Active*)((Active*)single_instance_1965_66_0))->force_speed(100);
-        media.play_id(SOUND_COMMON_SLAM2_132, -1, 1);
-        media.play_id(SOUND_MORPHER4_387, -1, 1);
-        FrameObject * single_instance_1965_66_1; single_instance_1965_66_1 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossmorphernode1_3609_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_hazardshockwave_1648(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1965_66_1 == NULL)
-                    single_instance_1965_66_1 = new_obj;
-            }
-        }
-        if (single_instance_1965_66_1 == NULL) {
-            single_instance_1965_66_1 = add_object(create_hazardshockwave_1648(0, 0), 0);
-            single_instance_1965_66_1->destroy();
-        }
-        ((Active*)((Active*)single_instance_1965_66_1))->set_y(((Active*)get_single(bosssyntaxvalues_3598_instances, default_active_instance))->get_y());
-        ((Active*)((Active*)single_instance_1965_66_1))->set_direction(16);
-        ((Active*)((Active*)single_instance_1965_66_1))->alterables->values.set(1, 40);
-    }
-    or_final_or_event_1965_66_1_end: ;
-}
-void Frames::event_func_14500()
-{
-    // event 1966_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1966_66_end;
-        effectsexplosion01_326_instances.clear_selection();
-        for (ObjectIterator it(effectsexplosion01_326_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-12);
-        }
-    }
-    event_1966_66_end: ;
-}
-void Frames::event_func_14501()
-{
-    // event 1967_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1967_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(3)) >= (1))) goto event_1967_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(16)) == (0))) goto event_1967_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(16, 1);
-    }
-    event_1967_66_end: ;
-}
-void Frames::event_func_14502()
-{
-    // event 1968_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1968_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(3)) >= (1))) goto event_1968_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(16)) != (0))) goto event_1968_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.add(10, ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(16)*6);
-    }
-    event_1968_66_end: ;
-}
-void Frames::event_func_14503()
-{
-    // event 1969_66
-    bool or_result_1969_66 = false;
-    bool or_temp_result_1969_66_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1969_66_0_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(16)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) > (frame_left()+396))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1969_66_0_end;
-        or_result_1969_66 = true;
-        or_temp_result_1969_66_0 = true;
-    }
-    or_event_1969_66_0_end: ;
-    bosssyntaxvalues_3598_instances.clear_saved_selection();
-    if (or_temp_result_1969_66_0) {
-        bosssyntaxvalues_3598_instances.save_selection();
-    }
-    // event 1969_66
-    bool or_temp_result_1969_66_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto or_event_1969_66_1_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(16)) == (-1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) < (frame_left()+30))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_1969_66_1_end;
-        or_result_1969_66 = true;
-        or_temp_result_1969_66_1 = true;
-        or_event_1969_66_1_end: ;
-        if (or_temp_result_1969_66_1) {
-            bosssyntaxvalues_3598_instances.save_selection();
-        }
-        if (!or_result_1969_66) goto or_final_or_event_1969_66_1_end;
-        bosssyntaxvalues_3598_instances.empty_selection();
-        if (or_temp_result_1969_66_0 || or_temp_result_1969_66_1) {
-            bosssyntaxvalues_3598_instances.restore_selection();
-        }
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(16, 0-((Active*)*it)->alterables->values.get(16));
-        }
-    }
-    or_final_or_event_1969_66_1_end: ;
-}
-void Frames::event_func_14504()
-{
-    // event 1970_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1970_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(4)) < (1))) goto event_1970_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1830_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(9, 1);
+            ((Active*)*it)->alterables->values.set(7, 0);
             ((Active*)*it)->alterables->values.set(2, 0);
-        }
-    }
-    event_1970_66_end: ;
-}
-void Frames::event_func_14505()
-{
-    // event 1971_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1971_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(4)) >= (1))) goto event_1971_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*19+frame_left()+440)*0.05);
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(2, 1);
-        }
-    }
-    event_1971_66_end: ;
-}
-void Frames::event_func_14506()
-{
-    // event 1972_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1972_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (40))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1972_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(2, 1);
-            ((Active*)*it)->alterables->values.set(3, 1);
-        }
-    }
-    event_1972_66_end: ;
-}
-void Frames::event_func_14507()
-{
-    // event 1973_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1973_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (100))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1973_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(2, 1);
-            ((Active*)*it)->alterables->values.set(3, 2);
-        }
-    }
-    event_1973_66_end: ;
-}
-void Frames::event_func_14508()
-{
-    // event 1974_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1974_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1974_66_end;
-        FrameObject * single_instance_1974_66_0; single_instance_1974_66_0 = NULL;
-        // select single: true false false
-        bossmorpherorb2_3596_instances.clear_selection();
-        for (ObjectIterator p_it(bossmorpherorb2_3596_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_bosssyntaxelecball_3582(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1974_66_0 == NULL)
-                    single_instance_1974_66_0 = new_obj;
-            }
-        }
-        if (single_instance_1974_66_0 == NULL) {
-            single_instance_1974_66_0 = add_object(create_bosssyntaxelecball_3582(0, 0), 0);
-            single_instance_1974_66_0->destroy();
-        }
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
             ((Active*)*it)->alterables->values.set(3, 0);
         }
-        media.play_id(SOUND_ZAPPER_60, -1, 1);
     }
-    event_1974_66_end: ;
+    event_1830_64_end: ;
 }
-void Frames::event_func_14509()
+void Frames::event_func_14586()
 {
-    // event 1975_66
+    // event 1831_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1975_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1831_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (3))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1831_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(10, (((Active*)*it)->alterables->values.get(10)*9+((Active*)*it)->get_x())*0.1);
+            ((Active*)*it)->alterables->values.set(11, (((Active*)*it)->alterables->values.get(11)*9+((Active*)*it)->get_y())*0.1);
+            ((Active*)*it)->alterables->values.add(7, 1);
+        }
+    }
+    event_1831_64_end: ;
+}
+void Frames::event_func_14587()
+{
+    // event 1832_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1832_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->get_y()) > (height))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1832_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1832_64_end: ;
+}
+void Frames::event_func_14588()
+{
+    // event 1833_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1833_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->get_y()) < (((Active*)get_instance(cameralimitbosstop_440_instances, default_active_instance))->get_y()-40))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1833_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1833_64_end: ;
+}
+void Frames::event_func_14589()
+{
+    // event 1834_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1834_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->get_x()) < (((Active*)get_instance(cameralimitbossleft_438_instances, default_active_instance))->get_x()-40))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1834_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1834_64_end: ;
+}
+void Frames::event_func_14590()
+{
+    // event 1835_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1835_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->get_x()) > (((Active*)get_instance(cameralimitbossright_439_instances, default_active_instance))->get_x()+40))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1835_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1835_64_end: ;
+}
+void Frames::event_func_14591()
+{
+    // event 1836_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1836_64_end;
+        bossdailcardeffect_3368_instances.clear_selection();
+        player_406_instances.clear_selection();
+        if (!check_overlap(bossdailcardeffect_3368_instances, player_406_instances)) goto event_1836_64_end;
+        for (ObjectIterator it(bossdailcardeffect_3368_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) >= (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(0)) <= (3))) { it.deselect(); continue; }
+        }
+        if (!bossdailcardeffect_3368_instances.has_selection()) goto event_1836_64_end;
+        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1836_64_end;
+        if (!((((Active*)get_instance(playerothers_128_instances))->alterables->values.get(4)) <= (0))) goto event_1836_64_end;
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
+        ((Active*)get_instance(guilifebasemeter_130_instances))->alterables->values.add(1, 10);
+    }
+    event_1836_64_end: ;
+}
+void Frames::event_func_14592()
+{
+    // event 1837_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1837_64_end;
+        bossdailcardtrail_3367_instances.clear_selection();
+        player_406_instances.clear_selection();
+        if (!check_overlap(bossdailcardtrail_3367_instances, player_406_instances)) goto event_1837_64_end;
+        for (ObjectIterator it(bossdailcardtrail_3367_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) >= (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(0)) <= (3))) { it.deselect(); continue; }
+        }
+        if (!bossdailcardtrail_3367_instances.has_selection()) goto event_1837_64_end;
+        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1837_64_end;
+        if (!((((Active*)get_instance(playerothers_128_instances))->alterables->values.get(4)) <= (0))) goto event_1837_64_end;
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
+        ((Active*)get_instance(guilifebasemeter_130_instances))->alterables->values.add(1, 10);
+    }
+    event_1837_64_end: ;
+}
+void Frames::event_func_14593()
+{
+    // event 1838_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1838_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
             if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1975_66_end;
-        FrameObject * single_instance_1975_66_0; single_instance_1975_66_0 = NULL;
-        // select single: true false false
-        bossmorpherorb2_3596_instances.clear_selection();
-        for (ObjectIterator p_it(bossmorpherorb2_3596_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_bosssyntaxelecball_3582(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1975_66_0 == NULL)
-                    single_instance_1975_66_0 = new_obj;
-            }
-        }
-        if (single_instance_1975_66_0 == NULL) {
-            single_instance_1975_66_0 = add_object(create_bosssyntaxelecball_3582(0, 0), 0);
-            single_instance_1975_66_0->destroy();
-        }
-        ((Active*)((Active*)single_instance_1975_66_0))->alterables->values.set(2, 1);
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(3, 0);
-        }
-        media.play_id(SOUND_ZAPPER_60, -1, 1);
-    }
-    event_1975_66_end: ;
-}
-void Frames::event_func_14510()
-{
-    // event 1976_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1976_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (120))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1976_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 0);
-        }
-    }
-    event_1976_66_end: ;
-}
-void Frames::event_func_14511()
-{
-    // event 1977_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1977_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) < (1))) goto event_1977_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(4, 0);
-            ((Active*)*it)->alterables->values.set(5, 0);
-        }
-    }
-    event_1977_66_end: ;
-}
-void Frames::event_func_14512()
-{
-    // event 1978_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1978_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_1978_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(4)) == (3))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1978_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*19+frame_left()+60)*0.05);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(11, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(11)*9+((Active*)get_instance(bosssyntaxvalues_3598_instances))->get_y()-54)*0.1);
-    }
-    event_1978_66_end: ;
-}
-void Frames::event_func_14513()
-{
-    // event 1979_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1979_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_1979_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(4)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1979_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*19+frame_left()+396)*0.05);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(11, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(11)*9+((Active*)get_instance(bosssyntaxvalues_3598_instances))->get_y()-54)*0.1);
-    }
-    event_1979_66_end: ;
-}
-void Frames::event_func_14514()
-{
-    // event 1980_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1980_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_1980_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(4)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1980_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*19+frame_left()+376)*0.05);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(11, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(11)*9+((Active*)get_instance(bosssyntaxvalues_3598_instances))->get_y()-120)*0.1);
-    }
-    event_1980_66_end: ;
-}
-void Frames::event_func_14515()
-{
-    // event 1981_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1981_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_1981_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(4)) == (2))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1981_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*19+frame_left()+40)*0.05);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(11, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(11)*9+((Active*)get_instance(bosssyntaxvalues_3598_instances))->get_y()-120)*0.1);
-    }
-    event_1981_66_end: ;
-}
-void Frames::event_func_14516()
-{
-    // event 1982_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1)) goto event_1982_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_1982_66_end;
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherbody_3610_instances.has_selection()) goto event_1982_66_end;
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(4, (((Active*)*it)->alterables->values.get(4)+1)%MathHelper()%4);
-            ((Active*)*it)->alterables->values.set(5, 0);
-        }
-        media.play_id(SOUND_MORPHER2_385, -1, 1);
-    }
-    event_1982_66_end: ;
-}
-void Frames::event_func_14517()
-{
-    // event 1983_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1983_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (3))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_1983_66_end;
-        if (not_always_1983_66 > loop_count) {
-            not_always_1983_66 = loop_count + 2;
-            goto event_1983_66_end;
-        }
-        not_always_1983_66 = loop_count + 2;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->strings.set(0, str_5234_230);
-    }
-    event_1983_66_end: ;
-}
-void Frames::event_func_14518()
-{
-    // event 1984_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1984_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_1984_66_end;
-        if (not_always_1984_66 > loop_count) {
-            not_always_1984_66 = loop_count + 2;
-            goto event_1984_66_end;
-        }
-        not_always_1984_66 = loop_count + 2;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->strings.set(0, str_752_231);
-    }
-    event_1984_66_end: ;
-}
-void Frames::event_func_14519()
-{
-    // event 1985_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1985_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_1985_66_end;
-        if (not_always_1985_66 > loop_count) {
-            not_always_1985_66 = loop_count + 2;
-            goto event_1985_66_end;
-        }
-        not_always_1985_66 = loop_count + 2;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->strings.set(0, str_62754_232);
-    }
-    event_1985_66_end: ;
-}
-void Frames::event_func_14520()
-{
-    // event 1986_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1986_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.add(15, 1);
-    }
-    event_1986_66_end: ;
-}
-void Frames::event_func_14521()
-{
-    // event 1987_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1987_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (0))) goto event_1987_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (60))) goto event_1987_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(10, (((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)*9+frame_left()+80)*0.1);
-    }
-    event_1987_66_end: ;
-}
-void Frames::event_func_14522()
-{
-    // event 1988_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1988_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (0))) goto event_1988_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (90))) goto event_1988_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-    }
-    event_1988_66_end: ;
-}
-void Frames::event_func_14523()
-{
-    // event 1989_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1989_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (1))) goto event_1989_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(0, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(0)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(1, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(1)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(2, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(2)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(3, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(3)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(4, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(4)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(5, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(5)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(6, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)-0.05, 0));
-    }
-    event_1989_66_end: ;
-}
-void Frames::event_func_14524()
-{
-    // event 1990_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1990_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (1))) goto event_1990_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (1))) goto event_1990_66_end;
-        if (not_always_1990_66 > loop_count) {
-            not_always_1990_66 = loop_count + 2;
-            goto event_1990_66_end;
-        }
-        not_always_1990_66 = loop_count + 2;
-        media.play_id(SOUND_MORPHER1_384, -1, 1);
-    }
-    event_1990_66_end: ;
-}
-void Frames::event_func_14525()
-{
-    // event 1991_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1991_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (1))) goto event_1991_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (20))) goto event_1991_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, string_to_number(mid_string(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->strings.get(0), ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(17), 1)));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.add(17, 1);
-    }
-    event_1991_66_end: ;
-}
-void Frames::event_func_14526()
-{
-    // event 1992_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1992_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (1))) goto event_1992_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(17)) >= (string_size(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->strings.get(0))))) goto event_1992_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(17, 0);
-    }
-    event_1992_66_end: ;
-}
-void Frames::event_func_14527()
-{
-    // event 1993_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1993_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (2))) goto event_1993_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(1, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(1)+0.05, 1));
-    }
-    event_1993_66_end: ;
-}
-void Frames::event_func_14528()
-{
-    // event 1994_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1994_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (2))) goto event_1994_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (180))) goto event_1994_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_1994_66_end: ;
-}
-void Frames::event_func_14529()
-{
-    // event 1995_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1995_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (3))) goto event_1995_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(0, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(0)+0.05, 1));
-    }
-    event_1995_66_end: ;
-}
-void Frames::event_func_14530()
-{
-    // event 1996_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1996_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (3))) goto event_1996_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (180))) goto event_1996_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_1996_66_end: ;
-}
-void Frames::event_func_14531()
-{
-    // event 1997_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1997_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (4))) goto event_1997_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(2, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(2)+0.05, 1));
-    }
-    event_1997_66_end: ;
-}
-void Frames::event_func_14532()
-{
-    // event 1998_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1998_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (4))) goto event_1998_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (1))) goto event_1998_66_end;
-        if (not_always_1998_66 > loop_count) {
-            not_always_1998_66 = loop_count + 2;
-            goto event_1998_66_end;
-        }
-        not_always_1998_66 = loop_count + 2;
-        media.play_id(SOUND_MORPHER5_388, -1, 1);
-    }
-    event_1998_66_end: ;
-}
-void Frames::event_func_14533()
-{
-    // event 1999_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_1999_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (4))) goto event_1999_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (240))) goto event_1999_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_1999_66_end: ;
-}
-void Frames::event_func_14534()
-{
-    // event 2000_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2000_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (5))) goto event_2000_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(3, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(3)+0.05, 1));
-    }
-    event_2000_66_end: ;
-}
-void Frames::event_func_14535()
-{
-    // event 2001_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2001_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (5))) goto event_2001_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (200))) goto event_2001_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_2001_66_end: ;
-}
-void Frames::event_func_14536()
-{
-    // event 2002_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2002_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (6))) goto event_2002_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(4, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(4)+0.05, 1));
-    }
-    event_2002_66_end: ;
-}
-void Frames::event_func_14537()
-{
-    // event 2003_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2003_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (6))) goto event_2003_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (380))) goto event_2003_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_2003_66_end: ;
-}
-void Frames::event_func_14538()
-{
-    // event 2004_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2004_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (7))) goto event_2004_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(6, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)+0.025, 1));
-    }
-    event_2004_66_end: ;
-}
-void Frames::event_func_14539()
-{
-    // event 2005_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2005_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) == (7))) goto event_2005_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (285))) goto event_2005_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-    }
-    event_2005_66_end: ;
-}
-void Frames::event_func_14540()
-{
-    // event 2006_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2006_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2006_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.disable(6);
-            ((Active*)*it)->alterables->values.set(0, 50);
-            ((Active*)*it)->alterables->values.set(2, 100);
-            ((Active*)*it)->alterables->values.sub(3, 1);
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 1);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(17, 0);
-        media.stop_sample(SOUND_COMMON_STRIKE_23);
-        media.play_id(SOUND_COMMON_BOSSHIT_47, -1, 1);
-    }
-    event_2006_66_end: ;
-}
-void Frames::event_func_14541()
-{
-    // event 2007_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2007_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (5))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2007_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction((((Active*)*it)->alterables->values.get(2)/MathHelper()/2)%MathHelper()%2);
-        }
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction((((Active*)get_single(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->alterables->values.get(2)/MathHelper()/2)%MathHelper()%2);
-        }
-    }
-    event_2007_66_end: ;
-}
-void Frames::event_func_14542()
-{
-    // event 2008_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2008_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (5))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2008_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-    }
-    event_2008_66_end: ;
-}
-void Frames::event_func_14543()
-{
-    // event 2009_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2009_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) <= (0))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2009_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) < (12))) goto event_2009_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(9, 12);
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 999);
-        }
-            group_main_engine_level_specific_methods_bosses_boss_morpher_attacks_1 = false;
-    
-        functionmusic_243_instances.clear_selection();
-        for (ObjectIterator it(functionmusic_243_instances); !it.end(); ++it) {
-            ((ArrayObject*)*it)->set_string(str_stop_music_83);
-            ((ArrayObject*)*it)->data.x_pos++;
-        }
-        queuemusic_244_instances.clear_selection();
-        for (ObjectIterator it(queuemusic_244_instances); !it.end(); ++it) {
-            ((ArrayObject*)*it)->clear();
-        }
-        ((Active*)get_instance(guipause_470_instances))->alterables->values.set(1, 6);
-        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(24, 0);
-        if (!group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1) {
-            group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1 = true;
-        }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(15, 0);
-    }
-    event_2009_66_end: ;
-}
-void Frames::event_func_14544()
-{
-    // event 2010_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1)) goto event_2010_66_end;
-        effectspeedback_2151_instances.clear_selection();
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
             if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
         }
-        if (!effectspeedback_2151_instances.has_selection()) goto event_2010_66_end;
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) <= (1))) { it.deselect(); continue; }
+        if (!bossdail_3375_instances.has_selection()) goto event_1838_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2010_66_end;
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(1);
-            ((Active*)*it)->set_x_scale(15);
-            ((Active*)*it)->set_y_scale(8);
+        bossdailcardtrail_3367_instances.clear_selection();
+        for (ObjectIterator it(bossdailcardtrail_3367_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->blend_color.set_semi_transparency(128);
-        }
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(true);
+        bossdailcardeffect_3368_instances.clear_selection();
+        for (ObjectIterator it(bossdailcardeffect_3368_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
     }
-    event_2010_66_end: ;
+    event_1838_64_end: ;
 }
-void Frames::event_func_14545()
+void Frames::event_func_14594()
 {
-    // event 2011_66
+    // event 1839_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1)) goto event_2011_66_end;
-        effectspeedback_2151_instances.clear_selection();
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (80))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1839_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
         }
-        if (!effectspeedback_2151_instances.has_selection()) goto event_2011_66_end;
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 0.5);
-        }
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->blend_color.set_semi_transparency(128-((Active*)*it)->alterables->values.get(0));
-        }
-    }
-    event_2011_66_end: ;
-}
-void Frames::event_func_14546()
-{
-    // event 2012_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1)) goto event_2012_66_end;
-        effectspeedback_2151_instances.clear_selection();
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
-        }
-        if (!effectspeedback_2151_instances.has_selection()) goto event_2012_66_end;
-        effectspeedline_2149_instances.clear_selection();
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            ((Active*)*it)->blend_color.set_semi_transparency(128-((Active*)get_single(effectspeedback_2151_instances, it.current_index, default_active_instance))->alterables->values.get(0)*1.5);
-        }
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-32);
-        }
-    }
-    event_2012_66_end: ;
-}
-void Frames::event_func_14547()
-{
-    // event 2013_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1)) goto event_2013_66_end;
-        effectspeedback_2151_instances.clear_selection();
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
-        }
-        if (!effectspeedback_2151_instances.has_selection()) goto event_2013_66_end;
-        effectspeedline_2149_instances.empty_selection();
+        if (!bossdail_3375_instances.has_selection()) goto event_1839_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
         // select single: false false false
         {
             FrameObject * new_obj;
-            new_obj = add_object(create_effectspeedline_2149(660, 4), 0);
-            effectspeedline_2149_instances.add_back();
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
         }
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_y(frame_top()+randrange_event(240));
-            ((Active*)*it)->set_x_scale(8);
+        FrameObject * single_instance_1839_64_1; single_instance_1839_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1839_64_1 == NULL)
+                    single_instance_1839_64_1 = new_obj;
+            }
         }
+        if (single_instance_1839_64_1 == NULL) {
+            single_instance_1839_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1839_64_1->destroy();
+        }
+        FrameObject * single_instance_1839_64_2; single_instance_1839_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1839_64_2 == NULL)
+                    single_instance_1839_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1839_64_2 == NULL) {
+            single_instance_1839_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1839_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1839_64_2))->alterables->values.set(3, 8);
+        ((Active*)((Active*)single_instance_1839_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1839_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1839_64_2))->alterables->flags.enable(1);
     }
-    event_2013_66_end: ;
+    event_1839_64_end: ;
 }
-void Frames::event_func_14548()
+void Frames::event_func_14595()
 {
-    // event 2014_66
+    // event 1840_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1)) goto event_2014_66_end;
-        effectspeedline_2149_instances.clear_selection();
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_x()) < (-50))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1840_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
         }
-        if (!effectspeedline_2149_instances.has_selection()) goto event_2014_66_end;
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-    }
-    event_2014_66_end: ;
-}
-void Frames::event_func_14549()
-{
-    // event 2015_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2015_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(1, 1);
-            ((Active*)*it)->alterables->values.add(2, 1);
-        }
-    }
-    event_2015_66_end: ;
-}
-void Frames::event_func_14550()
-{
-    // event 2016_66
-    bool or_result_2016_66 = false;
-    bool or_temp_result_2016_66_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto or_event_2016_66_0_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto or_event_2016_66_0_end;
-        or_result_2016_66 = true;
-        or_temp_result_2016_66_0 = true;
-    }
-    or_event_2016_66_0_end: ;
-    bosstrainbream_3581_instances.clear_saved_selection();
-    if (or_temp_result_2016_66_0) {
-        bosstrainbream_3581_instances.save_selection();
-    }
-    // event 2016_66
-    bool or_temp_result_2016_66_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto or_event_2016_66_1_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (6))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto or_event_2016_66_1_end;
-        or_result_2016_66 = true;
-        or_temp_result_2016_66_1 = true;
-        or_event_2016_66_1_end: ;
-        if (or_temp_result_2016_66_1) {
-            bosstrainbream_3581_instances.save_selection();
-        }
-        if (!or_result_2016_66) goto or_final_or_event_2016_66_1_end;
-        bosstrainbream_3581_instances.clear_selection();
-        if (or_temp_result_2016_66_0 || or_temp_result_2016_66_1) {
-            bosstrainbream_3581_instances.restore_selection();
-        }
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()+12);
-        }
-    }
-    or_final_or_event_2016_66_1_end: ;
-}
-void Frames::event_func_14551()
-{
-    // event 2017_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2017_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->get_x()) > (((Active*)get_instance(bosssyntaxvalues_3598_instances))->get_x()-112))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2017_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(8);
-            ((Active*)*it)->alterables->values.add(0, 1);
-            ((Active*)*it)->alterables->values.set(1, 0);
-            ((Active*)*it)->move_front();
-        }
-    }
-    event_2017_66_end: ;
-}
-void Frames::event_func_14552()
-{
-    // event 2018_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2018_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (10))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2018_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(24);
-            ((Active*)*it)->alterables->values.add(0, 1);
-            ((Active*)*it)->alterables->values.set(1, 0);
-        }
-    }
-    event_2018_66_end: ;
-}
-void Frames::event_func_14553()
-{
-    // event 2019_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2019_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (2))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2019_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()+8);
-        }
-    }
-    event_2019_66_end: ;
-}
-void Frames::event_func_14554()
-{
-    // event 2020_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2020_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (8))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2020_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(8);
-            ((Active*)*it)->alterables->values.add(0, 1);
-            ((Active*)*it)->alterables->values.set(1, 0);
-        }
-    }
-    event_2020_66_end: ;
-}
-void Frames::event_func_14555()
-{
-    // event 2021_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2021_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (3))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (10))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2021_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-            ((Active*)*it)->alterables->values.set(0, 5);
-            ((Active*)*it)->alterables->values.set(1, 0);
-        }
-    }
-    event_2021_66_end: ;
-}
-void Frames::event_func_14556()
-{
-    // event 2022_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2022_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (4))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2022_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()+12);
-        }
-    }
-    event_2022_66_end: ;
-}
-void Frames::event_func_14557()
-{
-    // event 2023_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2023_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (5))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2023_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-12);
-        }
-    }
-    event_2023_66_end: ;
-}
-void Frames::event_func_14558()
-{
-    // event 2026_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2026_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (7))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2026_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()-8);
-        }
-    }
-    event_2026_66_end: ;
-}
-void Frames::event_func_14559()
-{
-    // event 2028_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2028_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        bossmorpherhead_3611_instances.clear_selection();
-        if (!check_overlap(bosstrainbream_3581_instances, bossmorpherhead_3611_instances)) goto event_2028_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (5))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2028_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (0))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(5))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2028_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 5);
-            ((Active*)*it)->alterables->values.set(23, 0);
-            ((Active*)*it)->alterables->values.set(24, 0);
-            ((Active*)*it)->alterables->values.sub(0, 5);
-        }
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_shader(Render::INVERT);
-        }
-        media.play_id(SOUND_COMMON_HIT_2_24, -1, 1);
-    }
-    event_2028_66_end: ;
-}
-void Frames::event_func_14560()
-{
-    // event 2029_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2029_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (3))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (80))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2029_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-    }
-    event_2029_66_end: ;
-}
-void Frames::event_func_14561()
-{
-    // event 2030_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2030_66_end;
-        bosstrainbream_3581_instances.clear_selection();
-        playercharactersensor_400_instances.clear_selection();
-        if (!check_overlap(bosstrainbream_3581_instances, playercharactersensor_400_instances)) goto event_2030_66_end;
-        for (ObjectIterator it(bosstrainbream_3581_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (3))) { it.deselect(); continue; }
-        }
-        if (!bosstrainbream_3581_instances.has_selection()) goto event_2030_66_end;
-        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(17)) == (0))) goto event_2030_66_end;
-        if (!((((Active*)get_instance(playerothers_131_instances))->alterables->values.get(4)) <= (0))) goto event_2030_66_end;
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_133_instances))->alterables->values.add(1, 10);
-    }
-    event_2030_66_end: ;
-}
-void Frames::event_func_14562()
-{
-    // event 2031_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2031_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (10))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxelecball_3582_instances.has_selection()) goto event_2031_66_end;
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 0.5);
-            ((Active*)*it)->set_scale(((Active*)*it)->alterables->values.get(0)*0.1);
-        }
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            FrameObject * parent = ((Active*)get_instance(bossmorpherorb2_3596_instances, it.current_index));
-            if (parent == NULL) goto pos_end_2031_66_0;
-            ((Active*)*it)->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
-            pos_end_2031_66_0: ;
-        }
-    }
-    event_2031_66_end: ;
-}
-void Frames::event_func_14563()
-{
-    // event 2032_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2032_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (10))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxelecball_3582_instances.has_selection()) goto event_2032_66_end;
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 0.5);
-            ((Active*)*it)->set_scale(((Active*)*it)->alterables->values.get(0)*0.1);
-        }
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            FrameObject * parent = ((Active*)get_instance(bossmorpherorb1_3597_instances, it.current_index));
-            if (parent == NULL) goto pos_end_2032_66_0;
-            ((Active*)*it)->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
-            pos_end_2032_66_0: ;
-        }
-    }
-    event_2032_66_end: ;
-}
-void Frames::event_func_14564()
-{
-    // event 2033_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2033_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) >= (10))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxelecball_3582_instances.has_selection()) goto event_2033_66_end;
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(1, 1);
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()+4*(((Active*)*it)->alterables->flags.get(1)*2-1));
-        }
-    }
-    event_2033_66_end: ;
-}
-void Frames::event_func_14565()
-{
-    // event 2034_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2034_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()+cos_deg(((Active*)*it)->alterables->values.get(1)*5)*60*(((Active*)*it)->alterables->values.get(2)*2-1));
-        }
-    }
-    event_2034_66_end: ;
-}
-void Frames::event_func_14566()
-{
-    // event 2035_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2035_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (300))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxelecball_3582_instances.has_selection()) goto event_2035_66_end;
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-    }
-    event_2035_66_end: ;
-}
-void Frames::event_func_14567()
-{
-    // event 2036_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2036_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        playercharactersensor_400_instances.clear_selection();
-        if (!check_overlap(bosssyntaxelecball_3582_instances, playercharactersensor_400_instances)) goto event_2036_66_end;
-        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(17)) == (0))) goto event_2036_66_end;
-        if (!((((Active*)get_instance(playerothers_131_instances))->alterables->values.get(4)) <= (0))) goto event_2036_66_end;
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_133_instances))->alterables->values.add(1, 10);
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(6, 0);
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(1, 0);
-        media.play_id(SOUND_DAMAGE_ELECTRIC_2_373, -1, 1);
-    }
-    event_2036_66_end: ;
-}
-void Frames::event_func_14568()
-{
-    // event 2038_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2038_66_end;
-        bosssyntaxelecball_3582_instances.clear_selection();
-        bossmorpherhead_3611_instances.clear_selection();
-        if (!check_overlap(bosssyntaxelecball_3582_instances, bossmorpherhead_3611_instances)) goto event_2038_66_end;
-        for (ObjectIterator it(bosssyntaxelecball_3582_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
-        }
-        if (!bosssyntaxelecball_3582_instances.has_selection()) goto event_2038_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (0))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(5))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherhead_3611_instances.has_selection()) goto event_2038_66_end;
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 5);
-            ((Active*)*it)->alterables->values.set(23, 0);
-            ((Active*)*it)->alterables->values.set(24, 0);
-            ((Active*)*it)->alterables->values.sub(0, 5);
-        }
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_shader(Render::INVERT);
-        }
-        media.play_id(SOUND_COMMON_HIT_2_24, -1, 1);
-    }
-    event_2038_66_end: ;
-}
-void Frames::event_func_14569()
-{
-    // event 2039_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2039_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_2039_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) < (12))) goto event_2039_66_end;
-        bossmorpherorb1_3597_instances.clear_selection();
-        playercharactersensor_400_instances.clear_selection();
-        if (!check_overlap(bossmorpherorb1_3597_instances, playercharactersensor_400_instances)) goto event_2039_66_end;
-        for (ObjectIterator it(bossmorpherorb1_3597_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherorb1_3597_instances.has_selection()) goto event_2039_66_end;
-        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(17)) == (0))) goto event_2039_66_end;
-        if (!((((Active*)get_instance(playerothers_131_instances))->alterables->values.get(4)) <= (0))) goto event_2039_66_end;
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_133_instances))->alterables->values.add(1, 10);
-    }
-    event_2039_66_end: ;
-}
-void Frames::event_func_14570()
-{
-    // event 2040_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1)) goto event_2040_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)) >= (1))) goto event_2040_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(9)) < (12))) goto event_2040_66_end;
-        bossmorpherorb2_3596_instances.clear_selection();
-        playercharactersensor_400_instances.clear_selection();
-        if (!check_overlap(bossmorpherorb2_3596_instances, playercharactersensor_400_instances)) goto event_2040_66_end;
-        for (ObjectIterator it(bossmorpherorb2_3596_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossmorpherorb2_3596_instances.has_selection()) goto event_2040_66_end;
-        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(17)) == (0))) goto event_2040_66_end;
-        if (!((((Active*)get_instance(playerothers_131_instances))->alterables->values.get(4)) <= (0))) goto event_2040_66_end;
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_133_instances))->alterables->values.add(1, 10);
-    }
-    event_2040_66_end: ;
-}
-void Frames::event_func_14571()
-{
-    // event 2041_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2041_66_end;
-        if (not_always_2041_66 > loop_count) {
-            not_always_2041_66 = loop_count + 2;
-            goto event_2041_66_end;
-        }
-        not_always_2041_66 = loop_count + 2;
-            group_pause_1 = false;
-    
-            group_main_engine_interface_and_post_processing_methods_timer_1 = false;
-    
-    }
-    event_2041_66_end: ;
-}
-void Frames::event_func_14572()
-{
-    // event 2042_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2042_66_end;
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(3, 2);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(4, 30);
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(0, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(0)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(1, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(1)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(2, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(2)+0.05, 1));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(3, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(3)+0.05, 1));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(4, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(4)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(5, get_max(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(5)-0.05, 0));
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.set(6, get_min(((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(6)+0.05, 1));
-    }
-    event_2042_66_end: ;
-}
-void Frames::event_func_14573()
-{
-    // event 2043_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2043_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (60))) goto event_2043_66_end;
-        effectsexplosion02_428_instances.empty_selection();
+        if (!bossdail_3375_instances.has_selection()) goto event_1840_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
         // select single: false false false
         {
             FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_428(0, 0), 3);
-            effectsexplosion02_428_instances.add_back();
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
         }
-        for (ObjectIterator it(effectsexplosion02_428_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_speed(100);
-            ((Active*)*it)->set_x(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_x()-40+randrange_event(81));
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()-40+randrange_event(81));
-            ((Active*)*it)->alterables->flags.enable(0);
+        FrameObject * single_instance_1840_64_1; single_instance_1840_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + -8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1840_64_1 == NULL)
+                    single_instance_1840_64_1 = new_obj;
+            }
         }
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
+        if (single_instance_1840_64_1 == NULL) {
+            single_instance_1840_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1840_64_1->destroy();
+        }
+        FrameObject * single_instance_1840_64_2; single_instance_1840_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1840_64_2 == NULL)
+                    single_instance_1840_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1840_64_2 == NULL) {
+            single_instance_1840_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1840_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->values.set(3, 7);
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->values.set(2, -3);
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->values.set(12, -45);
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1840_64_2))->alterables->flags.enable(1);
+    }
+    event_1840_64_end: ;
+}
+void Frames::event_func_14596()
+{
+    // event 1841_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1841_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1841_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
+        }
+        FrameObject * single_instance_1841_64_1; single_instance_1841_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + 8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1841_64_1 == NULL)
+                    single_instance_1841_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1841_64_1 == NULL) {
+            single_instance_1841_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1841_64_1->destroy();
+        }
+        FrameObject * single_instance_1841_64_2; single_instance_1841_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1841_64_2 == NULL)
+                    single_instance_1841_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1841_64_2 == NULL) {
+            single_instance_1841_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1841_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->values.set(3, 7);
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->values.set(2, 3);
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->values.set(12, 45);
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1841_64_2))->alterables->flags.enable(1);
+    }
+    event_1841_64_end: ;
+}
+void Frames::event_func_14597()
+{
+    // event 1842_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1842_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1842_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
+        }
+        FrameObject * single_instance_1842_64_1; single_instance_1842_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + -8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1842_64_1 == NULL)
+                    single_instance_1842_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1842_64_1 == NULL) {
+            single_instance_1842_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1842_64_1->destroy();
+        }
+        FrameObject * single_instance_1842_64_2; single_instance_1842_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1842_64_2 == NULL)
+                    single_instance_1842_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1842_64_2 == NULL) {
+            single_instance_1842_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1842_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->values.set(3, 5);
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->values.set(2, -6);
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->values.set(12, -45);
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1842_64_2))->alterables->flags.enable(1);
+    }
+    event_1842_64_end: ;
+}
+void Frames::event_func_14598()
+{
+    // event 1843_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1843_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1843_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
+        }
+        FrameObject * single_instance_1843_64_1; single_instance_1843_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + 8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1843_64_1 == NULL)
+                    single_instance_1843_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1843_64_1 == NULL) {
+            single_instance_1843_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1843_64_1->destroy();
+        }
+        FrameObject * single_instance_1843_64_2; single_instance_1843_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1843_64_2 == NULL)
+                    single_instance_1843_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1843_64_2 == NULL) {
+            single_instance_1843_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1843_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->values.set(3, 5);
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->values.set(2, 6);
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->values.set(12, 45);
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1843_64_2))->alterables->flags.enable(1);
+    }
+    event_1843_64_end: ;
+}
+void Frames::event_func_14599()
+{
+    // event 1844_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1844_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1844_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
+        }
+        FrameObject * single_instance_1844_64_1; single_instance_1844_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + -8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1844_64_1 == NULL)
+                    single_instance_1844_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1844_64_1 == NULL) {
+            single_instance_1844_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1844_64_1->destroy();
+        }
+        FrameObject * single_instance_1844_64_2; single_instance_1844_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1844_64_2 == NULL)
+                    single_instance_1844_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1844_64_2 == NULL) {
+            single_instance_1844_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1844_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->values.set(3, 3);
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->values.set(2, -9);
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->values.set(12, -45);
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1844_64_2))->alterables->flags.enable(1);
+    }
+    event_1844_64_end: ;
+}
+void Frames::event_func_14600()
+{
+    // event 1845_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1845_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_frame()) == (7))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1845_64_end;
+        bossdailcardtrail_3367_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_bossdailcardtrail_3367(77, -49), 1);
+            bossdailcardtrail_3367_instances.add_back();
+        }
+        FrameObject * single_instance_1845_64_1; single_instance_1845_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcardeffect_3368(parent->get_action_x() - parent->layer->off_x + 8, parent->get_action_y() - parent->layer->off_y + -2), parent->layer);
+                if (single_instance_1845_64_1 == NULL)
+                    single_instance_1845_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1845_64_1 == NULL) {
+            single_instance_1845_64_1 = add_object(create_bossdailcardeffect_3368(0, 0), 0);
+            single_instance_1845_64_1->destroy();
+        }
+        FrameObject * single_instance_1845_64_2; single_instance_1845_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossdailcard_3376(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
+                if (single_instance_1845_64_2 == NULL)
+                    single_instance_1845_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1845_64_2 == NULL) {
+            single_instance_1845_64_2 = add_object(create_bossdailcard_3376(0, 0), 0);
+            single_instance_1845_64_2->destroy();
+        }
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->values.set(3, 3);
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->values.set(2, 9);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(1);
+        }
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->values.set(12, 45);
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->values.set(9, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2));
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->values.set(7, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->flags.get(2)*99);
+        ((Active*)((Active*)single_instance_1845_64_2))->alterables->flags.enable(1);
+        media.play_id(SOUND_SPADE_DRAW_71, -1, 1);
+    }
+    event_1845_64_end: ;
+}
+void Frames::event_func_14601()
+{
+    // event 1846_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1846_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (2))) { it.deselect(); continue; }
+            if (((Active*)(*it))->test_animation(7)) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1846_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 0);
+        }
+    }
+    event_1846_64_end: ;
+}
+void Frames::event_func_14602()
+{
+    // event 1847_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1847_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (40))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1847_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(2, 0);
+            ((Active*)*it)->alterables->values.set(3, 0);
+            ((Active*)*it)->alterables->values.set(7, 0);
+            ((Active*)*it)->alterables->values.set(6, 10);
+            ((Active*)*it)->alterables->values.set(9, 5);
+        }
+        media.stop_sample(SOUND_KUJACKER_CHARGELIGHTNING_271);
+        media.play_id(SOUND_KUJACKER_CHARGELIGHTNING_271, -1, 1);
+    }
+    event_1847_64_end: ;
+}
+void Frames::event_func_14603()
+{
+    // event 1848_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1848_64_end;
+        bossdailcardeffect_3368_instances.clear_selection();
+        for (ObjectIterator it(bossdailcardeffect_3368_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (5))) { it.deselect(); continue; }
+        }
+        if (!bossdailcardeffect_3368_instances.has_selection()) goto event_1848_64_end;
+        for (ObjectIterator it(bossdailcardeffect_3368_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(7);
+        }
+    }
+    event_1848_64_end: ;
+}
+void Frames::event_func_14604()
+{
+    // event 1849_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1849_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (90))) { it.deselect(); continue; }
+        }
+        if (!bosslightning2_2071_instances.has_selection()) goto event_1849_64_end;
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()-64);
+        }
+    }
+    event_1849_64_end: ;
+}
+void Frames::event_func_14605()
+{
+    // event 1850_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1850_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (-90))) { it.deselect(); continue; }
+        }
+        if (!bosslightning2_2071_instances.has_selection()) goto event_1850_64_end;
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()+64);
+        }
+    }
+    event_1850_64_end: ;
+}
+void Frames::event_func_14606()
+{
+    // event 1851_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1851_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) >= (5))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(9)) <= (6))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1851_64_end;
+        {
+            SavedSelection extra_bossdailcard_3376_instances(bossdailcard_3376_instances);
+            for (SavedIterator it(extra_bossdailcard_3376_instances); !it.end(); ++it) {
+                foreach_instance_bolt = ((Active*)*it);
+                foreach_bolt_64();
+            }
+        }
+    }
+    event_1851_64_end: ;
+}
+void Frames::event_func_14607()
+{
+    // event 1854_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1854_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (5))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1854_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%4);
+        }
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(6, get_max(((Active*)*it)->alterables->values.get(6)-0.1, 0));
+        }
+    }
+    event_1854_64_end: ;
+}
+void Frames::event_func_14608()
+{
+    // event 1855_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1855_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_angle(((Active*)*it)->alterables->values.get(0), 0);
+            ((Active*)*it)->alterables->values.add(1, 1);
+        }
+    }
+    event_1855_64_end: ;
+}
+void Frames::event_func_14609()
+{
+    // event 1856_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1856_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (0))) { it.deselect(); continue; }
+        }
+        if (!bosslightning2_2071_instances.has_selection()) goto event_1856_64_end;
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1856_64_end: ;
+}
+void Frames::event_func_14610()
+{
+    // event 1857_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1857_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(1)) > (10))) { it.deselect(); continue; }
+        }
+        if (!bosslightning2_2071_instances.has_selection()) goto event_1857_64_end;
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1857_64_end: ;
+}
+void Frames::event_func_14611()
+{
+    // event 1858_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1858_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (5))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(6)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1858_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(9, 1);
+        }
+        media.stop_sample(SOUND_KUJACKER_LIGHTNING_270);
+        media.play_id(SOUND_KUJACKER_LIGHTNING_270, -1, 1);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_direction(1);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x_scale(43);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_y_scale(24);
+        {
+            ((Active*)get_instance(leveldarksky_2082_instances))->blend_color.set_semi_transparency(64);
+        }
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_visible(true);
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), 15));
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x(frame_left());
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_y(frame_top());
+    }
+    event_1858_64_end: ;
+}
+void Frames::event_func_14612()
+{
+    // event 1859_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1859_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (6))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1859_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(1);
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%6);
+        }
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(7, 1);
+        }
+    }
+    event_1859_64_end: ;
+}
+void Frames::event_func_14613()
+{
+    // event 1860_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1860_64_end;
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(9)) == (6))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (60))) { it.deselect(); continue; }
+        }
+        if (!bossdailcard_3376_instances.has_selection()) goto event_1860_64_end;
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_visible(false);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x_scale(1);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_y_scale(1);
+    }
+    event_1860_64_end: ;
+}
+void Frames::event_func_14614()
+{
+    // event 1861_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1861_64_end;
+        bosslightning2_2071_instances.clear_selection();
+        playercharactersensor_400_instances.clear_selection();
+        if (!check_overlap(bosslightning2_2071_instances, playercharactersensor_400_instances)) goto event_1861_64_end;
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->test_directions(2))) { it.deselect(); continue; }
+        }
+        if (!bosslightning2_2071_instances.has_selection()) goto event_1861_64_end;
+        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1861_64_end;
+        if (!((((Active*)get_instance(playerothers_128_instances))->alterables->values.get(1)) != (3))) goto event_1861_64_end;
+        if (!((((Active*)get_instance(playerothers_128_instances))->alterables->values.get(4)) <= (0))) goto event_1861_64_end;
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
+        ((Active*)get_instance(guilifebasemeter_130_instances))->alterables->values.add(1, 20);
+        ((Active*)get_instance(guilifebasemeter_130_instances))->alterables->values.set(2, 1);
+        media.play_id(SOUND_DAMAGE_ELECTRIC_2_371, -1, 1);
+    }
+    event_1861_64_end: ;
+}
+void Frames::event_func_14615()
+{
+    // event 1862_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1862_64_end;
+        if (!((bossdailcardeffect_3368_instances.size()) > (bossdailcard_3376_instances.size()))) goto event_1862_64_end;
+        bossdailcardeffect_3368_instances.clear_selection();
+        FrameObject * single_instance_1862_64_0; single_instance_1862_64_0 = pick_random(bossdailcardeffect_3368_instances);
+        if (single_instance_1862_64_0 == NULL) goto event_1862_64_end;
+        ((Active*)((Active*)single_instance_1862_64_0))->destroy();
+    }
+    event_1862_64_end: ;
+}
+void Frames::event_func_14616()
+{
+    // event 1863_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1)) goto event_1863_64_end;
+        if (!((bossdailcardtrail_3367_instances.size()) > (bossdailcard_3376_instances.size()))) goto event_1863_64_end;
+        bossdailcardtrail_3367_instances.clear_selection();
+        FrameObject * single_instance_1863_64_0; single_instance_1863_64_0 = pick_random(bossdailcardtrail_3367_instances);
+        if (single_instance_1863_64_0 == NULL) goto event_1863_64_end;
+        ((Active*)((Active*)single_instance_1863_64_0))->destroy();
+    }
+    event_1863_64_end: ;
+}
+void Frames::event_func_14617()
+{
+    // event 1864_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1864_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1864_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
             ((Active*)*it)->set_shader(Render::NONE);
         }
     }
-    event_2043_66_end: ;
+    event_1864_64_end: ;
 }
-void Frames::event_func_14574()
+void Frames::event_func_14618()
 {
-    // event 2044_66
+    // event 1865_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2044_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (60))) goto event_2044_66_end;
-        effectsexplosion06_329_instances.empty_selection();
-        // select single: false false false
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1865_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) > (0))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1865_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(7, 1);
+            ((Active*)*it)->alterables->values.set(0, 500);
+        }
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_shader(Render::NONE);
+        }
+    }
+    event_1865_64_end: ;
+}
+void Frames::event_func_14619()
+{
+    // event 1866_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1866_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) > (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) > (2))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1866_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(6, 2);
+        }
+        FrameObject * single_instance_1866_64_0; single_instance_1866_64_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossdail_3375_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_shieldmagnetic_334(parent->x + 0, parent->y + -32), parent->layer);
+                if (single_instance_1866_64_0 == NULL)
+                    single_instance_1866_64_0 = new_obj;
+            }
+        }
+        if (single_instance_1866_64_0 == NULL) {
+            single_instance_1866_64_0 = add_object(create_shieldmagnetic_334(0, 0), 0);
+            single_instance_1866_64_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_1866_64_0))->alterables->flags.enable(4);
+        ((Active*)((Active*)single_instance_1866_64_0))->force_animation(7);
+    }
+    event_1866_64_end: ;
+}
+void Frames::event_func_14620()
+{
+    // event 1867_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1867_64_end;
+        qualifier_21.clear_selection();
+        for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(4))) { it.deselect(); continue; }
+        }
+        if (!qualifier_21.has_selection()) goto event_1867_64_end;
+        for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+            FrameObject * parent = ((Active*)get_instance(bossdail_3375_instances, it.current_index));
+            if (parent == NULL) goto pos_end_1867_64_0;
+            ((Active*)*it)->set_global_position(parent->get_x() + 0, parent->get_y() + -32);
+            pos_end_1867_64_0: ;
+        }
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(7, 0);
+        }
+    }
+    event_1867_64_end: ;
+}
+void Frames::event_func_14621()
+{
+    // event 1868_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1868_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) == (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(4))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1868_64_end;
+        media.play_id(SOUND_ITEM_SHIELDBREAK_11, -1, 1);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(4);
+        }
+    }
+    event_1868_64_end: ;
+}
+void Frames::event_func_14622()
+{
+    // event 1869_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1869_64_end;
+        qualifier_21.clear_selection();
+        for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(4))) { it.deselect(); continue; }
+        }
+        if (!qualifier_21.has_selection()) goto event_1869_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1869_64_end;
+        if (not_always_1869_64 > loop_count) {
+            not_always_1869_64 = loop_count + 2;
+            goto event_1869_64_end;
+        }
+        not_always_1869_64 = loop_count + 2;
+        for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1869_64_end: ;
+}
+void Frames::event_func_14623()
+{
+    // event 1870_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1870_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) > (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1870_64_end;
         {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion06_329(0, 0), 3);
-            effectsexplosion06_329_instances.add_back();
+            qualifier_21.clear_selection();
+            for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+                if (!((*it)->alterables->flags.is_on(4))) it.deselect();
+            }
         }
-        for (ObjectIterator it(effectsexplosion06_329_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_speed(100);
-            ((Active*)*it)->set_x(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_x()-40+randrange_event(81));
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()-40+randrange_event(81));
-            ((Active*)*it)->alterables->flags.enable(0);
+        for (QualifierIterator it(qualifier_21); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->force_animation(7);
         }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.add(15, 1);
+        media.stop_sample(SOUND_COMMON_HIT_2_24);
+        media.play_id(SOUND_ITEM_SHIELDHIT_315, -1, 1);
     }
-    event_2044_66_end: ;
+    event_1870_64_end: ;
 }
-void Frames::event_func_14575()
+void Frames::event_func_14624()
 {
-    // event 2045_66
+    // event 1871_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2045_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (60))) goto event_2045_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(10)) < (frame_left()+120))) goto event_2045_66_end;
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.add(10, 2);
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1871_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) > (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1871_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(3);
+            ((Active*)*it)->alterables->values.sub(6, 1);
+            ((Active*)*it)->alterables->values.set(2, 30);
+        }
     }
-    event_2045_66_end: ;
+    event_1871_64_end: ;
 }
-void Frames::event_func_14576()
+void Frames::event_func_14625()
 {
-    // event 2046_66
+    // event 1872_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2046_66_end;
-        if (!((global_values->get_int(3)%MathHelper()%4) == (0))) goto event_2046_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (60))) goto event_2046_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (180))) goto event_2046_66_end;
-        effectsexplosion02_428_instances.empty_selection();
-        // select single: false false false
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1872_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(2)) <= (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_on(3))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1872_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.disable(3);
+        }
+    }
+    event_1872_64_end: ;
+}
+void Frames::event_func_14626()
+{
+    // event 1873_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1873_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) <= (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1873_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(3);
+            ((Active*)*it)->alterables->values.set(2, 120);
+        }
+        media.stop_sample(SOUND_COMMON_HIT_2_24);
+        media.play_id(SOUND_COMMON_PLAYERHIT_2_25, -1, 1);
+        media.play_id(SOUND_DAIL_HURT1_355, -1, 1);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+            ((Active*)*it)->alterables->values.add(8, 1);
+        }
+    }
+    event_1873_64_end: ;
+}
+void Frames::event_func_14627()
+{
+    // event 1874_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1874_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) <= (0))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->test_animation(8))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(2)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(8)) < (8))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1874_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(6, 3);
+        }
+        media.play_id(SOUND_ITEM_SHIELDMETAL_2_1, -1, 1);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->alterables->flags.disable(4);
+        }
+    }
+    event_1874_64_end: ;
+}
+void Frames::event_func_14628()
+{
+    // event 1875_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1875_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) >= (3))) { it.deselect(); continue; }
+            if (((Active*)(*it))->test_animation(8)) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1875_64_end;
+        if (once_condition_1875_64) goto event_1875_64_end;
+        once_condition_1875_64 = true;
+        media.play_id(SOUND_DAIL_NOTFINISHED_357, -1, 1);
+    }
+    event_1875_64_end: ;
+}
+void Frames::event_func_14629()
+{
+    // event 1876_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1876_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) >= (5))) { it.deselect(); continue; }
+            if (((Active*)(*it))->test_animation(8)) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1876_64_end;
+        if (once_condition_1876_64) goto event_1876_64_end;
+        once_condition_1876_64 = true;
+        media.play_id(SOUND_DAIL_WHATISTHIS_356, -1, 1);
+    }
+    event_1876_64_end: ;
+}
+void Frames::event_func_14630()
+{
+    // event 1877_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1877_64_end;
+        bossshadebeasteye_3362_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) < (((Active*)get_instance(bossdail_3375_instances, default_active_instance))->alterables->values.get(8)*12))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) == (0))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeasteye_3362_instances.has_selection()) goto event_1877_64_end;
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(7, 1);
+            ((Active*)*it)->restore_frame();
+            ((Active*)*it)->alterables->values.set(8, 50+(((Active*)*it)->alterables->values.get_int(3)%MathHelper()%10)*15);
+        }
+    }
+    event_1877_64_end: ;
+}
+void Frames::event_func_14631()
+{
+    // event 1878_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1878_64_end;
+        bossshadebeasteye_3362_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeasteye_3362_instances.has_selection()) goto event_1878_64_end;
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(7);
+            ((Active*)*it)->alterables->values.sub(8, 1);
+        }
+    }
+    event_1878_64_end: ;
+}
+void Frames::event_func_14632()
+{
+    // event 1879_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1879_64_end;
+        bossshadebeasteye_3362_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(8)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeasteye_3362_instances.has_selection()) goto event_1879_64_end;
+        if (!((((Active*)get_single(bossshadebeasteye_3362_instances, default_active_instance))->alterables->values.get_int(3)%MathHelper()%2) == (1))) goto event_1879_64_end;
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) < (70))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeasteye_3362_instances.has_selection()) goto event_1879_64_end;
+        FrameObject * single_instance_1879_64_0; single_instance_1879_64_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bossshadebeasteye_3362_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_enemybeastiris_3369(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1879_64_0 == NULL)
+                    single_instance_1879_64_0 = new_obj;
+            }
+        }
+        if (single_instance_1879_64_0 == NULL) {
+            single_instance_1879_64_0 = add_object(create_enemybeastiris_3369(0, 0), 0);
+            single_instance_1879_64_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_1879_64_0))->alterables->values.set(4, (((Active*)get_single(bossshadebeasteye_3362_instances, default_active_instance))->get_x()-((Active*)get_instance(bossdailspawnpoint_3372_instances))->get_x())*0.05);
+        ((Active*)((Active*)single_instance_1879_64_0))->alterables->values.set(22, ((((Active*)get_single(bossshadebeasteye_3362_instances, default_active_instance))->alterables->values.get_int(3)/MathHelper()/2)%MathHelper()%2)*3);
+        ((Active*)((Active*)single_instance_1879_64_0))->alterables->values.set(3, ((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y()-25);
+    }
+    event_1879_64_end: ;
+}
+void Frames::event_func_14633()
+{
+    // event 1880_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1880_64_end;
+        bossshadebeasteye_3362_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(8)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeasteye_3362_instances.has_selection()) goto event_1880_64_end;
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(7, 2);
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(0);
+        }
+    }
+    event_1880_64_end: ;
+}
+void Frames::event_func_14634()
+{
+    // event 1881_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1881_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) >= (7))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(3)) < (9))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1881_64_end;
+        if (not_always_1881_64 > loop_count) {
+            not_always_1881_64 = loop_count + 2;
+            goto event_1881_64_end;
+        }
+        not_always_1881_64 = loop_count + 2;
+        functionmusic_231_instances.clear_selection();
+        for (ObjectIterator it(functionmusic_231_instances); !it.end(); ++it) {
+            ((ArrayObject*)*it)->set_string(str_fadeout_music_2000_73);
+            ((ArrayObject*)*it)->data.x_pos++;
+        }
+            group_main_engine_interface_and_post_processing_methods_timer_1 = false;
+    
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeast_3373_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+        }
+        bossshadebeasttoptooth_3379_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasttoptooth_3379_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+        }
+        bossshadebeastbottomtooth_3380_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastbottomtooth_3380_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+        }
+        bossshadebeastmouth_3377_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastmouth_3377_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+        }
+        media.play_id(SOUND_COMMON_BOSSHIT_47, -1, 1);
+        bossshadebeastcrown_3374_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastcrown_3374_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(8);
+        }
+        controllermusic_133_instances.clear_selection();
+        for (ObjectIterator it(controllermusic_133_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(12, 1);
+        }
+        queuemusic_232_instances.clear_selection();
+        for (ObjectIterator it(queuemusic_232_instances); !it.end(); ++it) {
+            ((ArrayObject*)*it)->clear();
+        }
+        media.play(str_data_voices_42+global_strings->get(11)+str_da_dail_no_ogg_222, 28-1);
+    }
+    event_1881_64_end: ;
+}
+void Frames::event_func_14635()
+{
+    // event 1882_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1882_64_end;
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeast_3373_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->test_animation(8))) { it.deselect(); continue; }
+        }
+        if (!bossshadebeast_3373_instances.has_selection()) goto event_1882_64_end;
+        for (ObjectIterator it(bossshadebeast_3373_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%2);
+        }
+        bossshadebeastmouth_3377_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastmouth_3377_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%2);
+        }
+        bossshadebeasttoptooth_3379_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasttoptooth_3379_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%2);
+        }
+        bossshadebeastbottomtooth_3380_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastbottomtooth_3380_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%2);
+        }
+        bossshadebeastcrown_3374_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastcrown_3374_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_frame((global_values->get_int(3)/MathHelper()/2)%MathHelper()%2);
+        }
+    }
+    event_1882_64_end: ;
+}
+void Frames::event_func_14636()
+{
+    // event 1883_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1883_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) >= (7))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(3)) < (9))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1883_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 9);
+        }
+            group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_beast_movement_1 = false;
+    
+            group_main_engine_interface_and_post_processing_methods_timer_1 = false;
+    
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(24, 0);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+            ((Active*)*it)->alterables->flags.enable(6);
+        }
         {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_428(0, 0), 3);
-            effectsexplosion02_428_instances.add_back();
+            FrameObject * parent = ((Active*)get_single(bossdail_3375_instances));
+            if (parent == NULL) goto pos_end_1883_64_0;
+            ((Active*)get_instance(bossdailfall_3382_instances))->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
+            pos_end_1883_64_0: ;
         }
-        for (ObjectIterator it(effectsexplosion02_428_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_speed(30+randrange_event(30));
-            ((Active*)*it)->set_x(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_x()-40+randrange_event(81));
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()-40+randrange_event(81));
-            ((Active*)*it)->alterables->flags.enable(0);
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(0, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->values.get(23));
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(1, ((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->values.get(24));
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_visible(true);
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(2, ((Active*)get_instance(bossdailfall_3382_instances))->get_x());
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(3, ((Active*)get_instance(bossdailfall_3382_instances))->get_y());
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(4, ((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y());
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.add(5, 1);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(5, 0);
         }
+        ((Active*)get_instance(bossvortex1_3378_instances))->set_visible(false);
+        ((Active*)get_instance(bossvortex2_3381_instances))->set_visible(false);
     }
-    event_2046_66_end: ;
+    event_1883_64_end: ;
 }
-void Frames::event_func_14577()
+void Frames::event_func_14637()
 {
-    // event 2047_66
+    // event 1884_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2047_66_end;
-        if (!((global_values->get_int(3)%MathHelper()%4) == (0))) goto event_2047_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (60))) goto event_2047_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (180))) goto event_2047_66_end;
-        effectsdebris_336_instances.empty_selection();
-        // select single: false false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsdebris_336(0, 0), 3);
-            effectsdebris_336_instances.add_back();
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1884_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
         }
-        for (ObjectIterator it(effectsdebris_336_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_x()-40+randrange_event(81));
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()-40+randrange_event(81));
+        if (!bossdail_3375_instances.has_selection()) goto event_1884_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(10);
+        }
+        enemybeastiris_3369_instances.clear_selection();
+        for (ObjectIterator it(enemybeastiris_3369_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(7, -80);
+        }
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(5, 1);
+        }
+        bossvortexstar_3364_instances.clear_selection();
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
     }
-    event_2047_66_end: ;
+    event_1884_64_end: ;
 }
-void Frames::event_func_14578()
+void Frames::event_func_14638()
 {
-    // event 2048_66
+    // event 1885_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2048_66_end;
-        if (!((global_values->get_int(3)%MathHelper()%4) == (0))) goto event_2048_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (60))) goto event_2048_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (180))) goto event_2048_66_end;
-        effectsexplosion06_329_instances.empty_selection();
-        // select single: false false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion06_329(0, 0), 3);
-            effectsexplosion06_329_instances.add_back();
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1885_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
         }
-        for (ObjectIterator it(effectsexplosion06_329_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_speed(40+randrange_event(30));
-            ((Active*)*it)->set_x(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_x()-40+randrange_event(81));
-            ((Active*)*it)->set_y(((Active*)get_instance(bossmorpherhead_3611_instances, it.current_index, default_active_instance))->get_y()-40+randrange_event(81));
-            ((Active*)*it)->alterables->flags.enable(0);
+        if (!bossdail_3375_instances.has_selection()) goto event_1885_64_end;
+        enemybeastiris_3369_instances.clear_selection();
+        for (ObjectIterator it(enemybeastiris_3369_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(4)) > (-6))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(4)) < (6))) { it.deselect(); continue; }
+        }
+        if (!enemybeastiris_3369_instances.has_selection()) goto event_1885_64_end;
+        for (ObjectIterator it(enemybeastiris_3369_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(2);
+            ((Active*)*it)->alterables->values.set(4, ((Active*)*it)->alterables->values.get(4)*-1.5);
         }
     }
-    event_2048_66_end: ;
+    event_1885_64_end: ;
 }
-void Frames::event_func_14579()
+void Frames::event_func_14639()
 {
-    // event 2049_66
-    bool or_result_2049_66 = false;
-    bool or_temp_result_2049_66_0 = false;
+    // event 1886_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto or_event_2049_66_0_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(15)) < (60))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1886_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1886_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_x(((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(2));
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_y(((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(3));
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.add(2, ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(0));
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.add(3, ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(1));
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(1, get_min(((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(1)+0.3, 15));
+        bossvortexstar_3364_instances.clear_selection();
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_2049_66_0_end;
-        or_result_2049_66 = true;
-        or_temp_result_2049_66_0 = true;
     }
-    or_event_2049_66_0_end: ;
-    bosssyntaxvalues_3598_instances.clear_saved_selection();
-    if (or_temp_result_2049_66_0) {
-        bosssyntaxvalues_3598_instances.save_selection();
-    }
-    // event 2049_66
-    bool or_temp_result_2049_66_1 = false;
+    event_1886_64_end: ;
+}
+void Frames::event_func_14640()
+{
+    // event 1887_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto or_event_2049_66_1_end;
-        if (!((global_values->get_int(3)%MathHelper()%5) == (0))) goto or_event_2049_66_1_end;
-        bosssyntaxvalues_3598_instances.clear_selection();
-        for (ObjectIterator it(bosssyntaxvalues_3598_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(15)) >= (60))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(15)) < (180))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1887_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1887_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(0)) < (0))) goto event_1887_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_direction(0);
+    }
+    event_1887_64_end: ;
+}
+void Frames::event_func_14641()
+{
+    // event 1888_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1888_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1888_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(0)) > (0))) goto event_1888_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_direction(16);
+    }
+    event_1888_64_end: ;
+}
+void Frames::event_func_14642()
+{
+    // event 1889_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1889_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1889_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(2)) <= (((Active*)get_instance(cameralimitbossleft_438_instances, default_active_instance))->get_x()+32))) goto event_1889_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(2, ((Active*)get_instance(cameralimitbossleft_438_instances, default_active_instance))->get_x()+32);
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(0, 0);
+    }
+    event_1889_64_end: ;
+}
+void Frames::event_func_14643()
+{
+    // event 1890_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1890_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1890_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(2)) >= (((Active*)get_instance(cameralimitbossright_439_instances, default_active_instance))->get_x()-32))) goto event_1890_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(2, ((Active*)get_instance(cameralimitbossright_439_instances, default_active_instance))->get_x()-32);
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(0, 0);
+    }
+    event_1890_64_end: ;
+}
+void Frames::event_func_14644()
+{
+    // event 1891_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1891_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(5)) == (1))) goto event_1891_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(3)) >= (((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y()))) goto event_1891_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_y(((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y());
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.add(5, 1);
+        ((Active*)get_instance(bossdailfall_3382_instances))->force_animation(10);
+    }
+    event_1891_64_end: ;
+}
+void Frames::event_func_14645()
+{
+    // event 1892_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1892_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (60))) { it.deselect(); continue; }
         }
-        if (!bosssyntaxvalues_3598_instances.has_selection()) goto or_event_2049_66_1_end;
-        or_result_2049_66 = true;
-        or_temp_result_2049_66_1 = true;
-        or_event_2049_66_1_end: ;
-        if (or_temp_result_2049_66_1) {
-            bosssyntaxvalues_3598_instances.save_selection();
+        if (!bossdail_3375_instances.has_selection()) goto event_1892_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(5, 1);
         }
-        if (!or_result_2049_66) goto or_final_or_event_2049_66_1_end;
-        bosssyntaxvalues_3598_instances.empty_selection();
-        if (or_temp_result_2049_66_0 || or_temp_result_2049_66_1) {
-            bosssyntaxvalues_3598_instances.restore_selection();
+        media.play(str_data_voices_42+global_strings->get(11)+str_da_da_05_03_ogg_223, 28-1);
+        media.lock(28-1);
+    }
+    event_1892_64_end: ;
+}
+void Frames::event_func_14646()
+{
+    // event 1893_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1893_64_end;
+        if (!((global_values->get_int(3)%MathHelper()%6) == (0))) goto event_1893_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (90))) { it.deselect(); continue; }
         }
+        if (!bossdail_3375_instances.has_selection()) goto event_1893_64_end;
         {
-            if (loops == NULL) goto dynamic_2049_66_0_end;
+            if (loops == NULL) goto dynamic_1893_64_0_end;
             DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(randrange_event(3)));
-            if (dyn_it == (*loops).end()) goto dynamic_2049_66_0_end;
+            if (dyn_it == (*loops).end()) goto dynamic_1893_64_0_end;
             DynamicLoop & dyn_loop = dyn_it->second;
             (*dyn_loop.running) = true;
             int times = int(1);
@@ -1816,376 +1678,1133 @@ void Frames::event_func_14579()
                 (*dyn_loop.index)++;
             }
         }
-        dynamic_2049_66_0_end: ;
+        dynamic_1893_64_0_end: ;
         // {}
-        // {(3598, 2): 'bosssyntaxvalues_3598_instances'}
+        // {(3375, 2): 'bossdail_3375_instances'}
+        FrameObject * single_instance_1893_64_1; single_instance_1893_64_1 = NULL;
+        // select single: true false false
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator p_it(bossshadebeast_3373_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectvortexburst_3366(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1893_64_1 == NULL)
+                    single_instance_1893_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1893_64_1 == NULL) {
+            single_instance_1893_64_1 = add_object(create_effectvortexburst_3366(0, 0), 0);
+            single_instance_1893_64_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_1893_64_1))->set_x(((Active*)single_instance_1893_64_1)->get_x()-60+randrange_event(121));
+        ((Active*)((Active*)single_instance_1893_64_1))->set_y(((Active*)single_instance_1893_64_1)->get_y()-60+randrange_event(121));
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), 5));
     }
-    or_final_or_event_2049_66_1_end: ;
+    event_1893_64_end: ;
 }
-void Frames::event_func_14580()
+void Frames::event_func_14647()
 {
-    // event 2050_66
+    // event 1894_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2050_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (60))) goto event_2050_66_end;
-        if (not_always_2050_66 > loop_count) {
-            not_always_2050_66 = loop_count + 2;
-            goto event_2050_66_end;
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1894_64_end;
+        if (!((global_values->get_int(3)%MathHelper()%6) == (3))) goto event_1894_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (90))) { it.deselect(); continue; }
         }
-        not_always_2050_66 = loop_count + 2;
-        ((Active*)get_instance(guipause_470_instances))->alterables->values.set(1, 0);
-        ((Active*)get_instance(guipause_470_instances))->alterables->values.set(2, 0);
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, 640);
+        if (!bossdail_3375_instances.has_selection()) goto event_1894_64_end;
+        FrameObject * single_instance_1894_64_0; single_instance_1894_64_0 = NULL;
+        // select single: true false false
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator p_it(bossshadebeast_3373_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectvortexburst_3366(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1894_64_0 == NULL)
+                    single_instance_1894_64_0 = new_obj;
+            }
         }
-        ((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->flags.enable(6);
+        if (single_instance_1894_64_0 == NULL) {
+            single_instance_1894_64_0 = add_object(create_effectvortexburst_3366(0, 0), 0);
+            single_instance_1894_64_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_1894_64_0))->set_x(((Active*)single_instance_1894_64_0)->get_x()-60+randrange_event(121));
+        ((Active*)((Active*)single_instance_1894_64_0))->set_y(((Active*)single_instance_1894_64_0)->get_y()-60+randrange_event(((Active*)get_instance(bossdailspawnpoint_3372_instances))->get_y()-((Active*)get_single(bossshadebeast_3373_instances, default_active_instance))->get_y()));
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), 5));
     }
-    event_2050_66_end: ;
+    event_1894_64_end: ;
 }
-void Frames::event_func_14581()
+void Frames::event_func_14648()
 {
-    // event 2051_66
+    // event 1895_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2051_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (180))) goto event_2051_66_end;
-        if (not_always_2051_66 > loop_count) {
-            not_always_2051_66 = loop_count + 2;
-            goto event_2051_66_end;
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1895_64_end;
+        if (!((global_values->get_int(3)%MathHelper()%6) == (0))) goto event_1895_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (90))) { it.deselect(); continue; }
         }
-        not_always_2051_66 = loop_count + 2;
-        media.play_id(SOUND_COMMON_EXPLODE1_38, -1, 1);
-        bossmorphernode2_3608_instances.clear_selection();
-        for (ObjectIterator it(bossmorphernode2_3608_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 4);
+        if (!bossdail_3375_instances.has_selection()) goto event_1895_64_end;
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), 5));
+        FrameObject * single_instance_1895_64_0; single_instance_1895_64_0 = NULL;
+        // select single: true false false
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator p_it(bossshadebeast_3373_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectswhiteburst_5(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1895_64_0 == NULL)
+                    single_instance_1895_64_0 = new_obj;
+            }
         }
-        bossmorphergrill2_3606_instances.clear_selection();
-        for (ObjectIterator it(bossmorphergrill2_3606_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 4);
+        if (single_instance_1895_64_0 == NULL) {
+            single_instance_1895_64_0 = add_object(create_effectswhiteburst_5(0, 0), 0);
+            single_instance_1895_64_0->destroy();
         }
-        bossmorphertube1_3604_instances.clear_selection();
-        for (ObjectIterator it(bossmorphertube1_3604_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 4);
-        }
-        bossmorpherwheel3_3601_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel3_3601_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 4);
-        }
-        bossmorpherwheel2_3602_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel2_3602_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 3);
-        }
-        bossmorphergrill1_3607_instances.clear_selection();
-        for (ObjectIterator it(bossmorphergrill1_3607_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 3);
-        }
-        bossmorpherorb1_3597_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherorb1_3597_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 3);
-        }
-        bossmorpherorb2_3596_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherorb2_3596_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 2);
-        }
-        bossmorpherpelvis_3599_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherpelvis_3599_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 2);
-        }
-        bossmorpherwheel4_3600_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel4_3600_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 2);
-        }
-        bossmorphernode1_3609_instances.clear_selection();
-        for (ObjectIterator it(bossmorphernode1_3609_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 2);
-        }
-        bossmorphertube2_3605_instances.clear_selection();
-        for (ObjectIterator it(bossmorphertube2_3605_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 2);
-        }
-        bossmorpherwheel1_3603_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel1_3603_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 1);
-        }
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 1);
-        }
+        ((Active*)((Active*)single_instance_1895_64_0))->set_y(((Active*)single_instance_1895_64_0)->get_y()-60+randrange_event(((Active*)get_instance(bossdailspawnpoint_3372_instances))->get_y()-((Active*)get_single(bossshadebeast_3373_instances, default_active_instance))->get_y()));
+        ((Active*)((Active*)single_instance_1895_64_0))->set_x(((Active*)single_instance_1895_64_0)->get_x()-60+randrange_event(121));
     }
-    event_2051_66_end: ;
+    event_1895_64_end: ;
 }
-void Frames::event_func_14582()
+void Frames::event_func_14649()
 {
-    // event 2052_66
+    // event 1896_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2052_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (180))) goto event_2052_66_end;
-        bossmorpherpelvis_3599_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherpelvis_3599_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.2);
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1896_64_end;
+        if (!((global_values->get_int(3)%MathHelper()%6) == (3))) goto event_1896_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (90))) { it.deselect(); continue; }
         }
-        bossmorpherwheel2_3602_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel2_3602_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.5);
+        if (!bossdail_3375_instances.has_selection()) goto event_1896_64_end;
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), 5));
+        FrameObject * single_instance_1896_64_0; single_instance_1896_64_0 = NULL;
+        // select single: true false false
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator p_it(bossshadebeast_3373_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectswhiteburst_5(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1896_64_0 == NULL)
+                    single_instance_1896_64_0 = new_obj;
+            }
         }
-        bossmorpherwheel4_3600_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel4_3600_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.2);
+        if (single_instance_1896_64_0 == NULL) {
+            single_instance_1896_64_0 = add_object(create_effectswhiteburst_5(0, 0), 0);
+            single_instance_1896_64_0->destroy();
         }
-        bossmorpherwheel3_3601_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel3_3601_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.3);
-        }
-        bossmorpherwheel1_3603_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherwheel1_3603_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.4);
-        }
-        bossmorpherorb2_3596_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherorb2_3596_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.3);
-        }
-        bossmorpherorb1_3597_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherorb1_3597_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.25);
-        }
-        bossmorphertube2_3605_instances.clear_selection();
-        for (ObjectIterator it(bossmorphertube2_3605_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.35);
-        }
-        bossmorphernode2_3608_instances.clear_selection();
-        for (ObjectIterator it(bossmorphernode2_3608_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.45);
-        }
-        bossmorphernode1_3609_instances.clear_selection();
-        for (ObjectIterator it(bossmorphernode1_3609_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.25);
-        }
-        bossmorpherbody_3610_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherbody_3610_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.23);
-        }
-        bossmorphergrill1_3607_instances.clear_selection();
-        for (ObjectIterator it(bossmorphergrill1_3607_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.33);
-        }
-        bossmorphergrill2_3606_instances.clear_selection();
-        for (ObjectIterator it(bossmorphergrill2_3606_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.26);
-        }
-        bossmorphertube1_3604_instances.clear_selection();
-        for (ObjectIterator it(bossmorphertube1_3604_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(23, 0.19);
-        }
+        ((Active*)((Active*)single_instance_1896_64_0))->set_y(((Active*)single_instance_1896_64_0)->get_y()-60+randrange_event(((Active*)get_instance(bossdailspawnpoint_3372_instances))->get_y()-((Active*)get_single(bossshadebeast_3373_instances, default_active_instance))->get_y()));
+        ((Active*)((Active*)single_instance_1896_64_0))->set_x(((Active*)single_instance_1896_64_0)->get_x()-60+randrange_event(121));
     }
-    event_2052_66_end: ;
+    event_1896_64_end: ;
 }
-void Frames::event_func_14583()
+void Frames::event_func_14650()
 {
-    // event 2053_66
+    // event 1897_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2053_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (180))) goto event_2053_66_end;
-        qualifier_30.clear_selection();
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()+((Active*)*it)->alterables->values.get(23)*0.5);
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1897_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (9))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (400))) { it.deselect(); continue; }
         }
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)get_single(bossmorpherbody_3610_instances, it.current_index, default_active_instance))->get_x());
-        }
-    }
-    event_2053_66_end: ;
-}
-void Frames::event_func_14584()
-{
-    // event 2054_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2054_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) >= (180))) goto event_2054_66_end;
-        qualifier_30.clear_selection();
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_x()) < (((Active*)get_instance(minibosspushbeamcannon_3614_instances, default_active_instance))->get_x()+16))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_30.has_selection()) goto event_2054_66_end;
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(6);
-            ((Active*)*it)->alterables->values.set(24, ((Active*)*it)->get_y());
-            ((Active*)*it)->force_animation(7);
-            ((Active*)*it)->restore_frame();
-        }
-        media.play_id(SOUND_DAMAGE_ELECTRIC_2_373, -1, 1);
-    }
-    event_2054_66_end: ;
-}
-void Frames::event_func_14585()
-{
-    // event 2055_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2055_66_end;
-        qualifier_30.clear_selection();
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_30.has_selection()) goto event_2055_66_end;
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(23, 0);
-            ((Active*)*it)->set_x(((Active*)get_instance(minibosspushbeamcannon_3614_instances, it.current_index, default_active_instance))->get_x()+16+randrange_event(4));
-            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(24)+randrange_event(4));
-        }
-    }
-    event_2055_66_end: ;
-}
-void Frames::event_func_14586()
-{
-    // event 2056_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2056_66_end;
-        if (!((global_values->get_int(3)%MathHelper()%2) == (0))) goto event_2056_66_end;
-        qualifier_30.clear_selection();
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_30.has_selection()) goto event_2056_66_end;
-        FrameObject * single_instance_2056_66_0; single_instance_2056_66_0 = pick_random(qualifier_30);
-        if (single_instance_2056_66_0 == NULL) goto event_2056_66_end;
-        effectsdebris_336_instances.empty_selection();
-        // select single: false false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsdebris_336(0, 0), 3);
-            effectsdebris_336_instances.add_back();
-        }
-        for (ObjectIterator it(effectsdebris_336_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(pick_random(5, 0, 1, 2, 3, 4));
-        }
-    }
-    event_2056_66_end: ;
-}
-void Frames::event_func_14587()
-{
-    // event 2057_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2057_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (300))) goto event_2057_66_end;
-        if (not_always_2057_66 > loop_count) {
-            not_always_2057_66 = loop_count + 2;
-            goto event_2057_66_end;
-        }
-        not_always_2057_66 = loop_count + 2;
+        if (!bossdail_3375_instances.has_selection()) goto event_1897_64_end;
         media.play_id(SOUND_COMMON_BOSSEXPLODE_76, -1, 1);
-        levelcardfade_478_instances.empty_selection();
+        levelcardfade_480_instances.empty_selection();
         // select single: false false false
         {
             FrameObject * new_obj;
-            new_obj = add_object(create_levelcardfade_478(0, 0), 7);
-            levelcardfade_478_instances.add_back();
+            new_obj = add_object(create_levelcardfade_480(0, 0), 7);
+            levelcardfade_480_instances.add_back();
         }
-        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+        for (ObjectIterator it(levelcardfade_480_instances); !it.end(); ++it) {
             ((Active*)*it)->set_direction(8);
             ((Active*)*it)->set_x(frame_left());
             ((Active*)*it)->set_y(frame_top());
             ((Active*)*it)->set_x_scale(global_values->get(16));
             ((Active*)*it)->set_y_scale(global_values->get(17));
         }
-        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+        for (ObjectIterator it(levelcardfade_480_instances); !it.end(); ++it) {
             ((Active*)*it)->blend_color.set_semi_transparency(128);
         }
-    }
-    event_2057_66_end: ;
-}
-void Frames::event_func_14588()
-{
-    // event 2058_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2058_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (300))) goto event_2058_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) < (400))) goto event_2058_66_end;
-        levelcardfade_478_instances.clear_selection();
-        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
-            ((Active*)*it)->blend_color.set_semi_transparency(get_max(((Active*)*it)->blend_color.get_semi_transparency()-10, 0));
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(3, 1);
+            ((Active*)*it)->alterables->values.set(5, 0);
         }
-    }
-    event_2058_66_end: ;
-}
-void Frames::event_func_14589()
-{
-    // event 2059_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2059_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (340))) goto event_2059_66_end;
-        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(0)) == (3))) goto event_2059_66_end;
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(0, 2);
-        global_values->set(1, 2);
-    }
-    event_2059_66_end: ;
-}
-void Frames::event_func_14590()
-{
-    // event 2060_66
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2060_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) == (340))) goto event_2060_66_end;
-        qualifier_30.clear_selection();
-        for (QualifierIterator it(qualifier_30); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        bossmorpherhead_3611_instances.clear_selection();
-        for (ObjectIterator it(bossmorpherhead_3611_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        effectspeedback_2151_instances.clear_selection();
-        for (ObjectIterator it(effectspeedback_2151_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        effectspeedline_2149_instances.clear_selection();
-        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        minibosspushbeamcannon_3614_instances.clear_selection();
-        for (ObjectIterator it(minibosspushbeamcannon_3614_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        minibosspushbeam_3615_instances.clear_selection();
-        for (ObjectIterator it(minibosspushbeam_3615_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-            group_main_engine_level_specific_methods_bosses_boss_morpher_speed_lines_1 = false;
+            group_pause_1 = false;
     
-            group_main_engine_scrolling_floor_1 = false;
-    
-            group_main_engine_level_specific_methods_bosses_boss_morpher_scrolling_floor_movement_1 = false;
-    
+        media.unlock(28-1);
+    }
+    event_1897_64_end: ;
+}
+void Frames::event_func_14651()
+{
+    // event 1898_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1898_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (100))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1898_64_end;
+        levelcardfade_480_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_480_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(get_max(((Active*)*it)->blend_color.get_semi_transparency()-8, 0));
+        }
+    }
+    event_1898_64_end: ;
+}
+void Frames::event_func_14652()
+{
+    // event 1899_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1899_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1899_64_end;
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(5, 1);
+        }
+    }
+    event_1899_64_end: ;
+}
+void Frames::event_func_14653()
+{
+    // event 1900_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1900_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (19))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1900_64_end;
+        if (once_condition_1900_64) goto event_1900_64_end;
+        once_condition_1900_64 = true;
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(12, 50);
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(1, 0);
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(6, 0);
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, 1460);
+        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(24, 1192);
         {
             loop_gui_shiftup_running = true;
             int times = int(40);
             loop_gui_shiftup_index = 0;
             while (loop_gui_shiftup_index < times) {
-                loop_gui_shiftup_14();
+                loop_gui_shiftup_64();
                 if (!loop_gui_shiftup_running) break;
                 loop_gui_shiftup_index++;
             }
         }
         // {}
-        // {(2668, 2): 'brevonmechtorso_2668_instances', (3605, 2): 'bossmorphertube2_3605_instances', (3600, 2): 'bossmorpherwheel4_3600_instances', (3610, 2): 'bossmorpherbody_3610_instances', (2673, 2): 'brevonmechfrontarm_2673_instances', (3611, 2): 'bossmorpherhead_3611_instances', (3585, 2): 'effectspeedback_2151_instances', (3596, 2): 'bossmorpherorb2_3596_instances', (3606, 2): 'bossmorphergrill2_3606_instances', (2669, 2): 'brevonmechhead_2669_instances', (2664, 2): 'brevonmechfrontleg_2664_instances', (2639, 2): 'brevonmechbackshoulder_2639_instances', (2674, 2): 'brevonmechfrontclaw_2674_instances', (3607, 2): 'bossmorphergrill1_3607_instances', (3601, 2): 'bossmorpherwheel3_3601_instances', (32796, 2): 'qualifier_30', (2675, 2): 'brevonmechaxle_2675_instances', (2670, 2): 'brevonmechfrontfoot_2670_instances', (3597, 2): 'bossmorpherorb1_3597_instances', (2671, 2): 'brevonmechfrontwing_2671_instances', (3602, 2): 'bossmorpherwheel2_3602_instances', (2665, 2): 'brevonmechabdomen_2665_instances', (2640, 2): 'brevonmechbackclaw_2640_instances', (3603, 2): 'bossmorpherwheel1_3603_instances', (3608, 2): 'bossmorphernode2_3608_instances', (2149, 2): 'effectspeedline_2149_instances', (2666, 2): 'brevonmechfrontleg2_2666_instances', (3599, 2): 'bossmorpherpelvis_3599_instances', (3604, 2): 'bossmorphertube1_3604_instances', (2667, 2): 'brevonmechfrontknee_2667_instances', (3614, 2): 'minibosspushbeamcannon_3614_instances', (2672, 2): 'brevonmechfrontshoulder_2672_instances', (2641, 2): 'brevonmechbackarm_2641_instances', (3615, 2): 'minibosspushbeam_3615_instances', (3609, 2): 'bossmorphernode1_3609_instances', (2663, 2): 'brevonmechbackwing_2663_instances'}
-        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(1, 0);
-        qualifier_0.clear_selection();
-        for (QualifierIterator it(qualifier_0); !it.end(); ++it) {
-            ((SystemBox*)*it)->alterables->values.set(6, 0);
+        // {(3375, 2): 'bossdail_3375_instances'}
+        ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(12, 1);
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(0, ((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_x());
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(1, ((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y()-100);
+        {
+            loop_stop_player_running = true;
+            int times = int(1);
+            loop_stop_player_index = 0;
+            while (loop_stop_player_index < times) {
+                loop_stop_player_14();
+                if (!loop_stop_player_running) break;
+                loop_stop_player_index++;
+            }
         }
+        // {}
+        // {(3375, 2): 'bossdail_3375_instances'}
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskinsashhair_434_instances.clear_selection();
+        for (ObjectIterator it(playerskinsashhair_434_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskincaroltail_461_instances.clear_selection();
+        for (ObjectIterator it(playerskincaroltail_461_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        playerskinmillatail_398_instances.clear_selection();
+        for (ObjectIterator it(playerskinmillatail_398_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(3, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(4, 0);
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(12, 3);
+        bossshadebeast_3373_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeast_3373_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossshadebeasteye_3362_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasteye_3362_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossshadebeastcrown_3374_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastcrown_3374_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossdailcard_3376_instances.clear_selection();
+        for (ObjectIterator it(bossdailcard_3376_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossdailcardtrail_3367_instances.clear_selection();
+        for (ObjectIterator it(bossdailcardtrail_3367_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossshadebeastmouth_3377_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastmouth_3377_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossshadebeasttoptooth_3379_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeasttoptooth_3379_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossshadebeastbottomtooth_3380_instances.clear_selection();
+        for (ObjectIterator it(bossshadebeastbottomtooth_3380_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bosslightning2_2071_instances.clear_selection();
+        for (ObjectIterator it(bosslightning2_2071_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossvortexstar_3364_instances.clear_selection();
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        bossvortexhitzone_3365_instances.clear_selection();
+        for (ObjectIterator it(bossvortexhitzone_3365_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        enemybeastiris_3369_instances.clear_selection();
+        for (ObjectIterator it(enemybeastiris_3369_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_layer(3-1);
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_x(((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_x());
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_y(((Active*)get_instance(cameralimitbossbottom_437_instances, default_active_instance))->get_y()+128);
+        ((Active*)get_instance(bossdailfall_3382_instances))->force_animation(7);
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(7, 0);
+        ((Active*)get_instance(playerreflect_464_instances))->set_visible(false);
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_direction(0);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_visible(false);
     }
-    event_2060_66_end: ;
+    event_1900_64_end: ;
 }
-void Frames::event_func_14591()
+void Frames::event_func_14654()
 {
-    // event 2061_66
+    // event 1901_64
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_1 && group_main_engine_level_specific_methods_bosses_boss_morpher_boss_defeated_1)) goto event_2061_66_end;
-        if (!((((Active*)get_instance(bosssyntaxvalues_3598_instances))->alterables->values.get(15)) > (400))) goto event_2061_66_end;
-        levelcardfade_478_instances.clear_selection();
-        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
-            ((Active*)*it)->blend_color.set_semi_transparency(get_min(((Active*)*it)->blend_color.get_semi_transparency()+1, 128));
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1901_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (20))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1901_64_end;
+        if (once_condition_1901_64) goto event_1901_64_end;
+        once_condition_1901_64 = true;
+        FrameObject * single_instance_1901_64_0; single_instance_1901_64_0 = NULL;
+        // select single: true false false
+        cameralimitbossbottom_437_instances.clear_selection();
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskinsashhair_434(parent->x + -48, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_0 == NULL)
+                    single_instance_1901_64_0 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_0 == NULL) {
+            single_instance_1901_64_0 = add_object(create_playerskinsashhair_434(0, 0), 0);
+            single_instance_1901_64_0->destroy();
+        }
+        FrameObject * single_instance_1901_64_1; single_instance_1901_64_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskinsash_435(parent->x + -48, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_1 == NULL)
+                    single_instance_1901_64_1 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_1 == NULL) {
+            single_instance_1901_64_1 = add_object(create_playerskinsash_435(0, 0), 0);
+            single_instance_1901_64_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_1901_64_1))->set_visible(true);
+        ((Active*)((Active*)single_instance_1901_64_0))->set_visible(true);
+        ((Active*)((Active*)single_instance_1901_64_1))->set_direction(0);
+            group_main_engine_level_specific_methods_bosses_boss_shade_beast_boss_shade_beast_main_1 = false;
+    
+        FrameObject * single_instance_1901_64_2; single_instance_1901_64_2 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskincaroltail_461(parent->x + 72, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_2 == NULL)
+                    single_instance_1901_64_2 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_2 == NULL) {
+            single_instance_1901_64_2 = add_object(create_playerskincaroltail_461(0, 0), 0);
+            single_instance_1901_64_2->destroy();
+        }
+        FrameObject * single_instance_1901_64_3; single_instance_1901_64_3 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskincarol_462(parent->x + 72, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_3 == NULL)
+                    single_instance_1901_64_3 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_3 == NULL) {
+            single_instance_1901_64_3 = add_object(create_playerskincarol_462(0, 0), 0);
+            single_instance_1901_64_3->destroy();
+        }
+        FrameObject * single_instance_1901_64_4; single_instance_1901_64_4 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskintorque_467(parent->x + 32, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_4 == NULL)
+                    single_instance_1901_64_4 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_4 == NULL) {
+            single_instance_1901_64_4 = add_object(create_playerskintorque_467(0, 0), 0);
+            single_instance_1901_64_4->destroy();
+        }
+        FrameObject * single_instance_1901_64_5; single_instance_1901_64_5 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskinmillatail_398(parent->x + -96, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_5 == NULL)
+                    single_instance_1901_64_5 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_5 == NULL) {
+            single_instance_1901_64_5 = add_object(create_playerskinmillatail_398(0, 0), 0);
+            single_instance_1901_64_5->destroy();
+        }
+        FrameObject * single_instance_1901_64_6; single_instance_1901_64_6 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskinmilla_463(parent->x + -96, parent->y + -14), parent->layer);
+                if (single_instance_1901_64_6 == NULL)
+                    single_instance_1901_64_6 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_6 == NULL) {
+            single_instance_1901_64_6 = add_object(create_playerskinmilla_463(0, 0), 0);
+            single_instance_1901_64_6->destroy();
+        }
+        ((Active*)((Active*)single_instance_1901_64_3))->set_visible(true);
+        ((Active*)((Active*)single_instance_1901_64_3))->set_direction(16);
+        ((Active*)((Active*)single_instance_1901_64_6))->set_visible(true);
+        ((Active*)((Active*)single_instance_1901_64_6))->set_direction(0);
+        ((Active*)((Active*)single_instance_1901_64_4))->set_visible(true);
+        ((Active*)((Active*)single_instance_1901_64_4))->set_direction(16);
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_y(0);
+        }
+        FrameObject * single_instance_1901_64_7; single_instance_1901_64_7 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(cameralimitbossbottom_437_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerskinspade_436(parent->x + -32, parent->y + -291), parent->layer);
+                if (single_instance_1901_64_7 == NULL)
+                    single_instance_1901_64_7 = new_obj;
+            }
+        }
+        if (single_instance_1901_64_7 == NULL) {
+            single_instance_1901_64_7 = add_object(create_playerskinspade_436(0, 0), 0);
+            single_instance_1901_64_7->destroy();
+        }
+        ((Active*)((Active*)single_instance_1901_64_7))->set_visible(false);
+        ((Active*)((Active*)single_instance_1901_64_7))->set_direction(0);
+        ((Active*)((Active*)single_instance_1901_64_7))->force_animation(24);
+    }
+    event_1901_64_end: ;
+}
+void Frames::event_func_14655()
+{
+    // event 1902_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1902_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (100))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1902_64_end;
+        levelcardfade_480_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_480_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(get_min(((Active*)*it)->blend_color.get_semi_transparency()+2, 128));
         }
     }
-    event_2061_66_end: ;
+    event_1902_64_end: ;
+}
+void Frames::event_func_14656()
+{
+    // event 1903_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1903_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (164))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1903_64_end;
+        levelcardfade_480_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_480_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1903_64_end: ;
+}
+void Frames::event_func_14657()
+{
+    // event 1904_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1904_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (164))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1904_64_end;
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(0);
+            ((Active*)*it)->force_animation(40);
+        }
+    }
+    event_1904_64_end: ;
+}
+void Frames::event_func_14658()
+{
+    // event 1905_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1905_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (174))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1905_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(16);
+            ((Active*)*it)->force_animation(40);
+        }
+    }
+    event_1905_64_end: ;
+}
+void Frames::event_func_14659()
+{
+    // event 1906_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1906_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (184))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1906_64_end;
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(0);
+            ((Active*)*it)->force_animation(40);
+        }
+    }
+    event_1906_64_end: ;
+}
+void Frames::event_func_14660()
+{
+    // event 1907_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1907_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (204))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1907_64_end;
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(16);
+            ((Active*)*it)->force_animation(40);
+        }
+    }
+    event_1907_64_end: ;
+}
+void Frames::event_func_14661()
+{
+    // event 1908_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1908_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (224))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (244))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1908_64_end;
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.sub(0, 10);
+    }
+    event_1908_64_end: ;
+}
+void Frames::event_func_14662()
+{
+    // event 1909_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1909_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (304))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (344))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1909_64_end;
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.add(0, 10);
+    }
+    event_1909_64_end: ;
+}
+void Frames::event_func_14663()
+{
+    // event 1910_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1910_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (404))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (425))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1910_64_end;
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.sub(0, 10);
+    }
+    event_1910_64_end: ;
+}
+void Frames::event_func_14664()
+{
+    // event 1911_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1911_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (374))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1911_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(0);
+        }
+    }
+    event_1911_64_end: ;
+}
+void Frames::event_func_14665()
+{
+    // event 1912_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1912_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (384))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1912_64_end;
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(16);
+        }
+    }
+    event_1912_64_end: ;
+}
+void Frames::event_func_14666()
+{
+    // event 1913_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1913_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (394))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1913_64_end;
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(0);
+        }
+    }
+    event_1913_64_end: ;
+}
+void Frames::event_func_14667()
+{
+    // event 1914_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1914_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (414))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1914_64_end;
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(16);
+        }
+        playerskincaroltail_461_instances.clear_selection();
+        for (ObjectIterator it(playerskincaroltail_461_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(16);
+        }
+    }
+    event_1914_64_end: ;
+}
+void Frames::event_func_14668()
+{
+    // event 1915_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1915_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (445))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1915_64_end;
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(37);
+        }
+        media.play(str_data_voices_42+global_strings->get(11)+str_ca_carol_awyeah_ogg_208, 28-1);
+    }
+    event_1915_64_end: ;
+}
+void Frames::event_func_14669()
+{
+    // event 1916_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1916_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (455))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1916_64_end;
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(37);
+        }
+        media.play(str_data_voices_42+global_strings->get(11)+str_mi_milla_yay_ogg_150, 27-1);
+        functionmusic_231_instances.clear_selection();
+        for (ObjectIterator it(functionmusic_231_instances); !it.end(); ++it) {
+            ((ArrayObject*)*it)->set_string(str_stop_music_87);
+            ((ArrayObject*)*it)->data.x_pos++;
+            ((ArrayObject*)*it)->set_string(str_play_music_82+global_strings->get(3)+str_1_131);
+            ((ArrayObject*)*it)->data.x_pos++;
+        }
+    }
+    event_1916_64_end: ;
+}
+void Frames::event_func_14670()
+{
+    // event 1917_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1917_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (465))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1917_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(37);
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(37);
+        }
+        media.play(str_data_voices_42+global_strings->get(11)+str_li_lilac_woohoo_ogg_137, 26-1);
+        media.play(str_data_voices_42+global_strings->get(11)+str_to_torque_objcomplete_ogg_140, 25-1);
+        ((Active*)get_instance(levelcardactclear1_865_instances))->force_animation(7);
+        ((Active*)get_instance(levelcardactclear1_865_instances))->set_visible(true);
+    }
+    event_1917_64_end: ;
+}
+void Frames::event_func_14671()
+{
+    // event 1918_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1918_64_end;
+        if (!(((Active*)get_instance(levelcardactclear1_865_instances))->animation_finished == 7)) goto event_1918_64_end;
+        ((Active*)get_instance(levelcardactclear1_865_instances))->force_animation(8);
+    }
+    event_1918_64_end: ;
+}
+void Frames::event_func_14672()
+{
+    // event 1919_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1919_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (580))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1919_64_end;
+        functionmusic_231_instances.clear_selection();
+        for (ObjectIterator it(functionmusic_231_instances); !it.end(); ++it) {
+            ((ArrayObject*)*it)->set_string(str_stop_music_87);
+            ((ArrayObject*)*it)->data.x_pos++;
+        }
+        ((Active*)get_instance(levelcardactclear1_865_instances))->set_visible(false);
+        ((Active*)get_instance(levelcardactclear1_865_instances))->force_animation(0);
+        media.play_id(SOUND_SHADEBEAST_VORTEX_2_348, -1, 1);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_direction(0);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x_scale(43);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_y_scale(24);
+        {
+            ((Active*)get_instance(leveldarksky_2082_instances))->blend_color.set_semi_transparency(128);
+        }
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_visible(true);
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x(frame_left());
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_y(frame_top());
+        ((Active*)get_instance(bossvortex1_3378_instances))->set_layer(((Active*)get_instance(bossdailfall_3382_instances))->layer->index+1-1);
+        ((Active*)get_instance(bossvortex2_3381_instances))->set_layer(((Active*)get_instance(bossdailfall_3382_instances))->layer->index+1-1);
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(1, -10);
+        ((Active*)get_instance(bossvortex1_3378_instances))->set_scale(1);
+        ((Active*)get_instance(bossvortex2_3381_instances))->set_visible(true);
+        ((Active*)get_instance(bossvortex1_3378_instances))->set_visible(true);
+    }
+    event_1919_64_end: ;
+}
+void Frames::event_func_14673()
+{
+    // event 1920_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1920_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) >= (580))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1920_64_end;
+        {
+            FrameObject * parent = ((Active*)get_instance(bossdailfall_3382_instances));
+            if (parent == NULL) goto pos_end_1920_64_0;
+            ((Active*)get_instance(bossvortex1_3378_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
+            pos_end_1920_64_0: ;
+        }
+        {
+            FrameObject * parent = ((Active*)get_instance(bossvortex1_3378_instances));
+            if (parent == NULL) goto pos_end_1920_64_1;
+            ((Active*)get_instance(bossvortex2_3381_instances))->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
+            pos_end_1920_64_1: ;
+        }
+        ((Active*)get_instance(bossvortex2_3381_instances))->alterables->values.set(0, (((Active*)get_instance(bossvortex2_3381_instances))->alterables->values.get(0)+15)%MathHelper()%360);
+        ((Active*)get_instance(bossvortex2_3381_instances))->set_scale(1.25-cos_deg(((Active*)get_instance(bossvortex2_3381_instances))->alterables->values.get(0))*0.25);
+        ((Active*)get_instance(bossdailfall_3382_instances))->set_y(((Active*)get_instance(bossdailfall_3382_instances))->get_y()+((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(1));
+        ((Active*)get_instance(bossvortex1_3378_instances))->set_angle(((Active*)get_instance(bossvortex1_3378_instances))->get_angle()-20, 0);
+    }
+    event_1920_64_end: ;
+}
+void Frames::event_func_14674()
+{
+    // event 1921_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1921_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) >= (580))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1921_64_end;
+        if (!((((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(1)) < (0))) goto event_1921_64_end;
+        ((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.set(1, get_min(((Active*)get_instance(bossdailfall_3382_instances))->alterables->values.get(1)+0.3, -1));
+    }
+    event_1921_64_end: ;
+}
+void Frames::event_func_14675()
+{
+    // event 1922_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1922_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) >= (580))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1922_64_end;
+        FrameObject * single_instance_1922_64_0; single_instance_1922_64_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(bossvortex2_3381_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bossvortexstar_3364(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1922_64_0 == NULL)
+                    single_instance_1922_64_0 = new_obj;
+            }
+        }
+        if (single_instance_1922_64_0 == NULL) {
+            single_instance_1922_64_0 = add_object(create_bossvortexstar_3364(0, 0), 0);
+            single_instance_1922_64_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_1922_64_0))->alterables->values.set(1, (((Active*)get_single(bossdail_3375_instances, default_active_instance))->alterables->values.get(5)*3*13)%MathHelper()%360);
+        {
+            ((Active*)get_instance(leveldarksky_2082_instances))->blend_color.set_semi_transparency(get_max(((Active*)get_instance(leveldarksky_2082_instances))->blend_color.get_semi_transparency()-1, 64));
+        }
+        ((Active*)get_instance(leveldarksky_2082_instances))->set_x(frame_left());
+    }
+    event_1922_64_end: ;
+}
+void Frames::event_func_14676()
+{
+    // event 1923_64
+    bool or_result_1923_64 = false;
+    bool or_temp_result_1923_64_0 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto or_event_1923_64_0_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) >= (580))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto or_event_1923_64_0_end;
+        or_result_1923_64 = true;
+        or_temp_result_1923_64_0 = true;
+    }
+    or_event_1923_64_0_end: ;
+    bossdail_3375_instances.clear_saved_selection();
+    if (or_temp_result_1923_64_0) {
+        bossdail_3375_instances.save_selection();
+    }
+    // event 1923_64
+    bool or_temp_result_1923_64_1 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto or_event_1923_64_1_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) > (10))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto or_event_1923_64_1_end;
+        or_result_1923_64 = true;
+        or_temp_result_1923_64_1 = true;
+        or_event_1923_64_1_end: ;
+        if (or_temp_result_1923_64_1) {
+            bossdail_3375_instances.save_selection();
+        }
+        if (!or_result_1923_64) goto or_final_or_event_1923_64_1_end;
+        bossdail_3375_instances.empty_selection();
+        if (or_temp_result_1923_64_0 || or_temp_result_1923_64_1) {
+            bossdail_3375_instances.restore_selection();
+        }
+        bossvortexstar_3364_instances.clear_selection();
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)get_instance(bossvortex1_3378_instances, it.current_index, default_active_instance))->get_x()+cos_deg(((Active*)*it)->alterables->values.get(1))*((Active*)*it)->alterables->values.get(0));
+            ((Active*)*it)->set_y(((Active*)get_instance(bossvortex1_3378_instances, it.current_index, default_active_instance))->get_y()-sin_deg(((Active*)*it)->alterables->values.get(1))*((Active*)*it)->alterables->values.get(0)-2);
+            ((Active*)*it)->alterables->values.set(1, (((Active*)*it)->alterables->values.get(1)+355)%MathHelper()%360);
+            ((Active*)*it)->alterables->values.sub(0, 12);
+            ((Active*)*it)->set_scale(get_min(1, ((Active*)*it)->alterables->values.get(0)*0.007));
+        }
+    }
+    or_final_or_event_1923_64_1_end: ;
+}
+void Frames::event_func_14677()
+{
+    // event 1924_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1924_64_end;
+        bossvortexstar_3364_instances.clear_selection();
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) <= (0))) { it.deselect(); continue; }
+        }
+        if (!bossvortexstar_3364_instances.has_selection()) goto event_1924_64_end;
+        for (ObjectIterator it(bossvortexstar_3364_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_1924_64_end: ;
+}
+void Frames::event_func_14678()
+{
+    // event 1925_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1925_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (590))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1925_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(26);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(10);
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(26);
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(10);
+        }
+        media.play(str_data_voices_42+global_strings->get(11)+str_mi_mi_01_07_ogg_224, 28-1);
+        media.play(str_data_voices_42+global_strings->get(11)+str_ca_ca_06_13_ogg_225, 27-1);
+        media.play(str_data_voices_42+global_strings->get(11)+str_li_lilac_gasp1_ogg_226, 26-1);
+    }
+    event_1925_64_end: ;
+}
+void Frames::event_func_14679()
+{
+    // event 1926_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1926_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (610))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (618))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1926_64_end;
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(25);
+            ((Active*)*it)->set_direction(0);
+            ((Active*)*it)->force_frame(1);
+        }
+        ((Active*)get_instance(playerreflect_464_instances))->force_animation(11);
+        ((Active*)get_instance(playerreflect_464_instances))->set_angle(45, 0);
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-6);
+        }
+        {
+            FrameObject * parent = ((Active*)get_single(playerskinmilla_463_instances));
+            if (parent == NULL) goto pos_end_1926_64_0;
+            ((Active*)get_instance(playerreflect_464_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
+            pos_end_1926_64_0: ;
+        }
+        playerskinsashhair_434_instances.clear_selection();
+        for (ObjectIterator it(playerskinsashhair_434_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_speed(25);
+        }
+        ((Active*)get_instance(playerreflect_464_instances))->set_visible(true);
+    }
+    event_1926_64_end: ;
+}
+void Frames::event_func_14680()
+{
+    // event 1927_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1927_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (613))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) < (624))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1927_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(2);
+            ((Active*)*it)->restore_frame();
+            ((Active*)*it)->set_direction(16);
+            ((Active*)*it)->force_speed(30);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-4);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(2);
+            ((Active*)*it)->restore_frame();
+            ((Active*)*it)->set_direction(0);
+            ((Active*)*it)->force_speed(30);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()+4);
+        }
+    }
+    event_1927_64_end: ;
+}
+void Frames::event_func_14681()
+{
+    // event 1928_64
+    {
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1928_64_end;
+        bossdail_3375_instances.clear_selection();
+        for (ObjectIterator it(bossdail_3375_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (10))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(5)) == (624))) { it.deselect(); continue; }
+        }
+        if (!bossdail_3375_instances.has_selection()) goto event_1928_64_end;
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(0);
+            ((Active*)*it)->force_frame(24);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction(16);
+            ((Active*)*it)->force_frame(27);
+        }
+    }
+    event_1928_64_end: ;
 }

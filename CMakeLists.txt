@@ -106,6 +106,9 @@ set(FRAMESRCS
     frame86_1.cpp
     frame87_1.cpp
     frame88_1.cpp
+    frame89_1.cpp
+    frame90_1.cpp
+    frame91_1.cpp
 )
 
 set(EVENTSRCS
@@ -374,6 +377,24 @@ set(EVENTSRCS
     events_263.cpp
     events_264.cpp
     events_265.cpp
+    events_266.cpp
+    events_267.cpp
+    events_268.cpp
+    events_269.cpp
+    events_270.cpp
+    events_271.cpp
+    events_272.cpp
+    events_273.cpp
+    events_274.cpp
+    events_275.cpp
+    events_276.cpp
+    events_277.cpp
+    events_278.cpp
+    events_279.cpp
+    events_280.cpp
+    events_281.cpp
+    events_282.cpp
+    events_283.cpp
 )
 
 set(OBJECTSRCS
@@ -419,6 +440,8 @@ set(OBJECTSRCS
     objects40.cpp
     objects41.cpp
     objects42.cpp
+    objects43.cpp
+    objects44.cpp
 )
 
 set(EXTSRCS

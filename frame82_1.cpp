@@ -4,7 +4,7 @@
 Frame82::Frame82()
 : FrameData()
 {
-    name = std::string("Scene - Thermal Base", 20);
+    name = std::string("Scene - Fortune Night", 21);
 }
 void Frame82::init()
 {

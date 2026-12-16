@@ -4,7 +4,7 @@
 Frame77::Frame77()
 : FrameData()
 {
-    name = std::string("Scene - Dragon Valley", 21);
+    name = std::string("Shang Tu Dojo", 13);
 }
 void Frame77::init()
 {

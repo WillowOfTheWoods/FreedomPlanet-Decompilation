@@ -4,7 +4,7 @@
 Frame80::Frame80()
 : FrameData()
 {
-    name = std::string("Scene - Fortune Night", 21);
+    name = std::string("Scene - Relic Maze", 18);
 }
 void Frame80::init()
 {

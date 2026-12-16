@@ -4,7 +4,7 @@
 Frame86::Frame86()
 : FrameData()
 {
-    name = std::string("Schmup - Battle Glacier", 23);
+    name = std::string("Scene - Indoor Rooms", 20);
 }
 void Frame86::init()
 {

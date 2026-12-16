@@ -4,7 +4,7 @@
 Frame78::Frame78()
 : FrameData()
 {
-    name = std::string("Scene - Relic Maze", 18);
+    name = std::string("Continue\?", 9);
 }
 void Frame78::init()
 {

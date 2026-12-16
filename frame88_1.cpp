@@ -4,7 +4,7 @@
 Frame88::Frame88()
 : FrameData()
 {
-    name = std::string("Frame 9", 7);
+    name = std::string("Schmup - Battle Glacier", 23);
 }
 void Frame88::init()
 {

@@ -7,82 +7,449 @@
 
 void Frames::event_func_621()
 {
-    // event 217_3
+    // event 198_3
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto event_217_3_end;
-        if (not_always_217_3 > loop_count) {
-            not_always_217_3 = loop_count + 2;
-            goto event_217_3_end;
+        if (!(group_controls_1 && group_controls_controls_select_options_1)) goto event_198_3_end;
+        if (!(((Active*)get_instance(mainoption1_73_instances))->alterables->flags.is_on(0))) goto event_198_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) >= (1))) goto event_198_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) <= (8))) goto event_198_3_end;
+        if (!((global_values->get(7)) == (1))) goto event_198_3_end;
+        if (!(frame_time >= 0.15)) goto event_198_3_end;
+            group_controls_controls_select_options_1 = false;
+    
+        if (!group_controls_controls_assign_controller_1) {
+            group_controls_controls_assign_controller_1 = true;
         }
-        not_always_217_3 = loop_count + 2;
-        if (!group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1) {
-            group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1 = true;
-        }
+        set_timer((0) / 1000.0);
+        ((Active*)get_instance(mainoption1_73_instances))->alterables->flags.disable(0);
+        ((Active*)get_instance(okay2_81_instances))->alterables->values.set(0, 0);
     }
-    event_217_3_end: ;
+    event_198_3_end: ;
 }
 void Frames::event_func_622()
 {
-    // event 218_3
+    // event 199_3
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_218_3_end;
-        if (!(is_key_pressed_once(SDLK_BACKSPACE))) goto event_218_3_end;
-        joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
-        }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 0);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 0);
+        if (!(group_controls_1 && group_controls_controls_select_options_1)) goto event_199_3_end;
+        if (!(((Active*)get_instance(mainoption1_73_instances))->alterables->flags.is_on(0))) goto event_199_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (9))) goto event_199_3_end;
         {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
+            loop_save_array_running = true;
+            int times = int(8);
+            loop_save_array_index = 0;
+            while (loop_save_array_index < times) {
+                loop_save_array_3();
+                if (!loop_save_array_running) break;
+                loop_save_array_index++;
             }
         }
         // {}
-        // {(29, 42): 'joystick2_29_instances'}
+        // {}
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(0, 1);
+        ((ArrayObject*)get_instance(mapdatatemporary_135_instances))->save(str_control_keyboard_cfg_12);
+        ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->save(str_control_gamepad_cfg_13);
+        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->upload("./control_gamepad.cfg");
+        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->upload("./control_keyboard.cfg");
     }
-    event_218_3_end: ;
+    event_199_3_end: ;
 }
 void Frames::event_func_623()
 {
-    // event 219_3
+    // event 200_3
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_219_3_end;
-        if (!(any_joystick_pressed_once(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0)))) goto event_219_3_end;
-        joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        if (!(group_controls_1 && group_controls_controls_select_options_1)) goto event_200_3_end;
+        if (!(((Active*)get_instance(mainoption1_73_instances))->alterables->flags.is_on(0))) goto event_200_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (9))) goto event_200_3_end;
+        ((Active*)get_instance(mainoption1_73_instances))->alterables->flags.disable(0);
+        media.play_id(SOUND_UI_PAUSE_63, -1, 1);
+            group_controls_controls_select_options_1 = false;
+    
+        if (!group_controls_controls_zoom_out_1) {
+            group_controls_controls_zoom_out_1 = true;
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 0);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, get_joystick_last_press(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0)));
+    }
+    event_200_3_end: ;
+}
+void Frames::event_func_624()
+{
+    // event 201_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_201_3_end;
+        controlbox_72_instances.clear_selection();
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+        controlboxname_71_instances.clear_selection();
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+    }
+    event_201_3_end: ;
+}
+void Frames::event_func_625()
+{
+    // event 202_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_202_3_end;
+        controlboxname_71_instances.clear_selection();
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) != (((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
+        }
+        if (!controlboxname_71_instances.has_selection()) goto event_202_3_end;
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(64);
+        }
+    }
+    event_202_3_end: ;
+}
+void Frames::event_func_626()
+{
+    // event 203_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_203_3_end;
+        controlbox_72_instances.clear_selection();
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) != (((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
+        }
+        if (!controlbox_72_instances.has_selection()) goto event_203_3_end;
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(64);
+        }
+    }
+    event_203_3_end: ;
+}
+void Frames::event_func_627()
+{
+    // event 204_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_204_3_end;
+        if (not_always_204_3 > loop_count) {
+            not_always_204_3 = loop_count + 2;
+            goto event_204_3_end;
+        }
+        not_always_204_3 = loop_count + 2;
+        ((Active*)get_instance(crystalcursor_78_instances))->alterables->values.set(3, ((ArrayObject*)get_instance(mapdatatemporary_135_instances))->get_value(((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0), 1));
+    }
+    event_204_3_end: ;
+}
+void Frames::event_func_628()
+{
+    // event 205_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_205_3_end;
+        if (!(is_any_key_pressed_once())) goto event_205_3_end;
+        if (is_key_pressed(SDLK_ESCAPE)) goto event_205_3_end;
+        if (!(frame_time >= 0.15)) goto event_205_3_end;
+        ((Active*)get_instance(okay2_81_instances))->alterables->values.set(0, get_last_key_pressed());
+        media.play_id(SOUND_UI_PAUSE_63, -1, 1);
         {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
+            loop_check_keys_running = true;
+            int times = int(9);
+            loop_check_keys_index = 0;
+            while (loop_check_keys_index < times) {
+                loop_check_keys_3();
+                if (!loop_check_keys_running) break;
+                loop_check_keys_index++;
             }
         }
         // {}
-        // {(29, 42): 'joystick2_29_instances'}
+        // {}
     }
-    event_219_3_end: ;
+    event_205_3_end: ;
 }
-void Frames::event_func_624()
+void Frames::event_func_629()
+{
+    // event 208_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_key_1)) goto event_208_3_end;
+        if (!(is_key_pressed_once(SDLK_ESCAPE))) goto event_208_3_end;
+        if (!(frame_time >= 0.15)) goto event_208_3_end;
+            group_controls_controls_assign_key_1 = false;
+    
+        if (!group_controls_controls_select_options_1) {
+            group_controls_controls_select_options_1 = true;
+        }
+        set_timer((0) / 1000.0);
+    }
+    event_208_3_end: ;
+}
+void Frames::event_func_630()
+{
+    // event 209_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1)) goto event_209_3_end;
+        controlbox_72_instances.clear_selection();
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+        controlboxname_71_instances.clear_selection();
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+    }
+    event_209_3_end: ;
+}
+void Frames::event_func_631()
+{
+    // event 210_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1)) goto event_210_3_end;
+        controlboxname_71_instances.clear_selection();
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) != (((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
+        }
+        if (!controlboxname_71_instances.has_selection()) goto event_210_3_end;
+        for (ObjectIterator it(controlboxname_71_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(64);
+        }
+    }
+    event_210_3_end: ;
+}
+void Frames::event_func_632()
+{
+    // event 211_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1)) goto event_211_3_end;
+        controlbox_72_instances.clear_selection();
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) != (((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
+        }
+        if (!controlbox_72_instances.has_selection()) goto event_211_3_end;
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(64);
+        }
+    }
+    event_211_3_end: ;
+}
+void Frames::event_func_633()
+{
+    // event 212_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1)) goto event_212_3_end;
+        if (not_always_212_3 > loop_count) {
+            not_always_212_3 = loop_count + 2;
+            goto event_212_3_end;
+        }
+        not_always_212_3 = loop_count + 2;
+            group_controls_controls_assign_controller_p1_waiting_for_input_1 = false;
+    
+    }
+    event_212_3_end: ;
+}
+void Frames::event_func_634()
+{
+    // event 213_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1)) goto event_213_3_end;
+        if (!(frame_time >= 0.15)) goto event_213_3_end;
+        if (!group_controls_controls_assign_controller_p1_waiting_for_input_1) {
+            group_controls_controls_assign_controller_p1_waiting_for_input_1 = true;
+        }
+    }
+    event_213_3_end: ;
+}
+void Frames::event_func_635()
+{
+    // event 214_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto event_214_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(1, 0);
+            ((FrameObject*)*it)->alterables->values.set(2, 0);
+            ((FrameObject*)*it)->alterables->values.set(3, 0);
+            ((FrameObject*)*it)->alterables->values.set(4, 0);
+            ((FrameObject*)*it)->alterables->values.set(5, 0);
+            ((FrameObject*)*it)->alterables->values.set(6, 0);
+            ((FrameObject*)*it)->alterables->values.set(7, 0);
+            ((FrameObject*)*it)->alterables->values.set(8, 0);
+        }
+    }
+    event_214_3_end: ;
+}
+void Frames::event_func_636()
+{
+    // event 215_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto event_215_3_end;
+        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) > (-1))) goto event_215_3_end;
+        if (not_always_215_3 > loop_count) {
+            not_always_215_3 = loop_count + 2;
+            goto event_215_3_end;
+        }
+        not_always_215_3 = loop_count + 2;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(1, 1);
+        }
+    }
+    event_215_3_end: ;
+}
+void Frames::event_func_637()
+{
+    // event 216_3
+    bool or_result_216_3 = false;
+    bool or_temp_result_216_3_0 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_216_3_0_end;
+        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_216_3_0_end;
+        if (not_always_216_3 > loop_count) {
+            not_always_216_3 = loop_count + 2;
+            goto or_event_216_3_0_end;
+        }
+        not_always_216_3 = loop_count + 2;
+        or_result_216_3 = true;
+        or_temp_result_216_3_0 = true;
+    }
+    or_event_216_3_0_end: ;
+    // event 216_3
+    bool or_temp_result_216_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_216_3_1_end;
+        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_216_3_1_end;
+        if (not_always_216_3 > loop_count) {
+            not_always_216_3 = loop_count + 2;
+            goto or_event_216_3_1_end;
+        }
+        not_always_216_3 = loop_count + 2;
+        or_result_216_3 = true;
+        or_temp_result_216_3_1 = true;
+        or_event_216_3_1_end: ;
+        if (!or_result_216_3) goto or_final_or_event_216_3_1_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(2, 1);
+        }
+    }
+    or_final_or_event_216_3_1_end: ;
+}
+void Frames::event_func_638()
+{
+    // event 217_3
+    bool or_result_217_3 = false;
+    bool or_temp_result_217_3_0 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_217_3_0_end;
+        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_217_3_0_end;
+        if (not_always_217_3 > loop_count) {
+            not_always_217_3 = loop_count + 2;
+            goto or_event_217_3_0_end;
+        }
+        not_always_217_3 = loop_count + 2;
+        or_result_217_3 = true;
+        or_temp_result_217_3_0 = true;
+    }
+    or_event_217_3_0_end: ;
+    // event 217_3
+    bool or_temp_result_217_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_217_3_1_end;
+        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_217_3_1_end;
+        if (not_always_217_3 > loop_count) {
+            not_always_217_3 = loop_count + 2;
+            goto or_event_217_3_1_end;
+        }
+        not_always_217_3 = loop_count + 2;
+        or_result_217_3 = true;
+        or_temp_result_217_3_1 = true;
+        or_event_217_3_1_end: ;
+        if (!or_result_217_3) goto or_final_or_event_217_3_1_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(3, 1);
+        }
+    }
+    or_final_or_event_217_3_1_end: ;
+}
+void Frames::event_func_639()
+{
+    // event 218_3
+    bool or_result_218_3 = false;
+    bool or_temp_result_218_3_0 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_218_3_0_end;
+        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_218_3_0_end;
+        if (not_always_218_3 > loop_count) {
+            not_always_218_3 = loop_count + 2;
+            goto or_event_218_3_0_end;
+        }
+        not_always_218_3 = loop_count + 2;
+        or_result_218_3 = true;
+        or_temp_result_218_3_0 = true;
+    }
+    or_event_218_3_0_end: ;
+    // event 218_3
+    bool or_temp_result_218_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_218_3_1_end;
+        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_218_3_1_end;
+        if (not_always_218_3 > loop_count) {
+            not_always_218_3 = loop_count + 2;
+            goto or_event_218_3_1_end;
+        }
+        not_always_218_3 = loop_count + 2;
+        or_result_218_3 = true;
+        or_temp_result_218_3_1 = true;
+        or_event_218_3_1_end: ;
+        if (!or_result_218_3) goto or_final_or_event_218_3_1_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(4, 1);
+        }
+    }
+    or_final_or_event_218_3_1_end: ;
+}
+void Frames::event_func_640()
+{
+    // event 219_3
+    bool or_result_219_3 = false;
+    bool or_temp_result_219_3_0 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_219_3_0_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_219_3_0_end;
+        if (not_always_219_3 > loop_count) {
+            not_always_219_3 = loop_count + 2;
+            goto or_event_219_3_0_end;
+        }
+        not_always_219_3 = loop_count + 2;
+        or_result_219_3 = true;
+        or_temp_result_219_3_0 = true;
+    }
+    or_event_219_3_0_end: ;
+    // event 219_3
+    bool or_temp_result_219_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_219_3_1_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_219_3_1_end;
+        if (not_always_219_3 > loop_count) {
+            not_always_219_3 = loop_count + 2;
+            goto or_event_219_3_1_end;
+        }
+        not_always_219_3 = loop_count + 2;
+        or_result_219_3 = true;
+        or_temp_result_219_3_1 = true;
+        or_event_219_3_1_end: ;
+        if (!or_result_219_3) goto or_final_or_event_219_3_1_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(5, 1);
+        }
+    }
+    or_final_or_event_219_3_1_end: ;
+}
+void Frames::event_func_641()
 {
     // event 220_3
     bool or_result_220_3 = false;
     bool or_temp_result_220_3_0 = false;
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_220_3_0_end;
-        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (0))) goto or_event_220_3_0_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_220_3_0_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_220_3_0_end;
+        if (not_always_220_3 > loop_count) {
+            not_always_220_3 = loop_count + 2;
+            goto or_event_220_3_0_end;
+        }
+        not_always_220_3 = loop_count + 2;
         or_result_220_3 = true;
         or_temp_result_220_3_0 = true;
     }
@@ -90,194 +457,154 @@ void Frames::event_func_624()
     // event 220_3
     bool or_temp_result_220_3_1 = false;
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_220_3_1_end;
-        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (90))) goto or_event_220_3_1_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_220_3_1_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_220_3_1_end;
+        if (not_always_220_3 > loop_count) {
+            not_always_220_3 = loop_count + 2;
+            goto or_event_220_3_1_end;
+        }
+        not_always_220_3 = loop_count + 2;
         or_result_220_3 = true;
         or_temp_result_220_3_1 = true;
-    }
-    or_event_220_3_1_end: ;
-    // event 220_3
-    bool or_temp_result_220_3_2 = false;
-    {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_220_3_2_end;
-        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (180))) goto or_event_220_3_2_end;
-        or_result_220_3 = true;
-        or_temp_result_220_3_2 = true;
-    }
-    or_event_220_3_2_end: ;
-    // event 220_3
-    bool or_temp_result_220_3_3 = false;
-    {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_220_3_3_end;
-        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (270))) goto or_event_220_3_3_end;
-        or_result_220_3 = true;
-        or_temp_result_220_3_3 = true;
-        or_event_220_3_3_end: ;
-        if (!or_result_220_3) goto or_final_or_event_220_3_3_end;
+        or_event_220_3_1_end: ;
+        if (!or_result_220_3) goto or_final_or_event_220_3_1_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
+            ((FrameObject*)*it)->alterables->values.set(6, 1);
         }
-        iconjoypad_89_instances.clear_selection();
-        for (ObjectIterator it(iconjoypad_89_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(24, 1);
-            ((Active*)*it)->alterables->values.set(25, get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_138_instances, it.current_index))->get_value(0, 0, 0)));
-        }
-        {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
-            }
-        }
-        // {}
-        // {(89, 2): 'iconjoypad_89_instances', (29, 42): 'joystick2_29_instances'}
     }
-    or_final_or_event_220_3_3_end: ;
+    or_final_or_event_220_3_1_end: ;
 }
-void Frames::event_func_625()
+void Frames::event_func_642()
 {
     // event 221_3
+    bool or_result_221_3 = false;
+    bool or_temp_result_221_3_0 = false;
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_221_3_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_221_3_0_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_221_3_0_end;
+        if (not_always_221_3 > loop_count) {
+            not_always_221_3 = loop_count + 2;
+            goto or_event_221_3_0_end;
+        }
+        not_always_221_3 = loop_count + 2;
+        or_result_221_3 = true;
+        or_temp_result_221_3_0 = true;
+    }
+    or_event_221_3_0_end: ;
+    // event 221_3
+    bool or_temp_result_221_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_221_3_1_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_221_3_1_end;
+        if (not_always_221_3 > loop_count) {
+            not_always_221_3 = loop_count + 2;
+            goto or_event_221_3_1_end;
+        }
+        not_always_221_3 = loop_count + 2;
+        or_result_221_3 = true;
+        or_temp_result_221_3_1 = true;
+        or_event_221_3_1_end: ;
+        if (!or_result_221_3) goto or_final_or_event_221_3_1_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
+            ((FrameObject*)*it)->alterables->values.set(7, 1);
         }
-        if (!joystick2_29_instances.has_selection()) goto event_221_3_end;
-        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_221_3_end;
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
-        }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 2);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
-        {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
-            }
-        }
-        // {}
-        // {(29, 42): 'joystick2_29_instances'}
     }
-    event_221_3_end: ;
+    or_final_or_event_221_3_1_end: ;
 }
-void Frames::event_func_626()
+void Frames::event_func_643()
 {
     // event 222_3
+    bool or_result_222_3 = false;
+    bool or_temp_result_222_3_0 = false;
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_222_3_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_222_3_0_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_222_3_0_end;
+        if (not_always_222_3 > loop_count) {
+            not_always_222_3 = loop_count + 2;
+            goto or_event_222_3_0_end;
+        }
+        not_always_222_3 = loop_count + 2;
+        or_result_222_3 = true;
+        or_temp_result_222_3_0 = true;
+    }
+    or_event_222_3_0_end: ;
+    // event 222_3
+    bool or_temp_result_222_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto or_event_222_3_1_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto or_event_222_3_1_end;
+        if (not_always_222_3 > loop_count) {
+            not_always_222_3 = loop_count + 2;
+            goto or_event_222_3_1_end;
+        }
+        not_always_222_3 = loop_count + 2;
+        or_result_222_3 = true;
+        or_temp_result_222_3_1 = true;
+        or_event_222_3_1_end: ;
+        if (!or_result_222_3) goto or_final_or_event_222_3_1_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
+            ((FrameObject*)*it)->alterables->values.set(8, 1);
         }
-        if (!joystick2_29_instances.has_selection()) goto event_222_3_end;
-        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_222_3_end;
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
-        }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 2);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
-        {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
-            }
-        }
-        // {}
-        // {(29, 42): 'joystick2_29_instances'}
     }
-    event_222_3_end: ;
+    or_final_or_event_222_3_1_end: ;
 }
-void Frames::event_func_627()
+void Frames::event_func_644()
 {
     // event 223_3
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_223_3_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto event_223_3_end;
+        if (not_always_223_3 > loop_count) {
+            not_always_223_3 = loop_count + 2;
+            goto event_223_3_end;
+        }
+        not_always_223_3 = loop_count + 2;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
+            ((FrameObject*)*it)->alterables->values.set(1, 0);
+            ((FrameObject*)*it)->alterables->values.set(2, 0);
+            ((FrameObject*)*it)->alterables->values.set(3, 0);
+            ((FrameObject*)*it)->alterables->values.set(4, 0);
+            ((FrameObject*)*it)->alterables->values.set(5, 0);
+            ((FrameObject*)*it)->alterables->values.set(6, 0);
+            ((FrameObject*)*it)->alterables->values.set(7, 0);
+            ((FrameObject*)*it)->alterables->values.set(8, 0);
         }
-        if (!joystick2_29_instances.has_selection()) goto event_223_3_end;
-        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_223_3_end;
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
-        }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 3);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
-        {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
-            }
-        }
-        // {}
-        // {(29, 42): 'joystick2_29_instances'}
+            group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1 = false;
+    
     }
     event_223_3_end: ;
 }
-void Frames::event_func_628()
+void Frames::event_func_645()
 {
     // event 224_3
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_224_3_end;
-        joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1)) goto event_224_3_end;
+        if (not_always_224_3 > loop_count) {
+            not_always_224_3 = loop_count + 2;
+            goto event_224_3_end;
         }
-        if (!joystick2_29_instances.has_selection()) goto event_224_3_end;
-        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_224_3_end;
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        not_always_224_3 = loop_count + 2;
+        if (!group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1) {
+            group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1 = true;
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 3);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
-        {
-            loop_save_input_running = true;
-            int times = int(1);
-            loop_save_input_index = 0;
-            while (loop_save_input_index < times) {
-                loop_save_input_3();
-                if (!loop_save_input_running) break;
-                loop_save_input_index++;
-            }
-        }
-        // {}
-        // {(29, 42): 'joystick2_29_instances'}
     }
     event_224_3_end: ;
 }
-void Frames::event_func_629()
+void Frames::event_func_646()
 {
     // event 225_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_225_3_end;
+        if (!(is_key_pressed_once(SDLK_BACKSPACE))) goto event_225_3_end;
         joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(4)) == (1))) { it.deselect(); continue; }
-        }
-        if (!joystick2_29_instances.has_selection()) goto event_225_3_end;
-        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_225_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 4);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 0);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 0);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -293,22 +620,18 @@ void Frames::event_func_629()
     }
     event_225_3_end: ;
 }
-void Frames::event_func_630()
+void Frames::event_func_647()
 {
     // event 226_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_226_3_end;
+        if (!(any_joystick_pressed_once(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0)))) goto event_226_3_end;
         joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(4)) == (1))) { it.deselect(); continue; }
-        }
-        if (!joystick2_29_instances.has_selection()) goto event_226_3_end;
-        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_226_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 4);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 0);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, get_joystick_last_press(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0)));
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -324,22 +647,54 @@ void Frames::event_func_630()
     }
     event_226_3_end: ;
 }
-void Frames::event_func_631()
+void Frames::event_func_648()
 {
     // event 227_3
+    bool or_result_227_3 = false;
+    bool or_temp_result_227_3_0 = false;
     {
-        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_227_3_end;
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_227_3_0_end;
+        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (0))) goto or_event_227_3_0_end;
+        or_result_227_3 = true;
+        or_temp_result_227_3_0 = true;
+    }
+    or_event_227_3_0_end: ;
+    // event 227_3
+    bool or_temp_result_227_3_1 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_227_3_1_end;
+        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (90))) goto or_event_227_3_1_end;
+        or_result_227_3 = true;
+        or_temp_result_227_3_1 = true;
+    }
+    or_event_227_3_1_end: ;
+    // event 227_3
+    bool or_temp_result_227_3_2 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_227_3_2_end;
+        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (180))) goto or_event_227_3_2_end;
+        or_result_227_3 = true;
+        or_temp_result_227_3_2 = true;
+    }
+    or_event_227_3_2_end: ;
+    // event 227_3
+    bool or_temp_result_227_3_3 = false;
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto or_event_227_3_3_end;
+        if (!((get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (270))) goto or_event_227_3_3_end;
+        or_result_227_3 = true;
+        or_temp_result_227_3_3 = true;
+        or_event_227_3_3_end: ;
+        if (!or_result_227_3) goto or_final_or_event_227_3_3_end;
         joystick2_29_instances.clear_selection();
-        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(5)) == (1))) { it.deselect(); continue; }
-        }
-        if (!joystick2_29_instances.has_selection()) goto event_227_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_227_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 5);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
+        iconjoypad_91_instances.clear_selection();
+        for (ObjectIterator it(iconjoypad_91_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(24, 1);
+            ((Active*)*it)->alterables->values.set(25, get_joystick_dpad_degrees(((ArrayObject*)get_instance(mapdatatemporary2_136_instances, it.current_index))->get_value(0, 0, 0)));
+        }
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -351,26 +706,26 @@ void Frames::event_func_631()
             }
         }
         // {}
-        // {(29, 42): 'joystick2_29_instances'}
+        // {(91, 2): 'iconjoypad_91_instances', (29, 42): 'joystick2_29_instances'}
     }
-    event_227_3_end: ;
+    or_final_or_event_227_3_3_end: ;
 }
-void Frames::event_func_632()
+void Frames::event_func_649()
 {
     // event 228_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_228_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(5)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_228_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_228_3_end;
+        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_228_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 5);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 2);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -386,22 +741,22 @@ void Frames::event_func_632()
     }
     event_228_3_end: ;
 }
-void Frames::event_func_633()
+void Frames::event_func_650()
 {
     // event 229_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_229_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_229_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_229_3_end;
+        if (!((get_joystick_x(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_229_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 6);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 2);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -417,22 +772,22 @@ void Frames::event_func_633()
     }
     event_229_3_end: ;
 }
-void Frames::event_func_634()
+void Frames::event_func_651()
 {
     // event 230_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_230_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_230_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_230_3_end;
+        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_230_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 6);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 3);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -448,22 +803,22 @@ void Frames::event_func_634()
     }
     event_230_3_end: ;
 }
-void Frames::event_func_635()
+void Frames::event_func_652()
 {
     // event 231_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_231_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_231_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_231_3_end;
+        if (!((get_joystick_y(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(-1000.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_231_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 7);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 3);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -479,22 +834,22 @@ void Frames::event_func_635()
     }
     event_231_3_end: ;
 }
-void Frames::event_func_636()
+void Frames::event_func_653()
 {
     // event 232_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_232_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(4)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_232_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_232_3_end;
+        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_232_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 7);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 4);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -510,22 +865,22 @@ void Frames::event_func_636()
     }
     event_232_3_end: ;
 }
-void Frames::event_func_637()
+void Frames::event_func_654()
 {
     // event 233_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_233_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(4)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_233_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_233_3_end;
+        if (!((get_joystick_z(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_233_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 8);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, 1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 4);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -541,22 +896,22 @@ void Frames::event_func_637()
     }
     event_233_3_end: ;
 }
-void Frames::event_func_638()
+void Frames::event_func_655()
 {
     // event 234_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_234_3_end;
         joystick2_29_instances.clear_selection();
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
-            if (!((((FrameObject*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
+            if (!((((FrameObject*)(*it))->alterables->values.get(5)) == (1))) { it.deselect(); continue; }
         }
         if (!joystick2_29_instances.has_selection()) goto event_234_3_end;
-        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))))) goto event_234_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_234_3_end;
         for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
             ((FrameObject*)*it)->alterables->values.set(9, 1);
         }
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(24, 8);
-        ((Active*)get_instance(iconjoypad_89_instances))->alterables->values.set(25, -1);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 5);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
         {
             loop_save_input_running = true;
             int times = int(1);
@@ -572,12 +927,229 @@ void Frames::event_func_638()
     }
     event_234_3_end: ;
 }
-void Frames::event_func_639()
+void Frames::event_func_656()
+{
+    // event 235_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_235_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(5)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_235_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_235_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 5);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_235_3_end: ;
+}
+void Frames::event_func_657()
 {
     // event 236_3
     {
         if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_236_3_end;
-        if (!(is_key_pressed_once(SDLK_ESCAPE))) goto event_236_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_236_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_236_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 6);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_236_3_end: ;
+}
+void Frames::event_func_658()
+{
+    // event 237_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_237_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_237_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_237_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 6);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_237_3_end: ;
+}
+void Frames::event_func_659()
+{
+    // event 238_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_238_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_238_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_238_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 7);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_238_3_end: ;
+}
+void Frames::event_func_660()
+{
+    // event 239_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_239_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_239_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_239_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 7);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_239_3_end: ;
+}
+void Frames::event_func_661()
+{
+    // event 240_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_240_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_240_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_240_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 8);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, 1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_240_3_end: ;
+}
+void Frames::event_func_662()
+{
+    // event 241_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_241_3_end;
+        joystick2_29_instances.clear_selection();
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            if (!((((FrameObject*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
+        }
+        if (!joystick2_29_instances.has_selection()) goto event_241_3_end;
+        if (!((get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) == (get_event_dummy(0.0f, ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))))) goto event_241_3_end;
+        for (ObjectIterator it(joystick2_29_instances); !it.end(); ++it) {
+            ((FrameObject*)*it)->alterables->values.set(9, 1);
+        }
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(24, 8);
+        ((Active*)get_instance(iconjoypad_91_instances))->alterables->values.set(25, -1);
+        {
+            loop_save_input_running = true;
+            int times = int(1);
+            loop_save_input_index = 0;
+            while (loop_save_input_index < times) {
+                loop_save_input_3();
+                if (!loop_save_input_running) break;
+                loop_save_input_index++;
+            }
+        }
+        // {}
+        // {(29, 42): 'joystick2_29_instances'}
+    }
+    event_241_3_end: ;
+}
+void Frames::event_func_663()
+{
+    // event 243_3
+    {
+        if (!(group_controls_1 && group_controls_controls_assign_controller_1 && group_controls_controls_assign_controller_p1_waiting_for_input_1 && group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1)) goto event_243_3_end;
+        if (!(is_key_pressed_once(SDLK_ESCAPE))) goto event_243_3_end;
             group_controls_controls_assign_controller_1 = false;
     
         if (!group_controls_controls_select_options_1) {
@@ -585,25 +1157,25 @@ void Frames::event_func_639()
         }
         set_timer((0) / 1000.0);
     }
-    event_236_3_end: ;
+    event_243_3_end: ;
 }
-void Frames::event_func_640()
+void Frames::event_func_664()
 {
-    // event 237_3
+    // event 244_3
     {
-        if (!(group_controls_1 && group_controls_controls_zoom_out_1)) goto event_237_3_end;
-        if (!((((Active*)get_instance(scrolldot_6_instances))->get_x()) > (736))) goto event_237_3_end;
+        if (!(group_controls_1 && group_controls_controls_zoom_out_1)) goto event_244_3_end;
+        if (!((((Active*)get_instance(scrolldot_6_instances))->get_x()) > (736))) goto event_244_3_end;
         ((Active*)get_instance(scrolldot_6_instances))->set_x(get_max(((Active*)get_instance(scrolldot_6_instances))->get_x()-30, 736));
         set_display_center(((Active*)get_instance(scrolldot_6_instances))->get_x(), -1);
     }
-    event_237_3_end: ;
+    event_244_3_end: ;
 }
-void Frames::event_func_641()
+void Frames::event_func_665()
 {
-    // event 238_3
+    // event 245_3
     {
-        if (!(group_controls_1 && group_controls_controls_zoom_out_1)) goto event_238_3_end;
-        if (!((((Active*)get_instance(scrolldot_6_instances))->get_x()) <= (736))) goto event_238_3_end;
+        if (!(group_controls_1 && group_controls_controls_zoom_out_1)) goto event_245_3_end;
+        if (!((((Active*)get_instance(scrolldot_6_instances))->get_x()) <= (736))) goto event_245_3_end;
             group_controls_controls_zoom_out_1 = false;
     
             group_controls_1 = false;
@@ -611,498 +1183,515 @@ void Frames::event_func_641()
         if (!group_options_1) {
             group_options_1 = true;
         }
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.disable(3);
-    }
-    event_238_3_end: ;
-}
-void Frames::event_func_642()
-{
-    // event 239_3
-    {
-        if (!(group_controls_1)) goto event_239_3_end;
-        if (not_always_239_3 > loop_count) {
-            not_always_239_3 = loop_count + 2;
-            goto event_239_3_end;
-        }
-        not_always_239_3 = loop_count + 2;
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.set(0, 0);
-    }
-    event_239_3_end: ;
-}
-void Frames::event_func_643()
-{
-    // event 240_3
-    {
-        if (!(group_controls_1)) goto event_240_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (0))) goto event_240_3_end;
-        {
-            FrameObject * parent = ((Active*)get_instance(type_80_instances));
-            if (parent == NULL) goto pos_end_240_3_0;
-            ((Active*)get_instance(crystalcursor_76_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
-            pos_end_240_3_0: ;
-        }
-    }
-    event_240_3_end: ;
-}
-void Frames::event_func_644()
-{
-    // event 241_3
-    {
-        if (!(group_controls_1)) goto event_241_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) > (0))) goto event_241_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) < (9))) goto event_241_3_end;
-        controlbox_70_instances.clear_selection();
-        for (ObjectIterator it(controlbox_70_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
-        }
-        if (!controlbox_70_instances.has_selection()) goto event_241_3_end;
-        ((Active*)get_instance(crystalcursor_76_instances))->set_x(((Active*)get_single(controlbox_70_instances, default_active_instance))->get_x()-20);
-        ((Active*)get_instance(crystalcursor_76_instances))->set_y(((Active*)get_single(controlbox_70_instances, default_active_instance))->get_y());
-    }
-    event_241_3_end: ;
-}
-void Frames::event_func_645()
-{
-    // event 242_3
-    {
-        if (!(group_controls_1)) goto event_242_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (9))) goto event_242_3_end;
-        {
-            FrameObject * parent = ((Active*)get_instance(okay2_79_instances));
-            if (parent == NULL) goto pos_end_242_3_0;
-            ((Active*)get_instance(crystalcursor_76_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
-            pos_end_242_3_0: ;
-        }
-    }
-    event_242_3_end: ;
-}
-void Frames::event_func_646()
-{
-    // event 243_3
-    {
-        if (!(group_controls_1)) goto event_243_3_end;
-        if (!((global_values->get(7)) == (1))) goto event_243_3_end;
-        if (is_joystick_attached(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0))) goto event_243_3_end;
-        if (not_always_243_3 > loop_count) {
-            not_always_243_3 = loop_count + 2;
-            goto event_243_3_end;
-        }
-        not_always_243_3 = loop_count + 2;
-        ((Active*)get_instance(warningbox_102_instances))->set_visible(true);
-        ((TextBlitter*)get_instance(warningmessage_125_instances))->set_text(str_no_gamepad_was_detected_33+newline_character+str_a_compatible_gamepad_must_be_connected_to_port_1_34);
-        ((TextBlitter*)get_instance(warningmessage_125_instances))->set_visible(true);
-    }
-    event_243_3_end: ;
-}
-void Frames::event_func_647()
-{
-    // event 244_3
-    bool or_result_244_3 = false;
-    bool or_temp_result_244_3_0 = false;
-    {
-        if (!(group_controls_1)) goto or_event_244_3_0_end;
-        if (!((global_values->get(7)) == (1))) goto or_event_244_3_0_end;
-        if (!(is_joystick_attached(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0)))) goto or_event_244_3_0_end;
-        if (not_always_244_3 > loop_count) {
-            not_always_244_3 = loop_count + 2;
-            goto or_event_244_3_0_end;
-        }
-        not_always_244_3 = loop_count + 2;
-        or_result_244_3 = true;
-        or_temp_result_244_3_0 = true;
-    }
-    or_event_244_3_0_end: ;
-    // event 244_3
-    bool or_temp_result_244_3_1 = false;
-    {
-        if (!(group_controls_1)) goto or_event_244_3_1_end;
-        if (!((global_values->get(7)) != (1))) goto or_event_244_3_1_end;
-        if (not_always_244_3 > loop_count) {
-            not_always_244_3 = loop_count + 2;
-            goto or_event_244_3_1_end;
-        }
-        not_always_244_3 = loop_count + 2;
-        or_result_244_3 = true;
-        or_temp_result_244_3_1 = true;
-        or_event_244_3_1_end: ;
-        if (!or_result_244_3) goto or_final_or_event_244_3_1_end;
-        warningbox_102_instances.clear_selection();
-        for (ObjectIterator it(warningbox_102_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(false);
-        }
-        warningmessage_125_instances.clear_selection();
-        for (ObjectIterator it(warningmessage_125_instances); !it.end(); ++it) {
-            ((TextBlitter*)*it)->set_visible(false);
-        }
-    }
-    or_final_or_event_244_3_1_end: ;
-}
-void Frames::event_func_648()
-{
-    // event 245_3
-    {
-        if (!(group_transition_1)) goto event_245_3_end;
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->test_directions(256))) { it.deselect(); continue; }
-        }
-        if (!fade_54_instances.has_selection()) goto event_245_3_end;
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(get_min(((Active*)*it)->get_x()+32, frame_left()));
-            ((Active*)*it)->alterables->values.add(5, 1);
-            ((Active*)*it)->set_layer(4-1);
-        }
-        fadeedge_57_instances.clear_selection();
-        for (ObjectIterator it(fadeedge_57_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)get_single(fade_54_instances, it.current_index, default_active_instance))->get_x()+global_values->get(16)+120);
-            ((Active*)*it)->set_layer(4-1);
-        }
+        ((Active*)get_instance(crystalcursor_78_instances))->alterables->flags.disable(3);
     }
     event_245_3_end: ;
 }
-void Frames::event_func_649()
+void Frames::event_func_666()
 {
     // event 246_3
     {
-        if (!(group_transition_1)) goto event_246_3_end;
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
+        if (!(group_controls_1)) goto event_246_3_end;
+        if (not_always_246_3 > loop_count) {
+            not_always_246_3 = loop_count + 2;
+            goto event_246_3_end;
         }
-        if (!fade_54_instances.has_selection()) goto event_246_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (1))) goto event_246_3_end;
-        if (!((global_values->get(0)) == (0))) goto event_246_3_end;
-        media.set_channel_volume(32-1, 100);
-        next_frame = 6 + 0;    
-    
+        not_always_246_3 = loop_count + 2;
+        ((Active*)get_instance(crystalcursor_78_instances))->alterables->values.set(0, 0);
     }
     event_246_3_end: ;
 }
-void Frames::event_func_650()
+void Frames::event_func_667()
 {
     // event 247_3
     {
-        if (!(group_transition_1)) goto event_247_3_end;
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
+        if (!(group_controls_1)) goto event_247_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (0))) goto event_247_3_end;
+        {
+            FrameObject * parent = ((Active*)get_instance(type_82_instances));
+            if (parent == NULL) goto pos_end_247_3_0;
+            ((Active*)get_instance(crystalcursor_78_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
+            pos_end_247_3_0: ;
         }
-        if (!fade_54_instances.has_selection()) goto event_247_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (2))) goto event_247_3_end;
-        media.set_channel_volume(32-1, 100);
-        next_frame = 10 + 0;    
-    
     }
     event_247_3_end: ;
 }
-void Frames::event_func_651()
+void Frames::event_func_668()
 {
     // event 248_3
     {
-        if (!(group_transition_1)) goto event_248_3_end;
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
+        if (!(group_controls_1)) goto event_248_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) > (0))) goto event_248_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) < (9))) goto event_248_3_end;
+        controlbox_72_instances.clear_selection();
+        for (ObjectIterator it(controlbox_72_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get_int(0)-1))) { it.deselect(); continue; }
         }
-        if (!fade_54_instances.has_selection()) goto event_248_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (4))) goto event_248_3_end;
-        has_quit = true;
+        if (!controlbox_72_instances.has_selection()) goto event_248_3_end;
+        ((Active*)get_instance(crystalcursor_78_instances))->set_x(((Active*)get_single(controlbox_72_instances, default_active_instance))->get_x()-20);
+        ((Active*)get_instance(crystalcursor_78_instances))->set_y(((Active*)get_single(controlbox_72_instances, default_active_instance))->get_y());
     }
     event_248_3_end: ;
 }
-void Frames::event_func_652()
+void Frames::event_func_669()
 {
     // event 249_3
     {
-        if (!(group_transition_1)) goto event_249_3_end;
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
-        }
-        if (!fade_54_instances.has_selection()) goto event_249_3_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (3))) goto event_249_3_end;
-        if (!((global_values->get(0)) != (0))) goto event_249_3_end;
-        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./file" + number_to_string(global_values->get(10)) + ".sav");
-        if (!group_transition_adventure_transitions_1) {
-            group_transition_adventure_transitions_1 = true;
+        if (!(group_controls_1)) goto event_249_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (9))) goto event_249_3_end;
+        {
+            FrameObject * parent = ((Active*)get_instance(okay2_81_instances));
+            if (parent == NULL) goto pos_end_249_3_0;
+            ((Active*)get_instance(crystalcursor_78_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
+            pos_end_249_3_0: ;
         }
     }
     event_249_3_end: ;
 }
-void Frames::event_func_653()
+void Frames::event_func_670()
 {
     // event 250_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_250_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) == (-1))) goto event_250_3_end;
+        if (!(group_controls_1)) goto event_250_3_end;
+        if (!((global_values->get(7)) == (1))) goto event_250_3_end;
+        if (is_joystick_attached(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0))) goto event_250_3_end;
         if (not_always_250_3 > loop_count) {
             not_always_250_3 = loop_count + 2;
             goto event_250_3_end;
         }
         not_always_250_3 = loop_count + 2;
-        ((ArrayObject*)get_instance(savedata_28_instances))->clear();
+        ((Active*)get_instance(warningbox_100_instances))->set_visible(true);
+        ((TextBlitter*)get_instance(warningmessage_123_instances))->set_text(str_no_gamepad_was_detected_33+newline_character+str_a_compatible_gamepad_must_be_connected_to_port_1_34);
+        ((TextBlitter*)get_instance(warningmessage_123_instances))->set_visible(true);
     }
     event_250_3_end: ;
 }
-void Frames::event_func_654()
+void Frames::event_func_671()
 {
     // event 251_3
+    bool or_result_251_3 = false;
+    bool or_temp_result_251_3_0 = false;
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_251_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) > (-1))) goto event_251_3_end;
+        if (!(group_controls_1)) goto or_event_251_3_0_end;
+        if (!((global_values->get(7)) == (1))) goto or_event_251_3_0_end;
+        if (!(is_joystick_attached(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0)))) goto or_event_251_3_0_end;
         if (not_always_251_3 > loop_count) {
             not_always_251_3 = loop_count + 2;
-            goto event_251_3_end;
+            goto or_event_251_3_0_end;
         }
         not_always_251_3 = loop_count + 2;
-        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./file" + number_to_string(global_values->get(10)) + ".sav");
-        ((ArrayObject*)get_instance(savedata_28_instances))->load(str_file_14+number_to_string(global_values->get(10))+str_sav_15);
+        or_result_251_3 = true;
+        or_temp_result_251_3_0 = true;
     }
-    event_251_3_end: ;
+    or_event_251_3_0_end: ;
+    // event 251_3
+    bool or_temp_result_251_3_1 = false;
+    {
+        if (!(group_controls_1)) goto or_event_251_3_1_end;
+        if (!((global_values->get(7)) != (1))) goto or_event_251_3_1_end;
+        if (not_always_251_3 > loop_count) {
+            not_always_251_3 = loop_count + 2;
+            goto or_event_251_3_1_end;
+        }
+        not_always_251_3 = loop_count + 2;
+        or_result_251_3 = true;
+        or_temp_result_251_3_1 = true;
+        or_event_251_3_1_end: ;
+        if (!or_result_251_3) goto or_final_or_event_251_3_1_end;
+        warningbox_100_instances.clear_selection();
+        for (ObjectIterator it(warningbox_100_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+        }
+        warningmessage_123_instances.clear_selection();
+        for (ObjectIterator it(warningmessage_123_instances); !it.end(); ++it) {
+            ((TextBlitter*)*it)->set_visible(false);
+        }
+    }
+    or_final_or_event_251_3_1_end: ;
 }
-void Frames::event_func_655()
+void Frames::event_func_672()
 {
     // event 252_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_252_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) > (-1))) goto event_252_3_end;
-        if (not_always_252_3 > loop_count) {
-            not_always_252_3 = loop_count + 2;
-            goto event_252_3_end;
+        if (!(group_transition_1)) goto event_252_3_end;
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->test_directions(256))) { it.deselect(); continue; }
         }
-        not_always_252_3 = loop_count + 2;
-        set_lives(get_max(global_values->get(8), ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 1)));
-        set_score(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 4));
-        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(14, ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 13));
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(1, ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 3));
+        if (!fade_55_instances.has_selection()) goto event_252_3_end;
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(get_min(((Active*)*it)->get_x()+32, frame_left()));
+            ((Active*)*it)->alterables->values.add(5, 1);
+            ((Active*)*it)->set_layer(4-1);
+        }
+        fadeedge_58_instances.clear_selection();
+        for (ObjectIterator it(fadeedge_58_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)get_single(fade_55_instances, it.current_index, default_active_instance))->get_x()+global_values->get(16)+120);
+            ((Active*)*it)->set_layer(4-1);
+        }
     }
     event_252_3_end: ;
 }
-void Frames::event_func_656()
+void Frames::event_func_673()
 {
     // event 253_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_253_3_end;
-        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9)) > (0))) goto event_253_3_end;
-        if (not_always_253_3 > loop_count) {
-            not_always_253_3 = loop_count + 2;
-            goto event_253_3_end;
+        if (!(group_transition_1)) goto event_253_3_end;
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
         }
-        not_always_253_3 = loop_count + 2;
-        ((Counter*)get_instance(guicrystal_128_instances))->set(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9));
+        if (!fade_55_instances.has_selection()) goto event_253_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (1))) goto event_253_3_end;
+        if (!((global_values->get(0)) == (0))) goto event_253_3_end;
+        media.set_channel_volume(32-1, 100);
+        next_frame = 6 + 0;    
+    
     }
     event_253_3_end: ;
 }
-void Frames::event_func_657()
+void Frames::event_func_674()
 {
     // event 254_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_254_3_end;
-        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9)) <= (0))) goto event_254_3_end;
-        if (not_always_254_3 > loop_count) {
-            not_always_254_3 = loop_count + 2;
-            goto event_254_3_end;
+        if (!(group_transition_1)) goto event_254_3_end;
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
         }
-        not_always_254_3 = loop_count + 2;
-        ((Counter*)get_instance(guicrystal_128_instances))->set(999);
+        if (!fade_55_instances.has_selection()) goto event_254_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (2))) goto event_254_3_end;
+        media.set_channel_volume(32-1, 100);
+        next_frame = 10 + 0;    
+    
     }
     event_254_3_end: ;
 }
-void Frames::event_func_658()
+void Frames::event_func_675()
 {
     // event 255_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_255_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) == (-1))) goto event_255_3_end;
-        if (!((global_values->get(0)) != (-1))) goto event_255_3_end;
+        if (!(group_transition_1)) goto event_255_3_end;
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
+        }
+        if (!fade_55_instances.has_selection()) goto event_255_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (4))) goto event_255_3_end;
+        has_quit = true;
+    }
+    event_255_3_end: ;
+}
+void Frames::event_func_676()
+{
+    // event 256_3
+    {
+        if (!(group_transition_1)) goto event_256_3_end;
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(5)) > (50))) { it.deselect(); continue; }
+        }
+        if (!fade_55_instances.has_selection()) goto event_256_3_end;
+        if (!((((Active*)get_instance(crystalcursor_78_instances))->alterables->values.get(0)) == (3))) goto event_256_3_end;
+        if (!((global_values->get(0)) != (0))) goto event_256_3_end;
+        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./file" + number_to_string(global_values->get(10)) + ".sav");
+        if (!group_transition_adventure_transitions_1) {
+            group_transition_adventure_transitions_1 = true;
+        }
+    }
+    event_256_3_end: ;
+}
+void Frames::event_func_677()
+{
+    // event 257_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_257_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) == (-1))) goto event_257_3_end;
+        if (not_always_257_3 > loop_count) {
+            not_always_257_3 = loop_count + 2;
+            goto event_257_3_end;
+        }
+        not_always_257_3 = loop_count + 2;
+        ((ArrayObject*)get_instance(savedata_28_instances))->clear();
+    }
+    event_257_3_end: ;
+}
+void Frames::event_func_678()
+{
+    // event 258_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_258_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) > (-1))) goto event_258_3_end;
+        if (not_always_258_3 > loop_count) {
+            not_always_258_3 = loop_count + 2;
+            goto event_258_3_end;
+        }
+        not_always_258_3 = loop_count + 2;
+        ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./file" + number_to_string(global_values->get(10)) + ".sav");
+        ((ArrayObject*)get_instance(savedata_28_instances))->load(str_file_14+number_to_string(global_values->get(10))+str_sav_15);
+    }
+    event_258_3_end: ;
+}
+void Frames::event_func_679()
+{
+    // event 259_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_259_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) > (-1))) goto event_259_3_end;
+        if (not_always_259_3 > loop_count) {
+            not_always_259_3 = loop_count + 2;
+            goto event_259_3_end;
+        }
+        not_always_259_3 = loop_count + 2;
+        set_lives(get_max(global_values->get(8), ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 1)));
+        set_score(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 4));
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(14, ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 13));
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(1, ((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 3));
+    }
+    event_259_3_end: ;
+}
+void Frames::event_func_680()
+{
+    // event 260_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_260_3_end;
+        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9)) > (0))) goto event_260_3_end;
+        if (not_always_260_3 > loop_count) {
+            not_always_260_3 = loop_count + 2;
+            goto event_260_3_end;
+        }
+        not_always_260_3 = loop_count + 2;
+        ((Counter*)get_instance(guicrystal_126_instances))->set(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9));
+    }
+    event_260_3_end: ;
+}
+void Frames::event_func_681()
+{
+    // event 261_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_261_3_end;
+        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 9)) <= (0))) goto event_261_3_end;
+        if (not_always_261_3 > loop_count) {
+            not_always_261_3 = loop_count + 2;
+            goto event_261_3_end;
+        }
+        not_always_261_3 = loop_count + 2;
+        ((Counter*)get_instance(guicrystal_126_instances))->set(999);
+    }
+    event_261_3_end: ;
+}
+void Frames::event_func_682()
+{
+    // event 262_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_262_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) == (-1))) goto event_262_3_end;
+        if (!((global_values->get(0)) != (-1))) goto event_262_3_end;
+        if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(2, 42)) < (2))) goto event_262_3_end;
         media.set_channel_volume(32-1, 100);
-        next_frame = 82 + 0;    
+        next_frame = 84 + 0;    
     
         global_values->set(4, 2);
         global_values->set(0, 2);
     }
-    event_255_3_end: ;
+    event_262_3_end: ;
 }
-void Frames::event_func_659()
+void Frames::event_func_683()
 {
-    // event 256_3
+    // event 263_3
     {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_256_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) == (-1))) goto event_256_3_end;
-        if (!((global_values->get(0)) == (-1))) goto event_256_3_end;
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_263_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) == (-1))) goto event_263_3_end;
+        if (!((global_values->get(0)) != (-1))) goto event_263_3_end;
+        if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(2, 42)) >= (2))) goto event_263_3_end;
+        media.set_channel_volume(32-1, 100);
+        global_values->set(4, 0);
+        global_values->set(0, 2);
+        next_frame = 6 + 0;    
+    
+    }
+    event_263_3_end: ;
+}
+void Frames::event_func_684()
+{
+    // event 264_3
+    {
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_264_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) == (-1))) goto event_264_3_end;
+        if (!((global_values->get(0)) == (-1))) goto event_264_3_end;
         media.set_channel_volume(32-1, 100);
         next_frame = 6 + 0;    
     
         global_values->set(4, 0);
         global_values->set(0, 1);
     }
-    event_256_3_end: ;
-}
-void Frames::event_func_660()
-{
-    // event 257_3
-    {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_257_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) > (-1))) goto event_257_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) < (13))) goto event_257_3_end;
-        media.set_channel_volume(32-1, 100);
-        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(16, string_to_number(((Text*)get_instance(stageidlist_135_instances))->get_paragraph(((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4))));
-        next_frame = 8 + 0;    
-    
-    }
-    event_257_3_end: ;
-}
-void Frames::event_func_661()
-{
-    // event 258_3
-    {
-        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_258_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) > (-1))) goto event_258_3_end;
-        if (!((((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4)) >= (13))) goto event_258_3_end;
-        media.set_channel_volume(32-1, 100);
-        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(16, string_to_number(((Text*)get_instance(stageidlist_135_instances))->get_paragraph(((Active*)get_instance(filestageicon_105_instances))->alterables->values.get(4))));
-        next_frame = 11 + 0;    
-    
-    }
-    event_258_3_end: ;
-}
-void Frames::event_func_662()
-{
-    // event 261_3
-    {
-        ((Active*)get_instance(iconkeyboard_88_instances))->set_direction(global_values->get(7));
-        ((Active*)get_instance(iconjoypad_89_instances))->set_direction(global_values->get(7));
-        ((Counter*)get_instance(controllersensitivity_97_instances))->set(100-((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 2, 0));
-    }
-    event_261_3_end: ;
-}
-void Frames::event_func_663()
-{
-    // event 262_3
-    {
-        if (!((((Counter*)get_instance(screenres_95_instances))->value) == (1))) goto event_262_3_end;
-        if (!((global_values->get(24)) != (1))) goto event_262_3_end;
-        global_values->set(24, 1);
-    WindowControl::set_width(global_values->get(16)+get_abs(WindowControl::get_width()-WindowControl::get_width()));
-    WindowControl::set_height(global_values->get(17)+get_abs(WindowControl::get_height()-WindowControl::get_height()));
-        manager.set_scale_type(2);
-        manager.set_window_scale(1.0);
-        manager.set_window(false);
-    WindowControl::set_placement(4);
-        ((Counter*)get_instance(screenres_95_instances))->set_visible(true);
-        ((Active*)get_instance(active_100_instances))->force_frame(0);
-    }
-    event_262_3_end: ;
-}
-void Frames::event_func_664()
-{
-    // event 263_3
-    {
-        if (!((((Counter*)get_instance(screenres_95_instances))->value) == (2))) goto event_263_3_end;
-        if (!((global_values->get(24)) != (2))) goto event_263_3_end;
-        global_values->set(24, 2);
-    WindowControl::set_width(global_values->get(16)*2+get_abs(WindowControl::get_width()-WindowControl::get_width()));
-    WindowControl::set_height(global_values->get(17)*2+get_abs(WindowControl::get_height()-WindowControl::get_height()));
-        manager.set_scale_type(2);
-        manager.set_window_scale(2.0);
-        manager.set_window(false);
-    WindowControl::set_placement(4);
-        ((Active*)get_instance(active_100_instances))->force_frame(0);
-        ((Counter*)get_instance(screenres_95_instances))->set_visible(true);
-    }
-    event_263_3_end: ;
-}
-void Frames::event_func_665()
-{
-    // event 264_3
-    {
-        if (!((((Counter*)get_instance(screenres_95_instances))->value) == (3))) goto event_264_3_end;
-        if (!((global_values->get(24)) != (3))) goto event_264_3_end;
-        global_values->set(24, 3);
-    WindowControl::set_width(global_values->get(16)*3+get_abs(WindowControl::get_width()-WindowControl::get_width()));
-    WindowControl::set_height(global_values->get(17)*3+get_abs(WindowControl::get_height()-WindowControl::get_height()));
-        manager.set_scale_type(2);
-        manager.set_window_scale(3.0);
-        manager.set_window(false);
-    WindowControl::set_placement(4);
-        ((Active*)get_instance(active_100_instances))->force_frame(0);
-        ((Counter*)get_instance(screenres_95_instances))->set_visible(true);
-    }
     event_264_3_end: ;
 }
-void Frames::event_func_666()
+void Frames::event_func_685()
 {
     // event 265_3
     {
-        if (!((((Counter*)get_instance(screenres_95_instances))->value) == (4))) goto event_265_3_end;
-        if (!((global_values->get(24)) != (4))) goto event_265_3_end;
-        manager.set_scale_type(0);
-        manager.set_window_scale(1.0);
-        manager.set_window(true);
-        ((Counter*)get_instance(screenres_95_instances))->set_visible(false);
-        ((Active*)get_instance(active_100_instances))->force_frame(1);
-        global_values->set(24, 4);
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_265_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) > (-1))) goto event_265_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) < (13))) goto event_265_3_end;
+        media.set_channel_volume(32-1, 100);
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(16, string_to_number(((Text*)get_instance(stageidlist_132_instances))->get_paragraph(((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4))));
+        next_frame = 8 + 0;    
+    
     }
     event_265_3_end: ;
 }
-void Frames::event_func_667()
+void Frames::event_func_686()
 {
-    // event 447_3
+    // event 266_3
     {
-        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_447_3_end;
-        if (!(is_key_pressed_once(SDLK_1))) goto event_447_3_end;
-        ((Active*)get_instance(guienergy_132_instances))->alterables->values.add(0, 100);
+        if (!(group_transition_1 && group_transition_adventure_transitions_1)) goto event_266_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) > (-1))) goto event_266_3_end;
+        if (!((((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4)) >= (13))) goto event_266_3_end;
+        media.set_channel_volume(32-1, 100);
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(16, string_to_number(((Text*)get_instance(stageidlist_132_instances))->get_paragraph(((Active*)get_instance(filestageicon_103_instances))->alterables->values.get(4))));
+        next_frame = 11 + 0;    
+    
     }
-    event_447_3_end: ;
+    event_266_3_end: ;
 }
-void Frames::event_func_668()
+void Frames::event_func_687()
 {
-    // event 448_3
+    // event 269_3
     {
-        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_448_3_end;
-        if (!(is_key_pressed_once(SDLK_2))) goto event_448_3_end;
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(1, (((Active*)get_instance(playerothers_131_instances))->alterables->values.get(1)+1)%MathHelper()%6);
+        ((Active*)get_instance(iconkeyboard_90_instances))->set_direction(global_values->get(7));
+        ((Active*)get_instance(iconjoypad_91_instances))->set_direction(global_values->get(7));
+        ((Counter*)get_instance(controllersensitivity_95_instances))->set(100-((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 2, 0));
     }
-    event_448_3_end: ;
+    event_269_3_end: ;
 }
-void Frames::event_func_669()
+void Frames::event_func_688()
 {
-    // event 449_3
+    // event 270_3
     {
-        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_449_3_end;
-        if (!(is_key_pressed_once(SDLK_3))) goto event_449_3_end;
-        ((Counter*)get_instance(guirings_130_instances))->add(99);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(9, 0);
+        if (!((((Counter*)get_instance(screenres_93_instances))->value) == (1))) goto event_270_3_end;
+        if (!((global_values->get(24)) != (1))) goto event_270_3_end;
+        global_values->set(24, 1);
+    WindowControl::set_width(global_values->get(16)+get_abs(WindowControl::get_width()-WindowControl::get_width()));
+    WindowControl::set_height(global_values->get(17)+get_abs(WindowControl::get_height()-WindowControl::get_height()));
+        manager.set_scale_type(2);
+        manager.set_window_scale(1.0);
+        manager.set_window(false);
+    WindowControl::set_placement(4);
+        ((Counter*)get_instance(screenres_93_instances))->set_visible(true);
+        ((Active*)get_instance(active_98_instances))->force_frame(0);
     }
-    event_449_3_end: ;
+    event_270_3_end: ;
 }
-void Frames::event_func_670()
+void Frames::event_func_689()
 {
-    // event 450_3
+    // event 271_3
     {
-        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_450_3_end;
-        if (!(is_key_pressed_once(SDLK_4))) goto event_450_3_end;
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(3, 1);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(4, 600);
+        if (!((((Counter*)get_instance(screenres_93_instances))->value) == (2))) goto event_271_3_end;
+        if (!((global_values->get(24)) != (2))) goto event_271_3_end;
+        global_values->set(24, 2);
+    WindowControl::set_width(global_values->get(16)*2+get_abs(WindowControl::get_width()-WindowControl::get_width()));
+    WindowControl::set_height(global_values->get(17)*2+get_abs(WindowControl::get_height()-WindowControl::get_height()));
+        manager.set_scale_type(2);
+        manager.set_window_scale(2.0);
+        manager.set_window(false);
+    WindowControl::set_placement(4);
+        ((Active*)get_instance(active_98_instances))->force_frame(0);
+        ((Counter*)get_instance(screenres_93_instances))->set_visible(true);
     }
-    event_450_3_end: ;
+    event_271_3_end: ;
 }
-void Frames::event_func_671()
+void Frames::event_func_690()
 {
-    // event 452_3
+    // event 272_3
     {
-        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_452_3_end;
-        if (!(is_key_pressed_once(SDLK_9))) goto event_452_3_end;
-        ((Counter*)get_instance(guirings_130_instances))->set(0);
+        if (!((((Counter*)get_instance(screenres_93_instances))->value) == (3))) goto event_272_3_end;
+        if (!((global_values->get(24)) != (3))) goto event_272_3_end;
+        global_values->set(24, 3);
+    WindowControl::set_width(global_values->get(16)*3+get_abs(WindowControl::get_width()-WindowControl::get_width()));
+    WindowControl::set_height(global_values->get(17)*3+get_abs(WindowControl::get_height()-WindowControl::get_height()));
+        manager.set_scale_type(2);
+        manager.set_window_scale(3.0);
+        manager.set_window(false);
+    WindowControl::set_placement(4);
+        ((Active*)get_instance(active_98_instances))->force_frame(0);
+        ((Counter*)get_instance(screenres_93_instances))->set_visible(true);
     }
-    event_452_3_end: ;
+    event_272_3_end: ;
 }
-void Frames::event_func_672()
+void Frames::event_func_691()
+{
+    // event 273_3
+    {
+        if (!((((Counter*)get_instance(screenres_93_instances))->value) == (4))) goto event_273_3_end;
+        if (!((global_values->get(24)) != (4))) goto event_273_3_end;
+        manager.set_scale_type(0);
+        manager.set_window_scale(1.0);
+        manager.set_window(true);
+        ((Counter*)get_instance(screenres_93_instances))->set_visible(false);
+        ((Active*)get_instance(active_98_instances))->force_frame(1);
+        global_values->set(24, 4);
+    }
+    event_273_3_end: ;
+}
+void Frames::event_func_692()
+{
+    // event 453_3
+    {
+        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_453_3_end;
+        if (!(is_key_pressed_once(SDLK_1))) goto event_453_3_end;
+        ((Active*)get_instance(guienergy_129_instances))->alterables->values.add(0, 100);
+    }
+    event_453_3_end: ;
+}
+void Frames::event_func_693()
+{
+    // event 454_3
+    {
+        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_454_3_end;
+        if (!(is_key_pressed_once(SDLK_2))) goto event_454_3_end;
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(1, (((Active*)get_instance(playerothers_128_instances))->alterables->values.get(1)+1)%MathHelper()%6);
+    }
+    event_454_3_end: ;
+}
+void Frames::event_func_694()
+{
+    // event 455_3
+    {
+        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_455_3_end;
+        if (!(is_key_pressed_once(SDLK_3))) goto event_455_3_end;
+        ((Counter*)get_instance(guirings_127_instances))->add(99);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(9, 0);
+    }
+    event_455_3_end: ;
+}
+void Frames::event_func_695()
 {
     // event 456_3
     {
+        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_456_3_end;
+        if (!(is_key_pressed_once(SDLK_4))) goto event_456_3_end;
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(3, 1);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(4, 600);
+    }
+    event_456_3_end: ;
+}
+void Frames::event_func_696()
+{
+    // event 458_3
+    {
+        if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_458_3_end;
+        if (!(is_key_pressed_once(SDLK_9))) goto event_458_3_end;
+        ((Counter*)get_instance(guirings_127_instances))->set(0);
+    }
+    event_458_3_end: ;
+}
+void Frames::event_func_697()
+{
+    // event 462_3
+    {
         // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F5))) goto event_456_3_end;
+        if (!(is_key_pressed_once(SDLK_F5))) goto event_462_3_end;
         manager.set_scale_type(2);
         manager.set_window_scale(1.0);
         manager.set_window(false);
@@ -1110,16 +1699,16 @@ void Frames::event_func_672()
     WindowControl::set_height(global_values->get(17)+get_abs(WindowControl::get_height()-WindowControl::get_height()));
         global_values->set(24, 1);
     WindowControl::set_placement(4);
-        ((Counter*)get_instance(screenres_95_instances))->set(1);
+        ((Counter*)get_instance(screenres_93_instances))->set(1);
     }
-    event_456_3_end: ;
+    event_462_3_end: ;
 }
-void Frames::event_func_673()
+void Frames::event_func_698()
 {
-    // event 457_3
+    // event 463_3
     {
         // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F6))) goto event_457_3_end;
+        if (!(is_key_pressed_once(SDLK_F6))) goto event_463_3_end;
         manager.set_scale_type(2);
         manager.set_window_scale(2.0);
         manager.set_window(false);
@@ -1127,16 +1716,16 @@ void Frames::event_func_673()
     WindowControl::set_height(global_values->get(17)*2+get_abs(WindowControl::get_height()-WindowControl::get_height()));
         global_values->set(24, 2);
     WindowControl::set_placement(4);
-        ((Counter*)get_instance(screenres_95_instances))->set(2);
+        ((Counter*)get_instance(screenres_93_instances))->set(2);
     }
-    event_457_3_end: ;
+    event_463_3_end: ;
 }
-void Frames::event_func_674()
+void Frames::event_func_699()
 {
-    // event 458_3
+    // event 464_3
     {
         // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F7))) goto event_458_3_end;
+        if (!(is_key_pressed_once(SDLK_F7))) goto event_464_3_end;
         manager.set_scale_type(2);
         manager.set_window_scale(3.0);
         manager.set_window(false);
@@ -1144,71 +1733,48 @@ void Frames::event_func_674()
     WindowControl::set_height(global_values->get(17)*3+get_abs(WindowControl::get_height()-WindowControl::get_height()));
         global_values->set(24, 3);
     WindowControl::set_placement(4);
-        ((Counter*)get_instance(screenres_95_instances))->set(3);
+        ((Counter*)get_instance(screenres_93_instances))->set(3);
     }
-    event_458_3_end: ;
+    event_464_3_end: ;
 }
-void Frames::event_func_675()
+void Frames::event_func_700()
 {
-    // event 459_3
+    // event 465_3
     {
         // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F8))) goto event_459_3_end;
+        if (!(is_key_pressed_once(SDLK_F8))) goto event_465_3_end;
         manager.set_scale_type(0);
         manager.set_window_scale(1.0);
         manager.set_window(true);
         global_values->set(24, 4);
-        ((Counter*)get_instance(screenres_95_instances))->set(4);
+        ((Counter*)get_instance(screenres_93_instances))->set(4);
     }
-    event_459_3_end: ;
+    event_465_3_end: ;
 }
 void Frames::handle_frame_4_events()
 {
     test_collisions_3();
-    event_func_587();
-    event_func_588();
-    event_func_591();
-    event_func_610();
+    event_func_611();
+    event_func_612();
+    event_func_615();
+    event_func_634();
     if (next_frame != -1) return;
     if (!group_load_keys_load_keys_keyboard_1) goto group_load_keys_load_keys_keyboard_1_end;
     group_load_keys_load_keys_keyboard_1_end: ;
     if (!group_load_keys_load_keys_controller_1) goto group_load_keys_load_keys_controller_1_end;
     group_load_keys_load_keys_controller_1_end: ;
     if (!group_fade_in_1) goto group_fade_in_1_end;
-    event_func_446();
-    event_func_447();
-    group_fade_in_1_end: ;
-    event_func_448();
-    event_func_449();
-    event_func_450();
-    event_func_451();
-    event_func_452();
-    event_func_453();
-    event_func_454();
-    if (!group_select_an_option_1) goto group_select_an_option_1_end;
-    event_func_455();
-    event_func_456();
-    event_func_457();
-    event_func_458();
-    event_func_459();
-    event_func_460();
-    event_func_461();
-    event_func_462();
-    event_func_463();
     event_func_464();
     event_func_465();
+    group_fade_in_1_end: ;
     event_func_466();
     event_func_467();
-    group_select_an_option_1_end: ;
-    if (!group_adventure_1) goto group_adventure_1_end;
-    if (!group_adventure_adventure_zoom_in_1) goto group_adventure_adventure_zoom_in_1_end;
     event_func_468();
     event_func_469();
-    group_adventure_adventure_zoom_in_1_end: ;
-    if (!group_adventure_adventure_select_options_1) goto group_adventure_adventure_select_options_1_end;
     event_func_470();
     event_func_471();
     event_func_472();
+    if (!group_select_an_option_1) goto group_select_an_option_1_end;
     event_func_473();
     event_func_474();
     event_func_475();
@@ -1224,12 +1790,15 @@ void Frames::handle_frame_4_events()
     event_func_485();
     event_func_486();
     event_func_487();
+    group_select_an_option_1_end: ;
+    if (!group_adventure_1) goto group_adventure_1_end;
+    if (!group_adventure_adventure_zoom_in_1) goto group_adventure_adventure_zoom_in_1_end;
     event_func_488();
     event_func_489();
+    group_adventure_adventure_zoom_in_1_end: ;
+    if (!group_adventure_adventure_select_options_1) goto group_adventure_adventure_select_options_1_end;
     event_func_490();
     event_func_491();
-    group_adventure_adventure_select_options_1_end: ;
-    if (!group_adventure_adventure_file_options_1) goto group_adventure_adventure_file_options_1_end;
     event_func_492();
     event_func_493();
     event_func_494();
@@ -1249,12 +1818,10 @@ void Frames::handle_frame_4_events()
     event_func_508();
     event_func_509();
     event_func_510();
-    group_adventure_adventure_file_options_1_end: ;
-    if (!group_adventure_adventure_zoom_out_1) goto group_adventure_adventure_zoom_out_1_end;
     event_func_511();
+    group_adventure_adventure_select_options_1_end: ;
+    if (!group_adventure_adventure_file_options_1) goto group_adventure_adventure_file_options_1_end;
     event_func_512();
-    group_adventure_adventure_zoom_out_1_end: ;
-    if (!group_adventure_adventure_menu_display_1) goto group_adventure_adventure_menu_display_1_end;
     event_func_513();
     event_func_514();
     event_func_515();
@@ -1273,24 +1840,20 @@ void Frames::handle_frame_4_events()
     event_func_528();
     event_func_529();
     event_func_530();
+    group_adventure_adventure_file_options_1_end: ;
+    if (!group_adventure_adventure_zoom_out_1) goto group_adventure_adventure_zoom_out_1_end;
     event_func_531();
     event_func_532();
+    group_adventure_adventure_zoom_out_1_end: ;
+    if (!group_adventure_adventure_menu_display_1) goto group_adventure_adventure_menu_display_1_end;
     event_func_533();
     event_func_534();
     event_func_535();
     event_func_536();
-    group_adventure_adventure_menu_display_1_end: ;
-    group_adventure_1_end: ;
-    if (!group_clear_files_that_are_flagged_for_deletion_1) goto group_clear_files_that_are_flagged_for_deletion_1_end;
     event_func_537();
     event_func_538();
-    group_clear_files_that_are_flagged_for_deletion_1_end: ;
-    if (!group_options_1) goto group_options_1_end;
-    if (!group_options_options_zoom_in_1) goto group_options_options_zoom_in_1_end;
     event_func_539();
     event_func_540();
-    group_options_options_zoom_in_1_end: ;
-    if (!group_options_options_select_options_1) goto group_options_options_select_options_1_end;
     event_func_541();
     event_func_542();
     event_func_543();
@@ -1307,10 +1870,18 @@ void Frames::handle_frame_4_events()
     event_func_554();
     event_func_555();
     event_func_556();
+    group_adventure_adventure_menu_display_1_end: ;
+    group_adventure_1_end: ;
+    if (!group_clear_files_that_are_flagged_for_deletion_1) goto group_clear_files_that_are_flagged_for_deletion_1_end;
     event_func_557();
     event_func_558();
+    group_clear_files_that_are_flagged_for_deletion_1_end: ;
+    if (!group_options_1) goto group_options_1_end;
+    if (!group_options_options_zoom_in_1) goto group_options_options_zoom_in_1_end;
     event_func_559();
     event_func_560();
+    group_options_options_zoom_in_1_end: ;
+    if (!group_options_options_select_options_1) goto group_options_options_select_options_1_end;
     event_func_561();
     event_func_562();
     event_func_563();
@@ -1324,11 +1895,8 @@ void Frames::handle_frame_4_events()
     event_func_571();
     event_func_572();
     event_func_573();
-    group_options_options_select_options_1_end: ;
-    if (!group_options_options_zoom_out_1) goto group_options_options_zoom_out_1_end;
     event_func_574();
     event_func_575();
-    group_options_options_zoom_out_1_end: ;
     event_func_576();
     event_func_577();
     event_func_578();
@@ -1336,91 +1904,86 @@ void Frames::handle_frame_4_events()
     event_func_580();
     event_func_581();
     event_func_582();
-    group_options_1_end: ;
-    if (!group_controls_1) goto group_controls_1_end;
     event_func_583();
-    if (!group_controls_controls_zoom_in_1) goto group_controls_controls_zoom_in_1_end;
     event_func_584();
     event_func_585();
-    group_controls_controls_zoom_in_1_end: ;
-    if (!group_controls_controls_select_options_1) goto group_controls_controls_select_options_1_end;
     event_func_586();
+    event_func_587();
+    event_func_588();
     event_func_589();
     event_func_590();
+    event_func_591();
     event_func_592();
     event_func_593();
     event_func_594();
     event_func_595();
     event_func_596();
     event_func_597();
+    group_options_options_select_options_1_end: ;
+    if (!group_options_options_zoom_out_1) goto group_options_options_zoom_out_1_end;
     event_func_598();
     event_func_599();
-    group_controls_controls_select_options_1_end: ;
-    if (!group_controls_controls_assign_key_1) goto group_controls_controls_assign_key_1_end;
+    group_options_options_zoom_out_1_end: ;
     event_func_600();
     event_func_601();
     event_func_602();
     event_func_603();
     event_func_604();
     event_func_605();
-    group_controls_controls_assign_key_1_end: ;
-    if (!group_controls_controls_assign_controller_1) goto group_controls_controls_assign_controller_1_end;
     event_func_606();
+    group_options_1_end: ;
+    if (!group_controls_1) goto group_controls_1_end;
     event_func_607();
+    if (!group_controls_controls_zoom_in_1) goto group_controls_controls_zoom_in_1_end;
     event_func_608();
     event_func_609();
-    if (!group_controls_controls_assign_controller_p1_waiting_for_input_1) goto group_controls_controls_assign_controller_p1_waiting_for_input_1_end;
-    event_func_611();
-    event_func_612();
+    group_controls_controls_zoom_in_1_end: ;
+    if (!group_controls_controls_select_options_1) goto group_controls_controls_select_options_1_end;
+    event_func_610();
     event_func_613();
     event_func_614();
-    event_func_615();
     event_func_616();
     event_func_617();
     event_func_618();
     event_func_619();
     event_func_620();
     event_func_621();
-    if (!group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1) goto group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1_end;
     event_func_622();
     event_func_623();
+    group_controls_controls_select_options_1_end: ;
+    if (!group_controls_controls_assign_key_1) goto group_controls_controls_assign_key_1_end;
     event_func_624();
     event_func_625();
     event_func_626();
     event_func_627();
     event_func_628();
     event_func_629();
+    group_controls_controls_assign_key_1_end: ;
+    if (!group_controls_controls_assign_controller_1) goto group_controls_controls_assign_controller_1_end;
     event_func_630();
     event_func_631();
     event_func_632();
     event_func_633();
-    event_func_634();
+    if (!group_controls_controls_assign_controller_p1_waiting_for_input_1) goto group_controls_controls_assign_controller_p1_waiting_for_input_1_end;
     event_func_635();
     event_func_636();
     event_func_637();
     event_func_638();
     event_func_639();
-    group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1_end: ;
-    group_controls_controls_assign_controller_p1_waiting_for_input_1_end: ;
-    group_controls_controls_assign_controller_1_end: ;
-    if (!group_controls_controls_zoom_out_1) goto group_controls_controls_zoom_out_1_end;
     event_func_640();
     event_func_641();
-    group_controls_controls_zoom_out_1_end: ;
     event_func_642();
     event_func_643();
     event_func_644();
     event_func_645();
+    if (!group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1) goto group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1_end;
     event_func_646();
     event_func_647();
-    group_controls_1_end: ;
-    if (!group_transition_1) goto group_transition_1_end;
     event_func_648();
     event_func_649();
     event_func_650();
     event_func_651();
     event_func_652();
-    if (!group_transition_adventure_transitions_1) goto group_transition_adventure_transitions_1_end;
     event_func_653();
     event_func_654();
     event_func_655();
@@ -1430,29 +1993,62 @@ void Frames::handle_frame_4_events()
     event_func_659();
     event_func_660();
     event_func_661();
-    group_transition_adventure_transitions_1_end: ;
-    group_transition_1_end: ;
-    event_func_404();
-    event_func_405();
     event_func_662();
     event_func_663();
+    group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1_end: ;
+    group_controls_controls_assign_controller_p1_waiting_for_input_1_end: ;
+    group_controls_controls_assign_controller_1_end: ;
+    if (!group_controls_controls_zoom_out_1) goto group_controls_controls_zoom_out_1_end;
     event_func_664();
     event_func_665();
+    group_controls_controls_zoom_out_1_end: ;
     event_func_666();
+    event_func_667();
+    event_func_668();
+    event_func_669();
+    event_func_670();
+    event_func_671();
+    group_controls_1_end: ;
+    if (!group_transition_1) goto group_transition_1_end;
+    event_func_672();
+    event_func_673();
+    event_func_674();
+    event_func_675();
+    event_func_676();
+    if (!group_transition_adventure_transitions_1) goto group_transition_adventure_transitions_1_end;
+    event_func_677();
+    event_func_678();
+    event_func_679();
+    event_func_680();
+    event_func_681();
+    event_func_682();
+    event_func_683();
+    event_func_684();
+    event_func_685();
+    event_func_686();
+    group_transition_adventure_transitions_1_end: ;
+    group_transition_1_end: ;
+    event_func_422();
+    event_func_423();
+    event_func_687();
+    event_func_688();
+    event_func_689();
+    event_func_690();
+    event_func_691();
     event_func_145();
     event_func_146();
     event_func_147();
     event_func_148();
-    event_func_149();
-    event_func_150();
     if (!group_pc_controls_input_management_record_input_1) goto group_pc_controls_input_management_record_input_1_end;
-    event_func_151();
+    event_func_149();
     if (!group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1) goto group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end;
     group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end: ;
     if (!group_pc_controls_input_management_record_input_record_input_controller_1) goto group_pc_controls_input_management_record_input_record_input_controller_1_end;
     group_pc_controls_input_management_record_input_record_input_controller_1_end: ;
-    event_func_152();
+    event_func_150();
     group_pc_controls_input_management_record_input_1_end: ;
+    event_func_151();
+    event_func_152();
     event_func_153();
     event_func_154();
     event_func_155();
@@ -1500,9 +2096,9 @@ void Frames::handle_frame_4_events()
     event_func_197();
     event_func_198();
     event_func_199();
+    if (!group_mac_controls_1) goto group_mac_controls_1_end;
     event_func_200();
     event_func_201();
-    if (!group_mac_controls_1) goto group_mac_controls_1_end;
     event_func_202();
     event_func_203();
     event_func_204();
@@ -1521,10 +2117,8 @@ void Frames::handle_frame_4_events()
     event_func_217();
     event_func_218();
     event_func_219();
-    event_func_220();
-    event_func_221();
     group_mac_controls_1_end: ;
-    event_func_222();
+    event_func_220();
     if (!group_sound_events_lilac_1) goto group_sound_events_lilac_1_end;
     group_sound_events_lilac_1_end: ;
     if (!group_sound_events_spade_1) goto group_sound_events_spade_1_end;
@@ -1536,39 +2130,39 @@ void Frames::handle_frame_4_events()
     if (!group_sound_events_torque_1) goto group_sound_events_torque_1_end;
     group_sound_events_torque_1_end: ;
     if (!group_debug_mode_1) goto group_debug_mode_1_end;
-    event_func_223();
-    event_func_224();
+    event_func_221();
+    event_func_222();
     if (!group_debug_mode_debugging_1) goto group_debug_mode_debugging_1_end;
-    event_func_667();
-    event_func_668();
-    event_func_669();
-    event_func_670();
-    event_func_225();
-    event_func_671();
+    event_func_692();
+    event_func_693();
+    event_func_694();
+    event_func_695();
+    event_func_223();
+    event_func_696();
     group_debug_mode_debugging_1_end: ;
     group_debug_mode_1_end: ;
-    event_func_672();
-    event_func_673();
-    event_func_674();
-    event_func_675();
+    event_func_697();
+    event_func_698();
+    event_func_699();
+    event_func_700();
 }
 void Frames::handle_frame_4_pre_events()
 {
 }
-void Frames::event_func_676()
+void Frames::event_func_701()
 {
     // event 1_3
     {
         if (!((global_values->get(0)) == (-17))) goto event_1_3_end;
         global_values->set(0, 0);
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
             ((Active*)*it)->set_direction(1);
         }
     }
     event_1_3_end: ;
 }
-void Frames::event_func_677()
+void Frames::event_func_702()
 {
     // event 2_3
     {
@@ -1584,52 +2178,52 @@ void Frames::event_func_677()
         }
         // {}
         // {}
-        ((SystemBox*)get_instance(backgroundsystembox2_60_instances))->alterables->values.set(0, ((SystemBox*)get_instance(backgroundsystembox2_60_instances))->get_y());
-        ((Counter*)get_instance(livessetting_94_instances))->set(global_values->get(8));
-        fade_54_instances.clear_selection();
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
+        ((SystemBox*)get_instance(backgroundsystembox2_61_instances))->alterables->values.set(0, ((SystemBox*)get_instance(backgroundsystembox2_61_instances))->get_y());
+        ((Counter*)get_instance(livessetting_92_instances))->set(global_values->get(8));
+        fade_55_instances.clear_selection();
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
             ((Active*)*it)->set_x_scale(global_values->get(16));
             ((Active*)*it)->set_y_scale(240);
         }
         set_display_center(((Active*)get_instance(scrolldot_6_instances))->get_x(), -1);
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
+        for (ObjectIterator it(fade_55_instances); !it.end(); ++it) {
             ((Active*)*it)->set_x(frame_left());
         }
-        controlbox_70_instances.clear_selection();
-        spread_value(controlbox_70_instances, 0, 0);
-        controlboxname_69_instances.clear_selection();
-        spread_value(controlboxname_69_instances, 0, 0);
-        ((Counter*)get_instance(screenres_95_instances))->set(global_values->get(24));
-        ((Counter*)get_instance(musicvolume_96_instances))->set(global_values->get(25));
-        filesaveslot_115_instances.clear_selection();
-        spread_value(filesaveslot_115_instances, 7, 0);
+        controlbox_72_instances.clear_selection();
+        spread_value(controlbox_72_instances, 0, 0);
+        controlboxname_71_instances.clear_selection();
+        spread_value(controlboxname_71_instances, 0, 0);
+        ((Counter*)get_instance(screenres_93_instances))->set(global_values->get(24));
+        ((Counter*)get_instance(musicvolume_94_instances))->set(global_values->get(25));
+        filesaveslot_113_instances.clear_selection();
+        spread_value(filesaveslot_113_instances, 7, 0);
         ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./records.dat");
         ((ArrayObject*)get_instance(recorddata_34_instances))->load(str_records_dat_9);
         media.set_channel_volume(32-1, 100);
         media.play(str_data_bgm_m_menu2_ogg_35, 32-1, 0);
-        ((TextBlitter*)get_instance(warningmessage_125_instances))->load(str_data_font_bmp_7);
-        buttonname_99_instances.clear_selection();
-        for (ObjectIterator it(buttonname_99_instances); !it.end(); ++it) {
+        ((TextBlitter*)get_instance(warningmessage_123_instances))->load(str_data_font_bmp_7);
+        buttonname_97_instances.clear_selection();
+        for (ObjectIterator it(buttonname_97_instances); !it.end(); ++it) {
             ((TextBlitter*)*it)->load(str_data_font_bmp_7);
         }
-        ((TextBlitter*)get_instance(filemessage_124_instances))->load(str_data_font_bmp_7);
-        ((Active*)get_instance(start_120_instances))->alterables->values.set(1, ((Active*)get_instance(start_120_instances))->get_y());
-        ((Counter*)get_instance(guicrystal_128_instances))->set(0);
+        ((TextBlitter*)get_instance(filemessage_122_instances))->load(str_data_font_bmp_7);
+        ((Active*)get_instance(start_118_instances))->alterables->values.set(1, ((Active*)get_instance(start_118_instances))->get_y());
+        ((Counter*)get_instance(guicrystal_126_instances))->set(0);
         global_values->set(31, 0);
         global_values->set(12, ((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 35)+1);
     }
     event_2_3_end: ;
 }
-void Frames::event_func_678()
+void Frames::event_func_703()
 {
     // event 3_3
     {
-        if (!((((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 2, 0)) == (0))) goto event_3_3_end;
-        ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->set_value(30, 0, 2, 0);
+        if (!((((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 2, 0)) == (0))) goto event_3_3_end;
+        ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->set_value(30, 0, 2, 0);
     }
     event_3_3_end: ;
 }
-void Frames::event_func_679()
+void Frames::event_func_704()
 {
     // event 4_3
     {
@@ -1645,23 +2239,23 @@ void Frames::event_func_679()
         ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(11, 0);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(1);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(2);
-        ((Active*)get_instance(guilifebasemeter_133_instances))->alterables->values.set(1, 0);
-        ((Counter*)get_instance(guicrystal_128_instances))->set(999);
-        ((Active*)get_instance(controllermusic_136_instances))->alterables->values.set(11, 0);
-        ((Active*)get_instance(controllermusic_136_instances))->alterables->values.set(3, -1);
-        ((Active*)get_instance(controllermusic_136_instances))->alterables->values.set(6, 0);
-        ((Active*)get_instance(controllermusic_136_instances))->alterables->values.set(10, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(1, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(3, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(4, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(5, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(6, 0);
-        ((Active*)get_instance(guienergy_132_instances))->alterables->values.set(0, 0);
-        ((Counter*)get_instance(guirings_130_instances))->set(14);
+        ((Active*)get_instance(guilifebasemeter_130_instances))->alterables->values.set(1, 0);
+        ((Counter*)get_instance(guicrystal_126_instances))->set(999);
+        ((Active*)get_instance(controllermusic_133_instances))->alterables->values.set(11, 0);
+        ((Active*)get_instance(controllermusic_133_instances))->alterables->values.set(3, -1);
+        ((Active*)get_instance(controllermusic_133_instances))->alterables->values.set(6, 0);
+        ((Active*)get_instance(controllermusic_133_instances))->alterables->values.set(10, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(1, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(3, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(4, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(5, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(6, 0);
+        ((Active*)get_instance(guienergy_129_instances))->alterables->values.set(0, 0);
+        ((Counter*)get_instance(guirings_127_instances))->set(14);
         global_values->set(4, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(7, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(9, 0);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(2, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(7, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(9, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(2, 0);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(3);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(4);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(5);
@@ -1669,14 +2263,14 @@ void Frames::event_func_679()
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(7);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(8);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->flags.disable(9);
-        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 0);
+        ((Active*)get_instance(playerothers_128_instances))->alterables->values.set(24, 0);
         global_values->set(5, 0);
         global_values->set(6, 0);
         ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(14, 0);
     }
     event_4_3_end: ;
 }
-void Frames::event_func_680()
+void Frames::event_func_705()
 {
     // event 5_3
     {
@@ -1686,16 +2280,16 @@ void Frames::event_func_680()
     }
     event_5_3_end: ;
 }
-void Frames::event_func_681()
+void Frames::event_func_706()
 {
     // event 6_3
     {
         ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./control_keyboard.cfg");
-        ((ArrayObject*)get_instance(mapdatatemporary_137_instances))->load(str_control_keyboard_cfg_12);
+        ((ArrayObject*)get_instance(mapdatatemporary_135_instances))->load(str_control_keyboard_cfg_12);
         ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./control_gamepad.cfg");
-        ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->load(str_control_gamepad_cfg_13);
-        ((ArrayObject*)get_instance(mapdatatemporary_137_instances))->set_value(0, 0, 0, 0);
-        ((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->set_value(get_max(((ArrayObject*)get_instance(mapdatatemporary2_138_instances))->get_value(0, 0, 0), 1), 0, 0, 0);
+        ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->load(str_control_gamepad_cfg_13);
+        ((ArrayObject*)get_instance(mapdatatemporary_135_instances))->set_value(0, 0, 0, 0);
+        ((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->set_value(get_max(((ArrayObject*)get_instance(mapdatatemporary2_136_instances))->get_value(0, 0, 0), 1), 0, 0, 0);
         {
             loop_load_keys_running = true;
             int times = int(8);
@@ -1711,18 +2305,44 @@ void Frames::event_func_681()
     }
     event_6_3_end: ;
 }
+void Frames::event_func_707()
+{
+    // event 42_3
+    {
+        // group: Wii U Arrangement
+        if (!((global_values->get(32)) == (1))) goto event_42_3_end;
+        ((Active*)get_instance(mainoption5_77_instances))->set_y(((Active*)get_instance(mainoption5_77_instances))->get_y()+12);
+        ((Active*)get_instance(mainoption2_74_instances))->set_y(((Active*)get_instance(mainoption2_74_instances))->get_y()+12);
+        ((Active*)get_instance(mainoption1_73_instances))->set_y(((Active*)get_instance(mainoption1_73_instances))->get_y()+12);
+        ((Active*)get_instance(mainoption4_76_instances))->set_visible(false);
+        ((Active*)get_instance(mainoption3_75_instances))->set_y(((Active*)get_instance(mainoption3_75_instances))->get_y()+12);
+        ((Active*)get_instance(screensize_86_instances))->set_visible(false);
+        ((Active*)get_instance(controls_83_instances))->set_visible(false);
+        ((Active*)get_instance(sensitivity_80_instances))->set_visible(false);
+        ((Active*)get_instance(active_98_instances))->set_visible(false);
+        ((Counter*)get_instance(screenres_93_instances))->set_visible(false);
+        ((Counter*)get_instance(controllersensitivity_95_instances))->set_visible(false);
+        ((Active*)get_instance(active2_56_instances))->set_visible(false);
+        ((Counter*)get_instance(screenres_93_instances))->set_y(-32);
+        ((Active*)get_instance(difficulty3_85_instances))->set_y(((Active*)get_instance(difficulty3_85_instances))->get_y()+16);
+        ((Active*)get_instance(difficulty4_89_instances))->set_y(((Active*)get_instance(difficulty4_89_instances))->get_y()+16);
+        ((Active*)get_instance(okay_79_instances))->set_y(((Active*)get_instance(okay_79_instances))->get_y()-32);
+    }
+    event_42_3_end: ;
+}
 void Frames::on_frame_4_start_events()
 {
-    event_func_676();
-    event_func_677();
-    event_func_678();
-    event_func_679();
-    event_func_680();
-    event_func_681();
+    event_func_701();
+    event_func_702();
+    event_func_703();
+    event_func_704();
+    event_func_705();
+    event_func_706();
+    event_func_707();
+    event_func_237();
     event_func_238();
     event_func_239();
     event_func_240();
-    event_func_241();
 }
 void Frames::on_frame_4_init()
 {
@@ -1745,146 +2365,146 @@ void Frames::on_frame_4_init()
     #endif
     #ifdef CHOWDREN_IS_3DS
     #endif
-    static ObjectList* qualifier_2_instances[] = {&livessetting_94_instances, &screenres_95_instances, &musicvolume_96_instances, &controllersensitivity_97_instances, &filecurrentstage_104_instances, &fileid_116_instances, NULL};
+    static ObjectList* qualifier_2_instances[] = {&livessetting_92_instances, &screenres_93_instances, &musicvolume_94_instances, &controllersensitivity_95_instances, &filecurrentstage_102_instances, &fileid_114_instances, NULL};
     qualifier_2.set(6, &qualifier_2_instances[0]);
-    static ObjectList* qualifier_3_instances[] = {&filestageicon_105_instances, NULL};
+    static ObjectList* qualifier_3_instances[] = {&filestageicon_103_instances, NULL};
     qualifier_3.set(1, &qualifier_3_instances[0]);
-    static ObjectList* qualifier_1_instances[] = {&mainoption1_71_instances, &mainoption2_72_instances, &mainoption3_73_instances, &mainoption4_74_instances, &mainoption5_75_instances, &okay_77_instances, &sensitivity_78_instances, &okay2_79_instances, &type_80_instances, &controls_81_instances, &difficulty_82_instances, &difficulty3_83_instances, &screensize_84_instances, &musicvolume_85_instances, &difficulty2_86_instances, &difficulty4_87_instances, &return_118_instances, &copy_119_instances, &start_120_instances, &filetext_121_instances, &yes_122_instances, NULL};
+    static ObjectList* qualifier_1_instances[] = {&mainoption1_73_instances, &mainoption2_74_instances, &mainoption3_75_instances, &mainoption4_76_instances, &mainoption5_77_instances, &okay_79_instances, &sensitivity_80_instances, &okay2_81_instances, &type_82_instances, &controls_83_instances, &difficulty_84_instances, &difficulty3_85_instances, &screensize_86_instances, &musicvolume_87_instances, &difficulty2_88_instances, &difficulty4_89_instances, &return_116_instances, &copy_117_instances, &start_118_instances, &filetext_119_instances, &yes_120_instances, NULL};
     qualifier_1.set(21, &qualifier_1_instances[0]);
-    static ObjectList* qualifier_4_instances[] = {&fileicon_106_instances, NULL};
+    static ObjectList* qualifier_4_instances[] = {&fileicon_104_instances, NULL};
     qualifier_4.set(1, &qualifier_4_instances[0]);
-    add_background_object(create_quickbackdrop2_58(0, 0), 1);
-    add_background_object(create_quickbackdrop_59(0, 120), 1);
-    add_background_object(create_backgroundsystembox2_60(0, 176), 1);
-    add_object(create_star_63(99, 35), 1);
-    add_object(create_star_63(235, 51), 1);
-    add_object(create_star_63(283, 11), 1);
-    add_object(create_star_63(27, 51), 1);
-    add_object(create_star_63(219, 83), 1);
-    add_object(create_star_63(71, 41), 1);
-    add_object(create_star_63(222, 43), 1);
-    add_object(create_star_63(306, 66), 1);
-    add_background_object(create_backdrop5_64(312, -24), 2);
-    add_background_object(create_backdrop7_65(416, 224), 2);
-    add_background_object(create_backdrop4_52(127, 224), 2);
+    add_background_object(create_quickbackdrop2_59(0, 0), 1);
+    add_background_object(create_quickbackdrop_60(0, 120), 1);
+    add_background_object(create_backgroundsystembox2_61(0, 176), 1);
+    add_object(create_star_64(99, 35), 1);
+    add_object(create_star_64(235, 51), 1);
+    add_object(create_star_64(283, 11), 1);
+    add_object(create_star_64(27, 51), 1);
+    add_object(create_star_64(219, 83), 1);
+    add_object(create_star_64(71, 41), 1);
+    add_object(create_star_64(222, 43), 1);
+    add_object(create_star_64(306, 66), 1);
+    add_background_object(create_backdrop5_65(312, -24), 2);
+    add_background_object(create_backdrop7_66(416, 224), 2);
+    add_background_object(create_backdrop4_67(127, 224), 2);
     add_background_object(create_separatormasterobjects2_12(-168, 0), 2);
-    add_background_object(create_backdrop6_66(696, 16), 2);
-    add_background_object(create_backdrop_67(1088, 40), 2);
+    add_background_object(create_backdrop6_68(696, 16), 2);
+    add_background_object(create_backdrop_69(1088, 40), 2);
     add_background_object(create_fplogo_35(106, 16), 2);
-    add_background_object(create_backdrop8_68(872, 120), 2);
-    add_background_object(create_backdrop8_68(872, 176), 2);
-    add_object(create_controlboxname_69(1104, 180), 2);
-    add_object(create_controlboxname_69(1104, 160), 2);
-    add_object(create_controlboxname_69(1104, 140), 2);
-    add_object(create_controlboxname_69(1104, 120), 2);
-    add_object(create_controlboxname_69(1104, 100), 2);
-    add_object(create_controlboxname_69(1104, 80), 2);
-    add_object(create_controlboxname_69(1104, 60), 2);
-    add_object(create_controlboxname_69(1104, 40), 2);
-    add_object(create_controlbox_70(1220, 190), 2);
-    add_object(create_controlbox_70(1220, 170), 2);
-    add_object(create_controlbox_70(1220, 150), 2);
-    add_object(create_controlbox_70(1220, 130), 2);
-    add_object(create_controlbox_70(1220, 110), 2);
-    add_object(create_controlbox_70(1220, 90), 2);
-    add_object(create_controlbox_70(1220, 70), 2);
-    add_object(create_controlbox_70(1220, 50), 2);
-    add_object(create_mainoption1_71(259, 131), 2);
-    add_object(create_mainoption2_72(262, 151), 2);
-    add_object(create_mainoption3_73(241, 191), 2);
-    add_object(create_mainoption4_74(223, 211), 2);
-    add_object(create_mainoption5_75(245, 171), 2);
-    add_object(create_crystalcursor_76(219, 461), 2);
-    add_object(create_okay_77(739, 216), 2);
-    add_object(create_sensitivity_78(699, 184), 2);
-    add_object(create_okay2_79(1212, 224), 2);
-    add_object(create_type_80(1141, 20), 2);
-    add_object(create_controls_81(659, 160), 2);
-    add_object(create_difficulty_82(259, 424), 2);
-    add_object(create_difficulty3_83(659, 72), 2);
-    add_object(create_screensize_84(659, 104), 2);
-    add_object(create_musicvolume_85(659, 128), 2);
-    add_object(create_difficulty2_86(259, 424), 2);
-    add_object(create_difficulty4_87(886, 72), 2);
-    add_object(create_iconkeyboard_88(1259, 12), 2);
-    add_object(create_iconjoypad_89(1323, 12), 2);
+    add_background_object(create_backdrop8_70(872, 120), 2);
+    add_object(create_controlboxname_71(1104, 180), 2);
+    add_object(create_controlboxname_71(1104, 160), 2);
+    add_object(create_controlboxname_71(1104, 140), 2);
+    add_object(create_controlboxname_71(1104, 120), 2);
+    add_object(create_controlboxname_71(1104, 100), 2);
+    add_object(create_controlboxname_71(1104, 80), 2);
+    add_object(create_controlboxname_71(1104, 60), 2);
+    add_object(create_controlboxname_71(1104, 40), 2);
+    add_object(create_controlbox_72(1220, 190), 2);
+    add_object(create_controlbox_72(1220, 170), 2);
+    add_object(create_controlbox_72(1220, 150), 2);
+    add_object(create_controlbox_72(1220, 130), 2);
+    add_object(create_controlbox_72(1220, 110), 2);
+    add_object(create_controlbox_72(1220, 90), 2);
+    add_object(create_controlbox_72(1220, 70), 2);
+    add_object(create_controlbox_72(1220, 50), 2);
+    add_object(create_mainoption1_73(259, 131), 2);
+    add_object(create_mainoption2_74(262, 151), 2);
+    add_object(create_mainoption3_75(241, 191), 2);
+    add_object(create_mainoption4_76(223, 211), 2);
+    add_object(create_mainoption5_77(245, 171), 2);
+    add_object(create_crystalcursor_78(219, 461), 2);
+    add_object(create_okay_79(739, 216), 2);
+    add_object(create_sensitivity_80(699, 184), 2);
+    add_object(create_okay2_81(1212, 224), 2);
+    add_object(create_type_82(1141, 20), 2);
+    add_object(create_controls_83(659, 160), 2);
+    add_object(create_difficulty_84(259, 424), 2);
+    add_object(create_difficulty3_85(659, 72), 2);
+    add_object(create_screensize_86(659, 104), 2);
+    add_object(create_musicvolume_87(659, 128), 2);
+    add_object(create_difficulty2_88(259, 424), 2);
+    add_object(create_difficulty4_89(886, 72), 2);
+    add_object(create_iconkeyboard_90(1259, 12), 2);
+    add_object(create_iconjoypad_91(1323, 12), 2);
     add_object(create_playerinput_19(-152, 24), 2);
     add_object(create_masterinput_20(-128, 24), 2);
     add_object(create_inputsp1_21(-104, 24), 2);
     add_object(create_globalinputdata_22(-80, 24), 2);
-    add_object(create_livessetting_94(774, -24), 2);
-    add_object(create_screenres_95(870, 112), 2);
-    add_object(create_musicvolume_96(874, 136), 2);
-    add_object(create_controllersensitivity_97(874, 192), 2);
+    add_object(create_livessetting_92(774, -24), 2);
+    add_object(create_screenres_93(870, 112), 2);
+    add_object(create_musicvolume_94(874, 136), 2);
+    add_object(create_controllersensitivity_95(874, 192), 2);
     add_object(create_scrolldot_6(256, 120), 2);
-    add_object(create_buttonname_99(1216, 180), 2);
-    add_object(create_buttonname_99(1216, 160), 2);
-    add_object(create_buttonname_99(1216, 140), 2);
-    add_object(create_buttonname_99(1216, 120), 2);
-    add_object(create_buttonname_99(1216, 100), 2);
-    add_object(create_buttonname_99(1216, 80), 2);
-    add_object(create_buttonname_99(1216, 60), 2);
-    add_object(create_buttonname_99(1216, 40), 2);
-    add_object(create_active_100(899, 104), 2);
-    add_object(create_controlnamelist_101(1104, 40), 2);
-    add_object(create_warningbox_102(1105, 41), 2);
-    add_object(create_fileback_103(256, 256), 2);
-    add_object(create_filecurrentstage_104(46, 528), 2);
-    add_object(create_filestageicon_105(152, 280), 2);
-    add_object(create_fileicon_106(279, 270), 2);
-    add_object(create_filelives_107(308, 277), 2);
-    add_object(create_filetimemilli_108(360, 295), 2);
-    add_object(create_filedeaths_109(360, 310), 2);
-    add_object(create_filecrystals_110(360, 277), 2);
-    add_object(create_filelabel_111(208, 271), 2);
-    add_object(create_filelabel2_112(212, 284), 2);
-    add_object(create_filetimes_113(334, 295), 2);
-    add_object(create_filetimem_114(308, 295), 2);
-    add_object(create_filesaveslot_115(376, 344), 2);
-    add_object(create_filesaveslot_115(256, 344), 2);
-    add_object(create_fileid_116(302, 408), 2);
-    add_object(create_filesaveslotcharacter_117(256, 344), 2);
-    add_object(create_filesaveslotcharacter_117(376, 344), 2);
-    add_object(create_filesaveslot_115(496, 344), 2);
-    add_object(create_filesaveslotcharacter_117(496, 344), 2);
-    add_object(create_filesaveslot_115(616, 344), 2);
-    add_object(create_filesaveslotcharacter_117(616, 344), 2);
-    add_object(create_filesaveslot_115(736, 344), 2);
-    add_object(create_filesaveslotcharacter_117(736, 344), 2);
-    add_object(create_filesaveslot_115(856, 344), 2);
-    add_object(create_filesaveslotcharacter_117(856, 344), 2);
-    add_object(create_filesaveslot_115(976, 344), 2);
-    add_object(create_filesaveslotcharacter_117(976, 344), 2);
-    add_object(create_filesaveslot_115(1096, 344), 2);
-    add_object(create_filesaveslotcharacter_117(1096, 344), 2);
-    add_object(create_return_118(271, 455), 2);
-    add_object(create_copy_119(575, 423), 2);
-    add_object(create_start_120(575, 399), 2);
-    add_object(create_filetext_121(271, 399), 2);
-    add_object(create_yes_122(397, 536), 2);
-    add_object(create_filesaveslotcopy_123(256, 320), 2);
-    add_object(create_filemessage_124(144, 264), 2);
-    add_object(create_warningmessage_125(1104, 80), 2);
-    add_object(create_filesaveslotcharactercopy_126(256, 320), 2);
-    add_object(create_copyarrow_127(256, 352), 2);
+    add_object(create_buttonname_97(1216, 180), 2);
+    add_object(create_buttonname_97(1216, 160), 2);
+    add_object(create_buttonname_97(1216, 140), 2);
+    add_object(create_buttonname_97(1216, 120), 2);
+    add_object(create_buttonname_97(1216, 100), 2);
+    add_object(create_buttonname_97(1216, 80), 2);
+    add_object(create_buttonname_97(1216, 60), 2);
+    add_object(create_buttonname_97(1216, 40), 2);
+    add_object(create_active_98(899, 104), 2);
+    add_object(create_controlnamelist_99(1104, 40), 2);
+    add_object(create_warningbox_100(1105, 41), 2);
+    add_object(create_fileback_101(256, 256), 2);
+    add_object(create_filecurrentstage_102(46, 528), 2);
+    add_object(create_filestageicon_103(152, 280), 2);
+    add_object(create_fileicon_104(279, 270), 2);
+    add_object(create_filelives_105(308, 277), 2);
+    add_object(create_filetimemilli_106(360, 295), 2);
+    add_object(create_filedeaths_107(360, 310), 2);
+    add_object(create_filecrystals_108(360, 277), 2);
+    add_object(create_filelabel_109(208, 271), 2);
+    add_object(create_filelabel2_110(212, 284), 2);
+    add_object(create_filetimes_111(334, 295), 2);
+    add_object(create_filetimem_112(308, 295), 2);
+    add_object(create_filesaveslot_113(376, 344), 2);
+    add_object(create_filesaveslot_113(256, 344), 2);
+    add_object(create_fileid_114(302, 408), 2);
+    add_object(create_filesaveslotcharacter_115(256, 344), 2);
+    add_object(create_filesaveslotcharacter_115(376, 344), 2);
+    add_object(create_filesaveslot_113(496, 344), 2);
+    add_object(create_filesaveslotcharacter_115(496, 344), 2);
+    add_object(create_filesaveslot_113(616, 344), 2);
+    add_object(create_filesaveslotcharacter_115(616, 344), 2);
+    add_object(create_filesaveslot_113(736, 344), 2);
+    add_object(create_filesaveslotcharacter_115(736, 344), 2);
+    add_object(create_filesaveslot_113(856, 344), 2);
+    add_object(create_filesaveslotcharacter_115(856, 344), 2);
+    add_object(create_filesaveslot_113(976, 344), 2);
+    add_object(create_filesaveslotcharacter_115(976, 344), 2);
+    add_object(create_filesaveslot_113(1096, 344), 2);
+    add_object(create_filesaveslotcharacter_115(1096, 344), 2);
+    add_object(create_return_116(271, 455), 2);
+    add_object(create_copy_117(575, 423), 2);
+    add_object(create_start_118(575, 399), 2);
+    add_object(create_filetext_119(271, 399), 2);
+    add_object(create_yes_120(397, 536), 2);
+    add_object(create_filesaveslotcopy_121(256, 320), 2);
+    add_object(create_filemessage_122(144, 264), 2);
+    add_object(create_warningmessage_123(1104, 80), 2);
+    add_object(create_filesaveslotcharactercopy_124(256, 320), 2);
+    add_object(create_copyarrow_125(256, 352), 2);
     add_object(create_sarassteampluginfreedomplanet_26(-88, 128), 2);
-    add_object(create_guicrystal_128(-114, 211), 2);
+    add_object(create_guicrystal_126(-114, 211), 2);
     add_object(create_masterlevel_37(-312, 304), 2);
-    add_object(create_guirings_130(-320, 168), 2);
-    add_object(create_playerothers_131(-312, 280), 2);
-    add_object(create_guienergy_132(-280, 192), 2);
-    add_object(create_guilifebasemeter_133(-216, 232), 2);
-    add_object(create_filemessagelist_134(-144, 280), 2);
-    add_object(create_stageidlist_135(-144, 328), 2);
-    add_object(create_controllermusic_136(-288, 280), 2);
+    add_object(create_guirings_127(-320, 168), 2);
+    add_object(create_playerothers_128(-312, 280), 2);
+    add_object(create_guienergy_129(-280, 192), 2);
+    add_object(create_guilifebasemeter_130(-216, 232), 2);
+    add_object(create_filemessagelist_131(-144, 280), 2);
+    add_object(create_stageidlist_132(-144, 328), 2);
+    add_object(create_controllermusic_133(-288, 280), 2);
+    add_object(create_active2_134(899, 184), 2);
     add_object(create_mapdata_30(-120, 80), 2);
     add_object(create_mapdata2_32(-120, 88), 2);
-    add_object(create_mapdatatemporary_137(1192, -56), 2);
-    add_object(create_mapdatatemporary2_138(1224, -56), 2);
+    add_object(create_mapdatatemporary_135(1192, -56), 2);
+    add_object(create_mapdatatemporary2_136(1224, -56), 2);
     add_object(create_savedata_28(-120, 128), 2);
     add_object(create_windowcontrol_27(-120, 48), 2);
     add_object(create_recorddata_34(-152, 128), 2);
-    add_object(create_fade_54(0, 0), 3);
+    add_object(create_fade_55(0, 0), 3);
     loop_load_running = false;
     loop_load_index = 0;
     loop_sound_hurt1_running = false;
@@ -1986,774 +2606,184 @@ void Frames::on_frame_4_init()
     loop_delete_running = false;
     loop_delete_index = 0;
     loops = NULL;
-    not_always_180_3 = loop_count;
-    not_always_253_3 = loop_count;
-    not_always_243_3 = loop_count;
+    once_condition_137_0 = false;
+    not_always_101_0 = loop_count;
+    not_always_167_0 = loop_count;
     group_transition_1 = false;
-    not_always_211_3 = loop_count;
-    not_always_213_3 = loop_count;
-    not_always_244_3 = loop_count;
-    group_sound_events_torque_1 = false;
-    not_always_121_0 = loop_count;
-    once_condition_63_0 = false;
+    not_always_102_0 = loop_count;
+    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
+    group_sound_events_lilac_1 = false;
+    not_always_88_3 = loop_count;
     group_controls_1 = false;
-    not_always_97_0 = loop_count;
     group_load_keys_load_keys_controller_1 = false;
     group_adventure_adventure_select_options_1 = false;
     group_debug_mode_debugging_1 = false;
     not_always_212_3 = loop_count;
-    not_always_84_3 = loop_count;
+    not_always_99_0 = loop_count;
+    not_always_129_0 = loop_count;
+    not_always_246_3 = loop_count;
     group_adventure_1 = false;
-    not_always_66_0 = loop_count;
+    not_always_98_0 = loop_count;
     not_always_216_3 = loop_count;
-    not_always_130_3 = loop_count;
     group_sound_events_spade_1 = false;
+    not_always_261_3 = loop_count;
     group_controls_controls_select_options_1 = false;
-    not_always_85_3 = loop_count;
+    not_always_95_0 = loop_count;
     group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
     group_fade_in_1 = true;
-    not_always_95_0 = loop_count;
     not_always_251_3 = loop_count;
-    not_always_210_3 = loop_count;
+    not_always_219_3 = loop_count;
     group_sound_events_milla_1 = false;
-    not_always_132_3 = loop_count;
-    not_always_103_0 = loop_count;
-    not_always_65_0 = loop_count;
-    not_always_96_0 = loop_count;
+    not_always_204_3 = loop_count;
+    not_always_87_3 = loop_count;
+    not_always_218_3 = loop_count;
     group_sound_events_carol_1 = false;
-    group_options_options_zoom_out_1 = false;
+    not_always_97_0 = loop_count;
     not_always_7_3 = loop_count;
-    group_sound_events_lilac_1 = false;
-    group_controls_controls_zoom_in_1 = true;
+    group_sound_events_torque_1 = false;
+    group_options_options_zoom_out_1 = false;
     group_controls_controls_assign_key_1 = false;
+    not_always_187_3 = loop_count;
     not_always_250_3 = loop_count;
-    not_always_99_0 = loop_count;
-    not_always_209_3 = loop_count;
+    once_condition_62_0 = false;
+    not_always_96_0 = loop_count;
     group_mac_controls_1 = false;
     group_options_options_select_options_1 = false;
     group_adventure_adventure_zoom_out_1 = false;
     group_controls_controls_assign_controller_p1_waiting_for_input_1 = false;
     group_select_an_option_1 = false;
     group_transition_adventure_transitions_1 = false;
+    not_always_260_3 = loop_count;
     group_debug_mode_1 = false;
-    once_condition_138_0 = false;
-    not_always_252_3 = loop_count;
+    not_always_257_3 = loop_count;
+    not_always_94_0 = loop_count;
     group_controls_controls_assign_controller_p1_waiting_for_input_p1_waiting_for_input_controller_1 = true;
-    not_always_168_0 = loop_count;
-    not_always_64_0 = loop_count;
-    not_always_239_3 = loop_count;
+    not_always_259_3 = loop_count;
+    not_always_139_0 = loop_count;
     group_controls_controls_zoom_out_1 = false;
     group_options_1 = false;
-    not_always_197_3 = loop_count;
-    not_always_98_0 = loop_count;
-    not_always_205_3 = loop_count;
-    not_always_208_3 = loop_count;
-    not_always_150_0 = loop_count;
+    not_always_120_0 = loop_count;
+    not_always_258_3 = loop_count;
+    not_always_133_3 = loop_count;
+    not_always_149_0 = loop_count;
+    not_always_64_0 = loop_count;
     group_adventure_adventure_file_options_1 = false;
-    not_always_101_0 = loop_count;
+    not_always_223_3 = loop_count;
     group_adventure_adventure_menu_display_1 = true;
     not_always_215_3 = loop_count;
-    not_always_130_0 = loop_count;
-    not_always_254_3 = loop_count;
     group_adventure_adventure_zoom_in_1 = true;
+    not_always_177_3 = loop_count;
     not_always_100_0 = loop_count;
-    not_always_214_3 = loop_count;
-    not_always_140_0 = loop_count;
-    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
+    not_always_65_0 = loop_count;
+    not_always_220_3 = loop_count;
+    group_controls_controls_zoom_in_1 = true;
+    not_always_135_3 = loop_count;
+    not_always_224_3 = loop_count;
     not_always_217_3 = loop_count;
     group_clear_files_that_are_flagged_for_deletion_1 = false;
     group_options_options_zoom_in_1 = true;
     not_always_11_3 = loop_count;
     not_always_8_3 = loop_count;
     group_pc_controls_input_management_record_input_1 = false;
-    not_always_170_3 = loop_count;
+    not_always_221_3 = loop_count;
     group_load_keys_load_keys_keyboard_1 = false;
+    not_always_222_3 = loop_count;
     group_controls_controls_assign_controller_1 = false;
-    not_always_102_0 = loop_count;
+    not_always_63_0 = loop_count;
 }
 void Frames::test_collisions_4()
 {
     ObjectList::iterator it1, it2;
 }
-void Frames::event_func_682()
-{
-    // event 3_4
-    {
-        ((SystemBox*)get_instance(checkerpattern_140_instances))->set_global_position(((SystemBox*)get_instance(checkerpattern_140_instances))->get_x(), 0-((SystemBox*)get_instance(checkerpattern_140_instances))->alterables->values.get(0));
-        ((SystemBox*)get_instance(checkerpattern_140_instances))->alterables->values.set(0, (((SystemBox*)get_instance(checkerpattern_140_instances))->alterables->values.get(0)+0.5)%MathHelper()%64);
-        colorbox1_151_instances.clear_selection();
-        for (ObjectIterator it(colorbox1_151_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-        colorbox2_153_instances.clear_selection();
-        for (ObjectIterator it(colorbox2_153_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-        ((Active*)get_instance(char1_149_instances))->force_frame(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 21));
-        ((Active*)get_instance(char1_149_instances))->restore_frame();
-        ((Active*)get_instance(char3_145_instances))->force_frame(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 22));
-        ((Active*)get_instance(char3_145_instances))->restore_frame();
-        colorbox3_152_instances.clear_selection();
-        for (ObjectIterator it(colorbox3_152_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-        ((Active*)get_instance(char4_144_instances))->force_frame(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 24));
-        ((Active*)get_instance(char4_144_instances))->restore_frame();
-    }
-    event_3_4_end: ;
-}
-void Frames::event_func_683()
-{
-    // event 4_4
-    {
-        if (!(group_fade_in_1)) goto event_4_4_end;
-        fadein_157_instances.clear_selection();
-        FrameObject * single_instance_4_4_0; single_instance_4_4_0 = pick_random(fadein_157_instances);
-        if (single_instance_4_4_0 == NULL) goto event_4_4_end;
-        ((Active*)((Active*)single_instance_4_4_0))->destroy();
-    }
-    event_4_4_end: ;
-}
-void Frames::event_func_684()
-{
-    // event 8_4
-    {
-        if (!(group_fade_in_1)) goto event_8_4_end;
-        if (!((fadein_157_instances.size()) == (0))) goto event_8_4_end;
-            group_fade_in_1 = false;
-    
-        if (!group_select_1) {
-            group_select_1 = true;
-        }
-    }
-    event_8_4_end: ;
-}
-void Frames::event_func_685()
-{
-    // event 9_4
-    {
-        if (!(group_fade_in_1)) goto event_9_4_end;
-        fadein_157_instances.clear_selection();
-        for (ObjectIterator it(fadein_157_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) > (1))) { it.deselect(); continue; }
-        }
-        if (!fadein_157_instances.has_selection()) goto event_9_4_end;
-        if (not_always_9_4 > loop_count) {
-            not_always_9_4 = loop_count + 2;
-            goto event_9_4_end;
-        }
-        not_always_9_4 = loop_count + 2;
-        backgroundsystembox_154_instances.clear_selection();
-        for (ObjectIterator it(backgroundsystembox_154_instances); !it.end(); ++it) {
-            ((SystemBox*)*it)->destroy();
-        }
-    }
-    event_9_4_end: ;
-}
-void Frames::event_func_686()
-{
-    // event 17_4
-    {
-        if (!(group_select_1)) goto event_17_4_end;
-        characterslot_141_instances.clear_selection();
-        for (ObjectIterator it(characterslot_141_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(0);
-        }
-        ((Active*)get_instance(crystalcursor_76_instances))->set_visible(false);
-    }
-    event_17_4_end: ;
-}
-void Frames::event_func_687()
-{
-    // event 18_4
-    {
-        if (!(group_select_1)) goto event_18_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_18_4_end;
-        characterslot_141_instances.clear_selection();
-        for (ObjectIterator it(characterslot_141_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(0)))) { it.deselect(); continue; }
-        }
-        if (!characterslot_141_instances.has_selection()) goto event_18_4_end;
-        for (ObjectIterator it(characterslot_141_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(1);
-        }
-        ((Active*)get_instance(charname1_150_instances))->force_frame(((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(0));
-        {
-            FrameObject * parent = ((Active*)get_single(characterslot_141_instances));
-            if (parent == NULL) goto pos_end_18_4_0;
-            ((Active*)get_instance(charname1_150_instances))->set_global_position(parent->get_x() + 24, parent->get_y() + -16);
-            pos_end_18_4_0: ;
-        }
-        ((Active*)get_instance(charname1_150_instances))->alterables->values.set(23, 0);
-    }
-    event_18_4_end: ;
-}
-void Frames::event_func_688()
-{
-    // event 19_4
-    {
-        if (!(group_select_1)) goto event_19_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (1))) goto event_19_4_end;
-        ((Active*)get_instance(crystalcursor_76_instances))->set_visible(true);
-    }
-    event_19_4_end: ;
-}
-void Frames::event_func_689()
-{
-    // event 20_4
-    bool or_result_20_4 = false;
-    bool or_temp_result_20_4_0 = false;
-    {
-        if (!(group_select_1)) goto or_event_20_4_0_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) == (1))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_20_4_0_end;
-        crystalcursor_76_instances.clear_selection();
-        for (ObjectIterator it(crystalcursor_76_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (4))) { it.deselect(); continue; }
-        }
-        if (!crystalcursor_76_instances.has_selection()) goto or_event_20_4_0_end;
-        if (group_demo_mode_1) goto or_event_20_4_0_end;
-        or_result_20_4 = true;
-        or_temp_result_20_4_0 = true;
-    }
-    or_event_20_4_0_end: ;
-    crystalcursor_76_instances.clear_saved_selection();
-    playerinput_19_instances.clear_saved_selection();
-    if (or_temp_result_20_4_0) {
-        crystalcursor_76_instances.save_selection();
-        playerinput_19_instances.save_selection();
-    }
-    // event 20_4
-    bool or_temp_result_20_4_1 = false;
-    {
-        if (!(group_select_1)) goto or_event_20_4_1_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) == (1))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_20_4_1_end;
-        crystalcursor_76_instances.clear_selection();
-        for (ObjectIterator it(crystalcursor_76_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (1))) { it.deselect(); continue; }
-        }
-        if (!crystalcursor_76_instances.has_selection()) goto or_event_20_4_1_end;
-        if (!(group_demo_mode_1)) goto or_event_20_4_1_end;
-        or_result_20_4 = true;
-        or_temp_result_20_4_1 = true;
-        or_event_20_4_1_end: ;
-        if (or_temp_result_20_4_1) {
-            crystalcursor_76_instances.save_selection();
-            playerinput_19_instances.save_selection();
-        }
-        if (!or_result_20_4) goto or_final_or_event_20_4_1_end;
-        crystalcursor_76_instances.empty_selection();
-        playerinput_19_instances.empty_selection();
-        if (or_temp_result_20_4_0 || or_temp_result_20_4_1) {
-            crystalcursor_76_instances.restore_selection();
-        }
-        if (or_temp_result_20_4_0 || or_temp_result_20_4_1) {
-            playerinput_19_instances.restore_selection();
-        }
-        media.play_id(SOUND_UI_MOVE_64, -1, 1);
-        for (ObjectIterator it(crystalcursor_76_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 1);
-            ((Active*)*it)->alterables->flags.enable(3);
-        }
-    }
-    or_final_or_event_20_4_1_end: ;
-}
-void Frames::event_func_690()
-{
-    // event 21_4
-    {
-        if (!(group_select_1)) goto event_21_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(8)) == (1))) goto event_21_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_21_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) > (0))) goto event_21_4_end;
-        media.play_id(SOUND_UI_MOVE_64, -1, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.sub(0, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.enable(3);
-    }
-    event_21_4_end: ;
-}
-void Frames::event_func_691()
-{
-    // event 22_4
-    {
-        if (!(group_select_1)) goto event_22_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(6)) == (1))) goto event_22_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) > (0))) goto event_22_4_end;
-        media.play_id(SOUND_UI_MOVE_64, -1, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.sub(3, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.enable(3);
-    }
-    event_22_4_end: ;
-}
-void Frames::event_func_692()
-{
-    // event 23_4
-    {
-        if (!(group_select_1)) goto event_23_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(7)) == (1))) goto event_23_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) < (1))) goto event_23_4_end;
-        media.play_id(SOUND_UI_MOVE_64, -1, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.add(3, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.enable(3);
-    }
-    event_23_4_end: ;
-}
-void Frames::event_func_693()
-{
-    // event 24_4
-    bool or_result_24_4 = false;
-    bool or_temp_result_24_4_0 = false;
-    {
-        if (!(group_select_1)) goto or_event_24_4_0_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(10)) == (1))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_24_4_0_end;
-        or_result_24_4 = true;
-        or_temp_result_24_4_0 = true;
-    }
-    or_event_24_4_0_end: ;
-    playerinput_19_instances.clear_saved_selection();
-    if (or_temp_result_24_4_0) {
-        playerinput_19_instances.save_selection();
-    }
-    // event 24_4
-    bool or_temp_result_24_4_1 = false;
-    {
-        if (!(group_select_1)) goto or_event_24_4_1_end;
-        inputsp1_21_instances.clear_selection();
-        for (ObjectIterator it(inputsp1_21_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(15)) == (1))) { it.deselect(); continue; }
-        }
-        if (!inputsp1_21_instances.has_selection()) goto or_event_24_4_1_end;
-        or_result_24_4 = true;
-        or_temp_result_24_4_1 = true;
-        or_event_24_4_1_end: ;
-        inputsp1_21_instances.clear_saved_selection();
-        if (or_temp_result_24_4_1) {
-            inputsp1_21_instances.save_selection();
-        }
-        if (!or_result_24_4) goto or_final_or_event_24_4_1_end;
-        inputsp1_21_instances.empty_selection();
-        playerinput_19_instances.empty_selection();
-        if (or_temp_result_24_4_0) {
-            playerinput_19_instances.restore_selection();
-        }
-        if (or_temp_result_24_4_1) {
-            inputsp1_21_instances.restore_selection();
-        }
-        charname1_150_instances.clear_selection();
-        for (ObjectIterator it(charname1_150_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(0);
-        }
-    }
-    or_final_or_event_24_4_1_end: ;
-}
-void Frames::event_func_694()
-{
-    // event 25_4
-    {
-        if (!(group_select_1)) goto event_25_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(14)) == (1))) goto event_25_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (0))) goto event_25_4_end;
-        if (not_always_25_4 > loop_count) {
-            not_always_25_4 = loop_count + 2;
-            goto event_25_4_end;
-        }
-        not_always_25_4 = loop_count + 2;
-        media.play_id(SOUND_MENU_SCROLL_142, -1, 1);
-        ((ArrayObject*)get_instance(savedata_28_instances))->set_value((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 21)+1)%MathHelper()%5, 1, 21);
-    }
-    event_25_4_end: ;
-}
-void Frames::event_func_695()
-{
-    // event 26_4
-    {
-        if (!(group_select_1)) goto event_26_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(14)) == (1))) goto event_26_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (1))) goto event_26_4_end;
-        if (not_always_26_4 > loop_count) {
-            not_always_26_4 = loop_count + 2;
-            goto event_26_4_end;
-        }
-        not_always_26_4 = loop_count + 2;
-        media.play_id(SOUND_MENU_SCROLL_142, -1, 1);
-        ((ArrayObject*)get_instance(savedata_28_instances))->set_value((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 22)+1)%MathHelper()%5, 1, 22);
-    }
-    event_26_4_end: ;
-}
-void Frames::event_func_696()
-{
-    // event 27_4
-    {
-        if (!(group_select_1)) goto event_27_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(14)) == (1))) goto event_27_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (2))) goto event_27_4_end;
-        if (not_always_27_4 > loop_count) {
-            not_always_27_4 = loop_count + 2;
-            goto event_27_4_end;
-        }
-        not_always_27_4 = loop_count + 2;
-        media.play_id(SOUND_MENU_SCROLL_142, -1, 1);
-        ((ArrayObject*)get_instance(savedata_28_instances))->set_value((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 24)+1)%MathHelper()%5, 1, 24);
-    }
-    event_27_4_end: ;
-}
-void Frames::event_func_697()
-{
-    // event 28_4
-    {
-        if (!(group_select_1)) goto event_28_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(18)) > (10))) goto event_28_4_end;
-        set_display_center(320+randrange_event((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(18)-10)*0.1), -1);
-        set_display_center(-1, 120+randrange_event((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(18)-10)*0.1));
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.set(18, get_min(((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(18), 50));
-    }
-    event_28_4_end: ;
-}
-void Frames::event_func_698()
-{
-    // event 29_4
-    {
-        if (!(group_select_1)) goto event_29_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(18)) > (30))) goto event_29_4_end;
-        ((Active*)get_instance(char3_145_instances))->set_direction(8);
-        ((Active*)get_instance(char1_149_instances))->set_direction(8);
-        ((Active*)get_instance(char2_146_instances))->set_direction(8);
-        ((Active*)get_instance(char4_144_instances))->set_direction(8);
-    }
-    event_29_4_end: ;
-}
-void Frames::event_func_699()
-{
-    // event 30_4
-    {
-        if (!(group_select_1)) goto event_30_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(18)) < (10))) goto event_30_4_end;
-        ((Active*)get_instance(char1_149_instances))->set_direction(0);
-        ((Active*)get_instance(char3_145_instances))->set_direction(0);
-        ((Active*)get_instance(char2_146_instances))->set_direction(0);
-        ((Active*)get_instance(char4_144_instances))->set_direction(0);
-    }
-    event_30_4_end: ;
-}
-void Frames::event_func_700()
-{
-    // event 31_4
-    {
-        if (!(group_select_1)) goto event_31_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_31_4_end;
-        if (!(((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.is_on(3))) goto event_31_4_end;
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.disable(3);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.add(18, 7);
-        ((Active*)get_instance(charname1_150_instances))->alterables->values.set(25, 4);
-        ((Active*)get_instance(charname1_150_instances))->set_visible(true);
-    }
-    event_31_4_end: ;
-}
-void Frames::event_func_701()
-{
-    // event 32_4
-    {
-        if (!(group_select_1)) goto event_32_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (1))) goto event_32_4_end;
-        if (!(((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.is_on(3))) goto event_32_4_end;
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.disable(3);
-        ((Active*)get_instance(return_118_instances))->alterables->values.set(25, 4);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.add(18, 7);
-        ((Active*)get_instance(charname1_150_instances))->set_visible(false);
-    }
-    event_32_4_end: ;
-}
-void Frames::event_func_702()
-{
-    // event 33_4
-    {
-        if (!(group_select_1)) goto event_33_4_end;
-        {
-            FrameObject * parent = ((Active*)get_instance(return_118_instances));
-            if (parent == NULL) goto pos_end_33_4_0;
-            ((Active*)get_instance(crystalcursor_76_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
-            pos_end_33_4_0: ;
-        }
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.set(18, get_max(((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(18)-1, 0));
-    }
-    event_33_4_end: ;
-}
-void Frames::event_func_703()
-{
-    // event 34_4
-    {
-        if (!(group_select_1)) goto event_34_4_end;
-        if (!(((Active*)get_instance(charname1_150_instances))->alterables->flags.is_on(0))) goto event_34_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_34_4_end;
-            group_select_1 = false;
-    
-        if (!group_character_selected_1) {
-            group_character_selected_1 = true;
-        }
-        global_values->set(1, ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get_int(0));
-        media.play_id(SOUND_UI_PAUSE_63, -1, 1);
-    }
-    event_34_4_end: ;
-}
-void Frames::event_func_704()
-{
-    // event 35_4
-    bool or_result_35_4 = false;
-    bool or_temp_result_35_4_0 = false;
-    {
-        if (!(group_select_1)) goto or_event_35_4_0_end;
-        charname1_150_instances.clear_selection();
-        for (ObjectIterator it(charname1_150_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(0))) { it.deselect(); continue; }
-        }
-        if (!charname1_150_instances.has_selection()) goto or_event_35_4_0_end;
-        crystalcursor_76_instances.clear_selection();
-        for (ObjectIterator it(crystalcursor_76_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
-        }
-        if (!crystalcursor_76_instances.has_selection()) goto or_event_35_4_0_end;
-        or_result_35_4 = true;
-        or_temp_result_35_4_0 = true;
-    }
-    or_event_35_4_0_end: ;
-    crystalcursor_76_instances.clear_saved_selection();
-    charname1_150_instances.clear_saved_selection();
-    if (or_temp_result_35_4_0) {
-        crystalcursor_76_instances.save_selection();
-        charname1_150_instances.save_selection();
-    }
-    // event 35_4
-    bool or_temp_result_35_4_1 = false;
-    {
-        if (!(group_select_1)) goto or_event_35_4_1_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) == (1))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_35_4_1_end;
-        crystalcursor_76_instances.clear_selection();
-        for (ObjectIterator it(crystalcursor_76_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
-        }
-        if (!crystalcursor_76_instances.has_selection()) goto or_event_35_4_1_end;
-        or_result_35_4 = true;
-        or_temp_result_35_4_1 = true;
-        or_event_35_4_1_end: ;
-        playerinput_19_instances.clear_saved_selection();
-        if (or_temp_result_35_4_1) {
-            crystalcursor_76_instances.save_selection();
-            playerinput_19_instances.save_selection();
-        }
-        if (!or_result_35_4) goto or_final_or_event_35_4_1_end;
-        crystalcursor_76_instances.empty_selection();
-        charname1_150_instances.empty_selection();
-        playerinput_19_instances.empty_selection();
-        if (or_temp_result_35_4_0 || or_temp_result_35_4_1) {
-            crystalcursor_76_instances.restore_selection();
-        }
-        if (or_temp_result_35_4_1) {
-            playerinput_19_instances.restore_selection();
-        }
-        if (or_temp_result_35_4_0) {
-            charname1_150_instances.restore_selection();
-        }
-        media.play_id(SOUND_UI_NEXT_56, -1, 1);
-            group_select_1 = false;
-    
-        if (!group_transition_1) {
-            group_transition_1 = true;
-        }
-        media.stop_channel(32-1);
-        fade_54_instances.empty_selection();
-        // select single: false false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_fade_54(0, 0), 3);
-            fade_54_instances.add_back();
-        }
-        fadeedge_57_instances.empty_selection();
-        // select single: false false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_fadeedge_57(0, 0), 3);
-            fadeedge_57_instances.add_back();
-        }
-        for (ObjectIterator it(fade_54_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(frame_left()-global_values->get(16)-120);
-            ((Active*)*it)->set_y(frame_top());
-            ((Active*)*it)->set_direction(8);
-            ((Active*)*it)->set_x_scale(global_values->get(16));
-            ((Active*)*it)->set_y_scale(240);
-        }
-        for (ObjectIterator it(fadeedge_57_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(frame_left());
-            ((Active*)*it)->set_y(frame_top());
-            ((Active*)*it)->set_direction(8);
-        }
-    }
-    or_final_or_event_35_4_1_end: ;
-}
-void Frames::event_func_705()
-{
-    // event 36_4
-    {
-        if (!(group_select_1)) goto event_36_4_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(11)) == (1))) goto event_36_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) != (1))) goto event_36_4_end;
-        media.play_id(SOUND_UI_MOVE_64, -1, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->values.set(3, 1);
-        ((Active*)get_instance(crystalcursor_76_instances))->alterables->flags.enable(3);
-    }
-    event_36_4_end: ;
-}
-void Frames::event_func_706()
-{
-    // event 37_4
-    {
-        // group: Color Select
-        colorbox1_151_instances.clear_selection();
-        for (ObjectIterator it(colorbox1_151_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 21)))) { it.deselect(); continue; }
-        }
-        if (!colorbox1_151_instances.has_selection()) goto event_37_4_end;
-        for (ObjectIterator it(colorbox1_151_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(1);
-        }
-    }
-    event_37_4_end: ;
-}
-void Frames::event_func_707()
-{
-    // event 38_4
-    {
-        // group: Color Select
-        colorbox2_153_instances.clear_selection();
-        for (ObjectIterator it(colorbox2_153_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 22)))) { it.deselect(); continue; }
-        }
-        if (!colorbox2_153_instances.has_selection()) goto event_38_4_end;
-        for (ObjectIterator it(colorbox2_153_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(1);
-        }
-    }
-    event_38_4_end: ;
-}
 void Frames::event_func_708()
 {
-    // event 39_4
+    // event 2_4
     {
-        // group: Color Select
-        colorbox3_152_instances.clear_selection();
-        for (ObjectIterator it(colorbox3_152_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 24)))) { it.deselect(); continue; }
-        }
-        if (!colorbox3_152_instances.has_selection()) goto event_39_4_end;
-        for (ObjectIterator it(colorbox3_152_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_direction(1);
-        }
+        if (!(group_pc_controls_input_management_record_input_1)) goto event_2_4_end;
     }
-    event_39_4_end: ;
+    event_2_4_end: ;
 }
 void Frames::event_func_709()
 {
-    // event 40_4
+    // event 86_4
     {
-        if (!(group_character_selected_1)) goto event_40_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_40_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (0))) goto event_40_4_end;
-        global_values->set(1, 0);
+        // group: Screen size
+        if (!(is_key_pressed_once(SDLK_F5))) goto event_86_4_end;
+        global_values->set(24, 1);
     }
-    event_40_4_end: ;
+    event_86_4_end: ;
 }
 void Frames::event_func_710()
 {
-    // event 41_4
+    // event 87_4
     {
-        if (!(group_character_selected_1)) goto event_41_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_41_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (1))) goto event_41_4_end;
-        global_values->set(1, 2);
+        // group: Screen size
+        if (!(is_key_pressed_once(SDLK_F6))) goto event_87_4_end;
+        global_values->set(24, 2);
     }
-    event_41_4_end: ;
+    event_87_4_end: ;
 }
 void Frames::event_func_711()
 {
-    // event 42_4
+    // event 88_4
     {
-        if (!(group_character_selected_1)) goto event_42_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_42_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (2))) goto event_42_4_end;
-        global_values->set(1, 4);
+        // group: Screen size
+        if (!(is_key_pressed_once(SDLK_F7))) goto event_88_4_end;
+        global_values->set(24, 3);
     }
-    event_42_4_end: ;
+    event_88_4_end: ;
 }
 void Frames::event_func_712()
 {
-    // event 43_4
+    // event 89_4
     {
-        if (!(group_character_selected_1)) goto event_43_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_43_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (3))) goto event_43_4_end;
-        global_values->set(1, 1);
+        // group: Screen size
+        if (!(is_key_pressed_once(SDLK_F8))) goto event_89_4_end;
+        global_values->set(24, 4);
     }
-    event_43_4_end: ;
+    event_89_4_end: ;
 }
-void Frames::event_func_713()
+void Frames::handle_frame_5_events()
 {
-    // event 44_4
-    {
-        if (!(group_character_selected_1)) goto event_44_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(3)) == (0))) goto event_44_4_end;
-        if (!((((Active*)get_instance(crystalcursor_76_instances))->alterables->values.get(0)) == (4))) goto event_44_4_end;
-        global_values->set(1, 5);
-    }
-    event_44_4_end: ;
+    test_collisions_4();
+    if (next_frame != -1) return;
+    if (!group_pc_controls_input_management_record_input_1) goto group_pc_controls_input_management_record_input_1_end;
+    event_func_708();
+    if (!group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1) goto group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end;
+    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end: ;
+    if (!group_pc_controls_input_management_record_input_record_input_controller_1) goto group_pc_controls_input_management_record_input_record_input_controller_1_end;
+    group_pc_controls_input_management_record_input_record_input_controller_1_end: ;
+    group_pc_controls_input_management_record_input_1_end: ;
+    event_func_199();
+    if (!group_mac_controls_1) goto group_mac_controls_1_end;
+    group_mac_controls_1_end: ;
+    event_func_220();
+    if (!group_sound_events_lilac_1) goto group_sound_events_lilac_1_end;
+    group_sound_events_lilac_1_end: ;
+    if (!group_sound_events_spade_1) goto group_sound_events_spade_1_end;
+    group_sound_events_spade_1_end: ;
+    if (!group_sound_events_carol_1) goto group_sound_events_carol_1_end;
+    group_sound_events_carol_1_end: ;
+    if (!group_sound_events_milla_1) goto group_sound_events_milla_1_end;
+    group_sound_events_milla_1_end: ;
+    if (!group_sound_events_torque_1) goto group_sound_events_torque_1_end;
+    group_sound_events_torque_1_end: ;
+    if (!group_debug_mode_1) goto group_debug_mode_1_end;
+    event_func_221();
+    event_func_222();
+    if (!group_debug_mode_debugging_1) goto group_debug_mode_debugging_1_end;
+    event_func_223();
+    group_debug_mode_debugging_1_end: ;
+    group_debug_mode_1_end: ;
+    event_func_709();
+    event_func_710();
+    event_func_711();
+    event_func_712();
 }
-void Frames::event_func_714()
+void Frames::handle_frame_5_pre_events()
 {
-    // event 45_4
-    {
-        if (!(group_character_selected_1)) goto event_45_4_end;
-        if (!((global_values->get(1)) == (0))) goto event_45_4_end;
-        if (not_always_45_4 > loop_count) {
-            not_always_45_4 = loop_count + 2;
-            goto event_45_4_end;
-        }
-        not_always_45_4 = loop_count + 2;
-        media.play_id(SOUND_LILAC_YES_220, -1, 1);
-        ((ArrayObject*)get_instance(recorddata_34_instances))->set_value(13, 1, 40);
-        ((ArrayObject*)get_instance(recorddata_34_instances))->save(str_records_dat_9);
-    }
-    event_45_4_end: ;
 }
-void Frames::event_func_715()
+void Frames::on_frame_5_start_events()
 {
-    // event 46_4
-    {
-        if (!(group_character_selected_1)) goto event_46_4_end;
-        if (!((global_values->get(1)) == (1))) goto event_46_4_end;
-        if (not_always_46_4 > loop_count) {
-            not_always_46_4 = loop_count + 2;
-            goto event_46_4_end;
-        }
-        not_always_46_4 = loop_count + 2;
-        media.play_id(SOUND_SPADE_HMPH_242, -1, 1);
-        ((ArrayObject*)get_instance(recorddata_34_instances))->set_value(13, 1, 41);
-        ((ArrayObject*)get_instance(recorddata_34_instances))->save(str_records_dat_9);
-    }
-    event_46_4_end: ;
+    event_func_237();
 }

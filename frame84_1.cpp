@@ -4,7 +4,7 @@
 Frame84::Frame84()
 : FrameData()
 {
-    name = std::string("Scene - Indoor Rooms", 20);
+    name = std::string("Scene - Thermal Base", 20);
 }
 void Frame84::init()
 {

@@ -4,7 +4,7 @@
 Frame83::Frame83()
 : FrameData()
 {
-    name = std::string("Scene - Battle Glacier", 22);
+    name = std::string("Scene - Jiang River", 19);
 }
 void Frame83::init()
 {

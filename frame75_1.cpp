@@ -4,7 +4,7 @@
 Frame75::Frame75()
 : FrameData()
 {
-    name = std::string("Shang Tu Dojo", 13);
+    name = std::string("Horizon Starport 1", 18);
 }
 void Frame75::init()
 {

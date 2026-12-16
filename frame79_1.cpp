@@ -4,7 +4,7 @@
 Frame79::Frame79()
 : FrameData()
 {
-    name = std::string("Scene - Rust Yard", 17);
+    name = std::string("Scene - Dragon Valley", 21);
 }
 void Frame79::init()
 {

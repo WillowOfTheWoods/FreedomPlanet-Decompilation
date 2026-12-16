@@ -4,7 +4,7 @@
 Frame5::Frame5()
 : FrameData()
 {
-    name = std::string("Character Select (debug)", 24);
+    name = std::string("(unused)", 8);
 }
 void Frame5::init()
 {

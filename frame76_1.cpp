@@ -4,7 +4,7 @@
 Frame76::Frame76()
 : FrameData()
 {
-    name = std::string("Continue\?", 9);
+    name = std::string("Horizon Starport 2", 18);
 }
 void Frame76::init()
 {

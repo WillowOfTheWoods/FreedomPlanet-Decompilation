@@ -4,7 +4,7 @@
 Frame87::Frame87()
 : FrameData()
 {
-    name = std::string("Credits", 7);
+    name = std::string("Scene - Space", 13);
 }
 void Frame87::init()
 {

@@ -4,6 +4,383 @@
 #include "font.h"
 #include "lists.h"
 
+static Image* images_timecolon_306_0_0[1];
+static Direction direction_timecolon_306_0_0 = {0, 50, 50, 0, 1, images_timecolon_306_0_0, 1};
+static Animation anim_timecolon_306_0 = {&direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, NULL, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0, &direction_timecolon_306_0_0};
+static Animation * anim_array_timecolon_306[1] = {&anim_timecolon_306_0};
+static Animations anim_timecolon_306 = {1, &anim_array_timecolon_306[0]};
+static bool anim_timecolon_306_initialized;
+class TimeColon_306 : public Active
+{
+public:
+    TimeColon_306(int x, int y) : Active(x, y, TimeColon_306_type)
+    {
+        // qualifiers: 13
+#ifndef NDEBUG
+        name = std::string("Time_Colon", 10);
+#endif
+        this->animations = &anim_timecolon_306;
+        if (!anim_timecolon_306_initialized) {
+            anim_timecolon_306_initialized = true;
+            images_timecolon_306_0_0[0] = get_internal_image(2809);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+    }
+};
+FrameObject * create_timecolon_306(int x, int y)
+{
+    return new (Active::pool.create()) TimeColon_306(x, y);
+}
+static Image* images_active_307_0_0[1];
+static Direction direction_active_307_0_0 = {0, 50, 50, 0, 1, images_active_307_0_0, 1};
+static Animation anim_active_307_0 = {&direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, NULL, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0, &direction_active_307_0_0};
+static Animation * anim_array_active_307[1] = {&anim_active_307_0};
+static Animations anim_active_307 = {1, &anim_array_active_307[0]};
+static bool anim_active_307_initialized;
+class Active_307 : public Active
+{
+public:
+    Active_307(int x, int y) : Active(x, y, Active_307_type)
+    {
+        // qualifiers: 13
+#ifndef NDEBUG
+        name = std::string("Active", 6);
+#endif
+        this->animations = &anim_active_307;
+        if (!anim_active_307_initialized) {
+            anim_active_307_initialized = true;
+            images_active_307_0_0[0] = get_internal_image(653);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+    }
+};
+FrameObject * create_active_307(int x, int y)
+{
+    return new (Active::pool.create()) Active_307(x, y);
+}
+static Image* images_handshadow_308_0_0[6];
+static Direction direction_handshadow_308_0_0 = {0, 14, 14, 0, -1, images_handshadow_308_0_0, 6};
+static Image* images_handshadow_308_0_2[6];
+static Direction direction_handshadow_308_0_2 = {2, 14, 14, 0, -1, images_handshadow_308_0_2, 6};
+static Animation anim_handshadow_308_0 = {&direction_handshadow_308_0_0, NULL, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, &direction_handshadow_308_0_2, NULL, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0, &direction_handshadow_308_0_0};
+static Animation * anim_array_handshadow_308[1] = {&anim_handshadow_308_0};
+static Animations anim_handshadow_308 = {1, &anim_array_handshadow_308[0]};
+static bool anim_handshadow_308_initialized;
+class HandShadow_308 : public Active
+{
+public:
+    HandShadow_308(int x, int y) : Active(x, y, HandShadow_308_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Hand_shadow", 11);
+#endif
+        set_visible(false);
+        this->animations = &anim_handshadow_308;
+        if (!anim_handshadow_308_initialized) {
+            anim_handshadow_308_initialized = true;
+            images_handshadow_308_0_0[0] = get_internal_image(8005);
+            images_handshadow_308_0_0[1] = get_internal_image(8005);
+            images_handshadow_308_0_0[2] = get_internal_image(16741);
+            images_handshadow_308_0_0[3] = get_internal_image(16742);
+            images_handshadow_308_0_0[4] = get_internal_image(16742);
+            images_handshadow_308_0_0[5] = get_internal_image(16741);
+            images_handshadow_308_0_2[0] = get_internal_image(5326);
+            images_handshadow_308_0_2[1] = get_internal_image(5326);
+            images_handshadow_308_0_2[2] = get_internal_image(5327);
+            images_handshadow_308_0_2[3] = get_internal_image(5328);
+            images_handshadow_308_0_2[4] = get_internal_image(5328);
+            images_handshadow_308_0_2[5] = get_internal_image(5327);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        set_shader(Render::SUBTRACT);
+        create_alterables();
+    }
+};
+FrameObject * create_handshadow_308(int x, int y)
+{
+    return new (Active::pool.create()) HandShadow_308(x, y);
+}
+static Image* images_hand_309_0_0[6];
+static Direction direction_hand_309_0_0 = {0, 14, 14, 0, -1, images_hand_309_0_0, 6};
+static Image* images_hand_309_0_2[6];
+static Direction direction_hand_309_0_2 = {2, 14, 14, 0, -1, images_hand_309_0_2, 6};
+static Image* images_hand_309_0_3[6];
+static Direction direction_hand_309_0_3 = {3, 14, 14, 0, -1, images_hand_309_0_3, 6};
+static Image* images_hand_309_0_4[6];
+static Direction direction_hand_309_0_4 = {4, 14, 14, 0, -1, images_hand_309_0_4, 6};
+static Image* images_hand_309_0_5[6];
+static Direction direction_hand_309_0_5 = {5, 14, 14, 0, -1, images_hand_309_0_5, 6};
+static Animation anim_hand_309_0 = {&direction_hand_309_0_0, NULL, &direction_hand_309_0_2, &direction_hand_309_0_3, &direction_hand_309_0_4, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_5, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0, &direction_hand_309_0_0};
+static Animation * anim_array_hand_309[1] = {&anim_hand_309_0};
+static Animations anim_hand_309 = {1, &anim_array_hand_309[0]};
+static bool anim_hand_309_initialized;
+class Hand_309 : public Active
+{
+public:
+    Hand_309(int x, int y) : Active(x, y, Hand_309_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Hand", 4);
+#endif
+        set_visible(false);
+        this->animations = &anim_hand_309;
+        if (!anim_hand_309_initialized) {
+            anim_hand_309_initialized = true;
+            images_hand_309_0_0[0] = get_internal_image(1436);
+            images_hand_309_0_0[1] = get_internal_image(1436);
+            images_hand_309_0_0[2] = get_internal_image(1451);
+            images_hand_309_0_0[3] = get_internal_image(1450);
+            images_hand_309_0_0[4] = get_internal_image(1450);
+            images_hand_309_0_0[5] = get_internal_image(1451);
+            images_hand_309_0_2[0] = get_internal_image(1475);
+            images_hand_309_0_2[1] = get_internal_image(1475);
+            images_hand_309_0_2[2] = get_internal_image(5314);
+            images_hand_309_0_2[3] = get_internal_image(5315);
+            images_hand_309_0_2[4] = get_internal_image(5315);
+            images_hand_309_0_2[5] = get_internal_image(5314);
+            images_hand_309_0_3[0] = get_internal_image(1475);
+            images_hand_309_0_3[1] = get_internal_image(1475);
+            images_hand_309_0_3[2] = get_internal_image(5314);
+            images_hand_309_0_3[3] = get_internal_image(5315);
+            images_hand_309_0_3[4] = get_internal_image(5315);
+            images_hand_309_0_3[5] = get_internal_image(5314);
+            images_hand_309_0_4[0] = get_internal_image(861);
+            images_hand_309_0_4[1] = get_internal_image(861);
+            images_hand_309_0_4[2] = get_internal_image(860);
+            images_hand_309_0_4[3] = get_internal_image(864);
+            images_hand_309_0_4[4] = get_internal_image(864);
+            images_hand_309_0_4[5] = get_internal_image(860);
+            images_hand_309_0_5[0] = get_internal_image(17151);
+            images_hand_309_0_5[1] = get_internal_image(17151);
+            images_hand_309_0_5[2] = get_internal_image(17156);
+            images_hand_309_0_5[3] = get_internal_image(17157);
+            images_hand_309_0_5[4] = get_internal_image(17157);
+            images_hand_309_0_5[5] = get_internal_image(17156);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+        alterables->values.set(0, 5);
+        alterables->values.set(1, 4);
+        alterables->values.set(3, 1);
+    }
+};
+FrameObject * create_hand_309(int x, int y)
+{
+    return new (Active::pool.create()) Hand_309(x, y);
+}
+static Image* images_discardpile_310_0_0[1];
+static Direction direction_discardpile_310_0_0 = {0, 50, 50, 0, 1, images_discardpile_310_0_0, 1};
+static Animation anim_discardpile_310_0 = {&direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, NULL, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0, &direction_discardpile_310_0_0};
+static Animation * anim_array_discardpile_310[1] = {&anim_discardpile_310_0};
+static Animations anim_discardpile_310 = {1, &anim_array_discardpile_310[0]};
+static bool anim_discardpile_310_initialized;
+class DiscardPile_310 : public Active
+{
+public:
+    DiscardPile_310(int x, int y) : Active(x, y, DiscardPile_310_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Discard_Pile", 12);
+#endif
+        this->animations = &anim_discardpile_310;
+        if (!anim_discardpile_310_initialized) {
+            anim_discardpile_310_initialized = true;
+            images_discardpile_310_0_0[0] = get_internal_image(1468);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+        alterables->values.set(0, 10);
+        alterables->values.set(1, 10);
+        alterables->values.set(2, 10);
+        alterables->values.set(3, 10);
+        alterables->values.set(4, 10);
+        alterables->values.set(5, 10);
+        alterables->values.set(6, -1);
+    }
+};
+FrameObject * create_discardpile_310(int x, int y)
+{
+    return new (Active::pool.create()) DiscardPile_310(x, y);
+}
+static Image* images_active6_311_0_0[1];
+static Direction direction_active6_311_0_0 = {0, 50, 50, 0, 1, images_active6_311_0_0, 1};
+static Animation anim_active6_311_0 = {&direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, NULL, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0, &direction_active6_311_0_0};
+static Animation * anim_array_active6_311[1] = {&anim_active6_311_0};
+static Animations anim_active6_311 = {1, &anim_array_active6_311[0]};
+static bool anim_active6_311_initialized;
+class Active6_311 : public Active
+{
+public:
+    Active6_311(int x, int y) : Active(x, y, Active6_311_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Active 6", 8);
+#endif
+        this->animations = &anim_active6_311;
+        if (!anim_active6_311_initialized) {
+            anim_active6_311_initialized = true;
+            images_active6_311_0_0[0] = get_internal_image(2780);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        create_alterables();
+    }
+};
+FrameObject * create_active6_311(int x, int y)
+{
+    return new (Active::pool.create()) Active6_311(x, y);
+}
+static Image* images_active7_312_0_0[1];
+static Direction direction_active7_312_0_0 = {0, 50, 50, 0, 1, images_active7_312_0_0, 1};
+static Image* images_active7_312_0_8[1];
+static Direction direction_active7_312_0_8 = {8, 50, 50, 0, 1, images_active7_312_0_8, 1};
+static Image* images_active7_312_0_24[1];
+static Direction direction_active7_312_0_24 = {24, 50, 50, 0, 1, images_active7_312_0_24, 1};
+static Animation anim_active7_312_0 = {&direction_active7_312_0_0, &direction_active7_312_0_0, &direction_active7_312_0_0, &direction_active7_312_0_0, NULL, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, &direction_active7_312_0_8, NULL, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, &direction_active7_312_0_24, NULL, &direction_active7_312_0_0, &direction_active7_312_0_0, &direction_active7_312_0_0};
+static Animation * anim_array_active7_312[1] = {&anim_active7_312_0};
+static Animations anim_active7_312 = {1, &anim_array_active7_312[0]};
+static bool anim_active7_312_initialized;
+class Active7_312 : public Active
+{
+public:
+    Active7_312(int x, int y) : Active(x, y, Active7_312_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Active 7", 8);
+#endif
+        this->animations = &anim_active7_312;
+        if (!anim_active7_312_initialized) {
+            anim_active7_312_initialized = true;
+            images_active7_312_0_0[0] = get_internal_image(5320);
+            images_active7_312_0_8[0] = get_internal_image(1375);
+            images_active7_312_0_24[0] = get_internal_image(5323);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        set_direction(0);
+        movement = new BallMovement(this);
+        movement->index = 0;
+        ((BallMovement*)movement)->set_max_speed(30);
+        ((BallMovement*)movement)->set_deceleration(20);
+        ((BallMovement*)movement)->randomizer = 20;
+        ((BallMovement*)movement)->init();
+        create_alterables();
+    }
+};
+FrameObject * create_active7_312(int x, int y)
+{
+    return new (Active::pool.create()) Active7_312(x, y);
+}
+static Image* images_crystalcursor_313_0_0[7];
+static Direction direction_crystalcursor_313_0_0 = {0, 18, 18, 0, -1, images_crystalcursor_313_0_0, 7};
+static Animation anim_crystalcursor_313_0 = {&direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, NULL, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0, &direction_crystalcursor_313_0_0};
+static Animation * anim_array_crystalcursor_313[1] = {&anim_crystalcursor_313_0};
+static Animations anim_crystalcursor_313 = {1, &anim_array_crystalcursor_313[0]};
+static bool anim_crystalcursor_313_initialized;
+class CrystalCursor_313 : public Active
+{
+public:
+    CrystalCursor_313(int x, int y) : Active(x, y, CrystalCursor_313_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("Crystal cursor", 14);
+#endif
+        this->animations = &anim_crystalcursor_313;
+        if (!anim_crystalcursor_313_initialized) {
+            anim_crystalcursor_313_initialized = true;
+            images_crystalcursor_313_0_0[0] = get_internal_image(2532);
+            images_crystalcursor_313_0_0[1] = get_internal_image(2511);
+            images_crystalcursor_313_0_0[2] = get_internal_image(2550);
+            images_crystalcursor_313_0_0[3] = get_internal_image(2551);
+            images_crystalcursor_313_0_0[4] = get_internal_image(2552);
+            images_crystalcursor_313_0_0[5] = get_internal_image(2553);
+            images_crystalcursor_313_0_0[6] = get_internal_image(2554);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        movement_count = 2;
+        movements = new Movement*[2];
+        set_direction(24);
+        movements[0] = new StaticMovement(this);
+        movements[0]->index = 0;
+        movements[0]->flags |= Movement::MOVE_AT_START;
+        movements[1] = new PinballMovement(this);
+        movements[1]->index = 1;
+        movements[1]->flags |= Movement::MOVE_AT_START;
+        ((PinballMovement*)movements[1])->set_max_speed(36);
+        ((PinballMovement*)movements[1])->set_deceleration(0);
+        ((PinballMovement*)movements[1])->set_gravity(25);
+        set_movement(0);
+        create_alterables();
+        alterables->values.set(1, 128);
+    }
+};
+FrameObject * create_crystalcursor_313(int x, int y)
+{
+    return new (Active::pool.create()) CrystalCursor_313(x, y);
+}
+static Image* images_option1_314_0_0[1];
+static Direction direction_option1_314_0_0 = {0, 50, 50, 0, 1, images_option1_314_0_0, 1};
+static Animation anim_option1_314_0 = {&direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, NULL, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0, &direction_option1_314_0_0};
+static Animation * anim_array_option1_314[1] = {&anim_option1_314_0};
+static Animations anim_option1_314 = {1, &anim_array_option1_314[0]};
+static bool anim_option1_314_initialized;
+class Option1_314 : public Active
+{
+public:
+    Option1_314(int x, int y) : Active(x, y, Option1_314_type)
+    {
+        // qualifiers: 1
+#ifndef NDEBUG
+        name = std::string("Option 1", 8);
+#endif
+        this->animations = &anim_option1_314;
+        if (!anim_option1_314_initialized) {
+            anim_option1_314_initialized = true;
+            images_option1_314_0_0[0] = get_internal_image(5322);
+        }
+        active_flags |= TRANSPARENT;
+        animation = STOPPED;
+        current_animation = animation;
+        initialize_active(false);
+        set_direction(1);
+        create_alterables();
+        alterables->values.set(0, 3);
+    }
+};
+FrameObject * create_option1_314(int x, int y)
+{
+    return new (Active::pool.create()) Option1_314(x, y);
+}
 static Image* images_option2_315_0_0[1];
 static Direction direction_option2_315_0_0 = {0, 50, 50, 0, 1, images_option2_315_0_0, 1};
 static Animation anim_option2_315_0 = {&direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, NULL, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0, &direction_option2_315_0_0};
@@ -37,8 +414,8 @@ FrameObject * create_option2_315(int x, int y)
 {
     return new (Active::pool.create()) Option2_315(x, y);
 }
-static Image* images_active2_316_0_0[1];
-static Direction direction_active2_316_0_0 = {0, 50, 50, 0, 1, images_active2_316_0_0, 1};
+static Image* images_active2_316_0_0[2];
+static Direction direction_active2_316_0_0 = {0, 0, 0, 0, 1, images_active2_316_0_0, 2};
 static Animation anim_active2_316_0 = {&direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, NULL, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0, &direction_active2_316_0_0};
 static Animation * anim_array_active2_316[1] = {&anim_active2_316_0};
 static Animations anim_active2_316 = {1, &anim_array_active2_316[0]};
@@ -55,7 +432,8 @@ public:
         this->animations = &anim_active2_316;
         if (!anim_active2_316_initialized) {
             anim_active2_316_initialized = true;
-            images_active2_316_0_0[0] = get_internal_image(5326);
+            images_active2_316_0_0[0] = get_internal_image(5321);
+            images_active2_316_0_0[1] = get_internal_image(90);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -86,20 +464,20 @@ public:
         this->animations = &anim_sparkle1_317;
         if (!anim_sparkle1_317_initialized) {
             anim_sparkle1_317_initialized = true;
-            images_sparkle1_317_0_0[0] = get_internal_image(1062);
-            images_sparkle1_317_0_0[1] = get_internal_image(1063);
-            images_sparkle1_317_0_0[2] = get_internal_image(1064);
-            images_sparkle1_317_0_0[3] = get_internal_image(1065);
-            images_sparkle1_317_0_0[4] = get_internal_image(1066);
-            images_sparkle1_317_0_0[5] = get_internal_image(1067);
-            images_sparkle1_317_0_0[6] = get_internal_image(381);
-            images_sparkle1_317_0_0[7] = get_internal_image(1068);
-            images_sparkle1_317_0_0[8] = get_internal_image(381);
-            images_sparkle1_317_0_0[9] = get_internal_image(1067);
-            images_sparkle1_317_0_0[10] = get_internal_image(1066);
-            images_sparkle1_317_0_0[11] = get_internal_image(1065);
-            images_sparkle1_317_0_0[12] = get_internal_image(1064);
-            images_sparkle1_317_0_0[13] = get_internal_image(1063);
+            images_sparkle1_317_0_0[0] = get_internal_image(1060);
+            images_sparkle1_317_0_0[1] = get_internal_image(1061);
+            images_sparkle1_317_0_0[2] = get_internal_image(1062);
+            images_sparkle1_317_0_0[3] = get_internal_image(1063);
+            images_sparkle1_317_0_0[4] = get_internal_image(1064);
+            images_sparkle1_317_0_0[5] = get_internal_image(1065);
+            images_sparkle1_317_0_0[6] = get_internal_image(379);
+            images_sparkle1_317_0_0[7] = get_internal_image(1066);
+            images_sparkle1_317_0_0[8] = get_internal_image(379);
+            images_sparkle1_317_0_0[9] = get_internal_image(1065);
+            images_sparkle1_317_0_0[10] = get_internal_image(1064);
+            images_sparkle1_317_0_0[11] = get_internal_image(1063);
+            images_sparkle1_317_0_0[12] = get_internal_image(1062);
+            images_sparkle1_317_0_0[13] = get_internal_image(1061);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -153,17 +531,17 @@ public:
         if (!anim_objectpetal_319_initialized) {
             anim_objectpetal_319_initialized = true;
             images_objectpetal_319_0_0[0] = get_internal_image(150);
-            images_objectpetal_319_0_0[1] = get_internal_image(282);
-            images_objectpetal_319_0_0[2] = get_internal_image(370);
-            images_objectpetal_319_0_0[3] = get_internal_image(372);
-            images_objectpetal_319_0_0[4] = get_internal_image(380);
-            images_objectpetal_319_0_0[5] = get_internal_image(385);
-            images_objectpetal_319_0_0[6] = get_internal_image(386);
-            images_objectpetal_319_0_0[7] = get_internal_image(387);
-            images_objectpetal_319_0_0[8] = get_internal_image(388);
-            images_objectpetal_319_0_0[9] = get_internal_image(530);
-            images_objectpetal_319_0_0[10] = get_internal_image(534);
-            images_objectpetal_319_0_0[11] = get_internal_image(598);
+            images_objectpetal_319_0_0[1] = get_internal_image(280);
+            images_objectpetal_319_0_0[2] = get_internal_image(368);
+            images_objectpetal_319_0_0[3] = get_internal_image(370);
+            images_objectpetal_319_0_0[4] = get_internal_image(378);
+            images_objectpetal_319_0_0[5] = get_internal_image(383);
+            images_objectpetal_319_0_0[6] = get_internal_image(384);
+            images_objectpetal_319_0_0[7] = get_internal_image(385);
+            images_objectpetal_319_0_0[8] = get_internal_image(386);
+            images_objectpetal_319_0_0[9] = get_internal_image(527);
+            images_objectpetal_319_0_0[10] = get_internal_image(531);
+            images_objectpetal_319_0_0[11] = get_internal_image(595);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -206,20 +584,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(1621);
-            counter_images[1] = get_internal_image(1623);
-            counter_images[2] = get_internal_image(1622);
-            counter_images[3] = get_internal_image(1650);
-            counter_images[4] = get_internal_image(1809);
-            counter_images[5] = get_internal_image(1799);
-            counter_images[6] = get_internal_image(1822);
-            counter_images[7] = get_internal_image(1653);
-            counter_images[8] = get_internal_image(1801);
-            counter_images[9] = get_internal_image(1802);
-            counter_images[10] = get_internal_image(1803);
-            counter_images[11] = get_internal_image(1805);
-            counter_images[12] = get_internal_image(1804);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(1619);
+            counter_images[1] = get_internal_image(1621);
+            counter_images[2] = get_internal_image(1620);
+            counter_images[3] = get_internal_image(1648);
+            counter_images[4] = get_internal_image(1807);
+            counter_images[5] = get_internal_image(1797);
+            counter_images[6] = get_internal_image(1820);
+            counter_images[7] = get_internal_image(1651);
+            counter_images[8] = get_internal_image(1799);
+            counter_images[9] = get_internal_image(1800);
+            counter_images[10] = get_internal_image(1801);
+            counter_images[11] = get_internal_image(1803);
+            counter_images[12] = get_internal_image(1802);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -250,6 +628,8 @@ static Image* images_objectextralife_321_0_3[11];
 static Direction direction_objectextralife_321_0_3 = {3, 25, 25, 0, -1, images_objectextralife_321_0_3, 11};
 static Image* images_objectextralife_321_0_4[10];
 static Direction direction_objectextralife_321_0_4 = {4, 40, 40, 0, -1, images_objectextralife_321_0_4, 10};
+static Image* images_objectextralife_321_0_5[10];
+static Direction direction_objectextralife_321_0_5 = {5, 40, 40, 0, -1, images_objectextralife_321_0_5, 10};
 static Image* images_objectextralife_321_0_7[11];
 static Direction direction_objectextralife_321_0_7 = {7, 50, 50, 0, 1, images_objectextralife_321_0_7, 11};
 static Image* images_objectextralife_321_0_8[11];
@@ -266,7 +646,9 @@ static Image* images_objectextralife_321_0_19[11];
 static Direction direction_objectextralife_321_0_19 = {19, 25, 25, 0, -1, images_objectextralife_321_0_19, 11};
 static Image* images_objectextralife_321_0_20[10];
 static Direction direction_objectextralife_321_0_20 = {20, 40, 40, 0, -1, images_objectextralife_321_0_20, 10};
-static Animation anim_objectextralife_321_0 = {&direction_objectextralife_321_0_0, &direction_objectextralife_321_0_1, &direction_objectextralife_321_0_2, &direction_objectextralife_321_0_3, &direction_objectextralife_321_0_4, &direction_objectextralife_321_0_4, &direction_objectextralife_321_0_7, &direction_objectextralife_321_0_7, &direction_objectextralife_321_0_8, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_17, &direction_objectextralife_321_0_18, &direction_objectextralife_321_0_19, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_20, NULL, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0};
+static Image* images_objectextralife_321_0_21[10];
+static Direction direction_objectextralife_321_0_21 = {21, 40, 40, 0, -1, images_objectextralife_321_0_21, 10};
+static Animation anim_objectextralife_321_0 = {&direction_objectextralife_321_0_0, &direction_objectextralife_321_0_1, &direction_objectextralife_321_0_2, &direction_objectextralife_321_0_3, &direction_objectextralife_321_0_4, &direction_objectextralife_321_0_5, NULL, &direction_objectextralife_321_0_7, &direction_objectextralife_321_0_8, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_9, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_16, &direction_objectextralife_321_0_17, &direction_objectextralife_321_0_18, &direction_objectextralife_321_0_19, &direction_objectextralife_321_0_20, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_21, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0, &direction_objectextralife_321_0_0};
 static Image* images_objectextralife_321_7_0[3];
 static Direction direction_objectextralife_321_7_0 = {0, 50, 50, 0, -1, images_objectextralife_321_7_0, 3};
 static Image* images_objectextralife_321_7_1[3];
@@ -277,6 +659,8 @@ static Image* images_objectextralife_321_7_3[3];
 static Direction direction_objectextralife_321_7_3 = {3, 50, 50, 0, -1, images_objectextralife_321_7_3, 3};
 static Image* images_objectextralife_321_7_4[4];
 static Direction direction_objectextralife_321_7_4 = {4, 100, 100, 0, -1, images_objectextralife_321_7_4, 4};
+static Image* images_objectextralife_321_7_5[4];
+static Direction direction_objectextralife_321_7_5 = {5, 100, 100, 0, -1, images_objectextralife_321_7_5, 4};
 static Image* images_objectextralife_321_7_16[3];
 static Direction direction_objectextralife_321_7_16 = {16, 50, 50, 0, -1, images_objectextralife_321_7_16, 3};
 static Image* images_objectextralife_321_7_17[3];
@@ -287,7 +671,9 @@ static Image* images_objectextralife_321_7_19[3];
 static Direction direction_objectextralife_321_7_19 = {19, 50, 50, 0, -1, images_objectextralife_321_7_19, 3};
 static Image* images_objectextralife_321_7_20[4];
 static Direction direction_objectextralife_321_7_20 = {20, 100, 100, 0, -1, images_objectextralife_321_7_20, 4};
-static Animation anim_objectextralife_321_7 = {&direction_objectextralife_321_7_0, &direction_objectextralife_321_7_1, &direction_objectextralife_321_7_2, &direction_objectextralife_321_7_3, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_4, NULL, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_17, &direction_objectextralife_321_7_18, &direction_objectextralife_321_7_19, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_20, NULL, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0};
+static Image* images_objectextralife_321_7_21[4];
+static Direction direction_objectextralife_321_7_21 = {21, 100, 100, 0, -1, images_objectextralife_321_7_21, 4};
+static Animation anim_objectextralife_321_7 = {&direction_objectextralife_321_7_0, &direction_objectextralife_321_7_1, &direction_objectextralife_321_7_2, &direction_objectextralife_321_7_3, &direction_objectextralife_321_7_4, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_5, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_16, &direction_objectextralife_321_7_17, &direction_objectextralife_321_7_18, &direction_objectextralife_321_7_19, &direction_objectextralife_321_7_20, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_21, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0, &direction_objectextralife_321_7_0};
 static Image* images_objectextralife_321_8_0[1];
 static Direction direction_objectextralife_321_8_0 = {0, 50, 50, 0, -1, images_objectextralife_321_8_0, 1};
 static Image* images_objectextralife_321_8_1[1];
@@ -298,6 +684,8 @@ static Image* images_objectextralife_321_8_3[1];
 static Direction direction_objectextralife_321_8_3 = {3, 50, 50, 0, -1, images_objectextralife_321_8_3, 1};
 static Image* images_objectextralife_321_8_4[1];
 static Direction direction_objectextralife_321_8_4 = {4, 50, 50, 0, 1, images_objectextralife_321_8_4, 1};
+static Image* images_objectextralife_321_8_5[1];
+static Direction direction_objectextralife_321_8_5 = {5, 50, 50, 0, 1, images_objectextralife_321_8_5, 1};
 static Image* images_objectextralife_321_8_7[1];
 static Direction direction_objectextralife_321_8_7 = {7, 50, 50, 0, 1, images_objectextralife_321_8_7, 1};
 static Image* images_objectextralife_321_8_8[1];
@@ -314,7 +702,9 @@ static Image* images_objectextralife_321_8_19[1];
 static Direction direction_objectextralife_321_8_19 = {19, 50, 50, 0, -1, images_objectextralife_321_8_19, 1};
 static Image* images_objectextralife_321_8_20[1];
 static Direction direction_objectextralife_321_8_20 = {20, 50, 50, 0, 1, images_objectextralife_321_8_20, 1};
-static Animation anim_objectextralife_321_8 = {&direction_objectextralife_321_8_0, &direction_objectextralife_321_8_1, &direction_objectextralife_321_8_2, &direction_objectextralife_321_8_3, &direction_objectextralife_321_8_4, &direction_objectextralife_321_8_4, &direction_objectextralife_321_8_7, &direction_objectextralife_321_8_7, &direction_objectextralife_321_8_8, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_17, &direction_objectextralife_321_8_18, &direction_objectextralife_321_8_19, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_20, NULL, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0};
+static Image* images_objectextralife_321_8_21[1];
+static Direction direction_objectextralife_321_8_21 = {21, 50, 50, 0, 1, images_objectextralife_321_8_21, 1};
+static Animation anim_objectextralife_321_8 = {&direction_objectextralife_321_8_0, &direction_objectextralife_321_8_1, &direction_objectextralife_321_8_2, &direction_objectextralife_321_8_3, &direction_objectextralife_321_8_4, &direction_objectextralife_321_8_5, NULL, &direction_objectextralife_321_8_7, &direction_objectextralife_321_8_8, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_9, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_16, &direction_objectextralife_321_8_17, &direction_objectextralife_321_8_18, &direction_objectextralife_321_8_19, &direction_objectextralife_321_8_20, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_21, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0, &direction_objectextralife_321_8_0};
 static Animation * anim_array_objectextralife_321[9] = {&anim_objectextralife_321_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_objectextralife_321_7, &anim_objectextralife_321_8};
 static Animations anim_objectextralife_321 = {9, &anim_array_objectextralife_321[0]};
 static bool anim_objectextralife_321_initialized;
@@ -330,190 +720,220 @@ public:
         this->animations = &anim_objectextralife_321;
         if (!anim_objectextralife_321_initialized) {
             anim_objectextralife_321_initialized = true;
-            images_objectextralife_321_0_0[0] = get_internal_image(614);
-            images_objectextralife_321_0_0[1] = get_internal_image(624);
-            images_objectextralife_321_0_0[2] = get_internal_image(627);
-            images_objectextralife_321_0_0[3] = get_internal_image(628);
-            images_objectextralife_321_0_0[4] = get_internal_image(633);
-            images_objectextralife_321_0_0[5] = get_internal_image(632);
-            images_objectextralife_321_0_0[6] = get_internal_image(635);
-            images_objectextralife_321_0_0[7] = get_internal_image(636);
-            images_objectextralife_321_0_0[8] = get_internal_image(670);
-            images_objectextralife_321_0_0[9] = get_internal_image(638);
-            images_objectextralife_321_0_0[10] = get_internal_image(671);
-            images_objectextralife_321_0_1[0] = get_internal_image(5275);
-            images_objectextralife_321_0_1[1] = get_internal_image(5264);
-            images_objectextralife_321_0_1[2] = get_internal_image(5261);
-            images_objectextralife_321_0_1[3] = get_internal_image(5257);
-            images_objectextralife_321_0_1[4] = get_internal_image(5262);
-            images_objectextralife_321_0_1[5] = get_internal_image(5273);
-            images_objectextralife_321_0_1[6] = get_internal_image(5268);
-            images_objectextralife_321_0_1[7] = get_internal_image(5269);
-            images_objectextralife_321_0_1[8] = get_internal_image(5274);
-            images_objectextralife_321_0_1[9] = get_internal_image(5267);
-            images_objectextralife_321_0_2[0] = get_internal_image(631);
-            images_objectextralife_321_0_2[1] = get_internal_image(699);
-            images_objectextralife_321_0_2[2] = get_internal_image(701);
-            images_objectextralife_321_0_2[3] = get_internal_image(889);
-            images_objectextralife_321_0_2[4] = get_internal_image(890);
-            images_objectextralife_321_0_2[5] = get_internal_image(891);
-            images_objectextralife_321_0_2[6] = get_internal_image(965);
-            images_objectextralife_321_0_2[7] = get_internal_image(962);
-            images_objectextralife_321_0_2[8] = get_internal_image(970);
-            images_objectextralife_321_0_2[9] = get_internal_image(969);
-            images_objectextralife_321_0_2[10] = get_internal_image(979);
-            images_objectextralife_321_0_3[0] = get_internal_image(631);
-            images_objectextralife_321_0_3[1] = get_internal_image(699);
-            images_objectextralife_321_0_3[2] = get_internal_image(701);
-            images_objectextralife_321_0_3[3] = get_internal_image(889);
-            images_objectextralife_321_0_3[4] = get_internal_image(890);
-            images_objectextralife_321_0_3[5] = get_internal_image(891);
-            images_objectextralife_321_0_3[6] = get_internal_image(965);
-            images_objectextralife_321_0_3[7] = get_internal_image(962);
-            images_objectextralife_321_0_3[8] = get_internal_image(970);
-            images_objectextralife_321_0_3[9] = get_internal_image(969);
-            images_objectextralife_321_0_3[10] = get_internal_image(979);
-            images_objectextralife_321_0_4[0] = get_internal_image(7833);
-            images_objectextralife_321_0_4[1] = get_internal_image(5793);
-            images_objectextralife_321_0_4[2] = get_internal_image(4036);
-            images_objectextralife_321_0_4[3] = get_internal_image(3750);
-            images_objectextralife_321_0_4[4] = get_internal_image(7815);
-            images_objectextralife_321_0_4[5] = get_internal_image(7816);
-            images_objectextralife_321_0_4[6] = get_internal_image(7814);
-            images_objectextralife_321_0_4[7] = get_internal_image(7817);
-            images_objectextralife_321_0_4[8] = get_internal_image(7820);
-            images_objectextralife_321_0_4[9] = get_internal_image(7818);
-            images_objectextralife_321_0_7[0] = get_internal_image(10864);
-            images_objectextralife_321_0_7[1] = get_internal_image(10864);
-            images_objectextralife_321_0_7[2] = get_internal_image(10864);
-            images_objectextralife_321_0_7[3] = get_internal_image(10864);
-            images_objectextralife_321_0_7[4] = get_internal_image(10864);
-            images_objectextralife_321_0_7[5] = get_internal_image(10864);
-            images_objectextralife_321_0_7[6] = get_internal_image(10864);
-            images_objectextralife_321_0_7[7] = get_internal_image(10864);
-            images_objectextralife_321_0_7[8] = get_internal_image(10864);
-            images_objectextralife_321_0_7[9] = get_internal_image(10864);
-            images_objectextralife_321_0_7[10] = get_internal_image(10864);
-            images_objectextralife_321_0_8[0] = get_internal_image(10867);
-            images_objectextralife_321_0_8[1] = get_internal_image(10867);
-            images_objectextralife_321_0_8[2] = get_internal_image(10867);
-            images_objectextralife_321_0_8[3] = get_internal_image(10867);
-            images_objectextralife_321_0_8[4] = get_internal_image(10867);
-            images_objectextralife_321_0_8[5] = get_internal_image(10867);
-            images_objectextralife_321_0_8[6] = get_internal_image(10867);
-            images_objectextralife_321_0_8[7] = get_internal_image(10867);
-            images_objectextralife_321_0_8[8] = get_internal_image(10867);
-            images_objectextralife_321_0_8[9] = get_internal_image(10867);
-            images_objectextralife_321_0_8[10] = get_internal_image(10867);
-            images_objectextralife_321_0_9[0] = get_internal_image(10866);
-            images_objectextralife_321_0_9[1] = get_internal_image(10866);
-            images_objectextralife_321_0_9[2] = get_internal_image(10866);
-            images_objectextralife_321_0_9[3] = get_internal_image(10866);
-            images_objectextralife_321_0_9[4] = get_internal_image(10866);
-            images_objectextralife_321_0_9[5] = get_internal_image(10866);
-            images_objectextralife_321_0_9[6] = get_internal_image(10866);
-            images_objectextralife_321_0_9[7] = get_internal_image(10866);
-            images_objectextralife_321_0_9[8] = get_internal_image(10866);
-            images_objectextralife_321_0_9[9] = get_internal_image(10866);
-            images_objectextralife_321_0_9[10] = get_internal_image(10866);
-            images_objectextralife_321_0_16[0] = get_internal_image(2076);
-            images_objectextralife_321_0_16[1] = get_internal_image(3347);
-            images_objectextralife_321_0_16[2] = get_internal_image(3673);
-            images_objectextralife_321_0_16[3] = get_internal_image(3674);
-            images_objectextralife_321_0_16[4] = get_internal_image(3676);
-            images_objectextralife_321_0_16[5] = get_internal_image(3677);
-            images_objectextralife_321_0_16[6] = get_internal_image(3678);
-            images_objectextralife_321_0_16[7] = get_internal_image(3679);
-            images_objectextralife_321_0_16[8] = get_internal_image(4374);
-            images_objectextralife_321_0_16[9] = get_internal_image(4375);
-            images_objectextralife_321_0_16[10] = get_internal_image(4376);
-            images_objectextralife_321_0_17[0] = get_internal_image(5260);
-            images_objectextralife_321_0_17[1] = get_internal_image(5265);
-            images_objectextralife_321_0_17[2] = get_internal_image(5272);
-            images_objectextralife_321_0_17[3] = get_internal_image(5276);
-            images_objectextralife_321_0_17[4] = get_internal_image(5277);
-            images_objectextralife_321_0_17[5] = get_internal_image(5279);
-            images_objectextralife_321_0_17[6] = get_internal_image(5280);
-            images_objectextralife_321_0_17[7] = get_internal_image(5281);
-            images_objectextralife_321_0_17[8] = get_internal_image(5282);
-            images_objectextralife_321_0_17[9] = get_internal_image(5283);
-            images_objectextralife_321_0_18[0] = get_internal_image(4383);
-            images_objectextralife_321_0_18[1] = get_internal_image(4389);
-            images_objectextralife_321_0_18[2] = get_internal_image(4392);
-            images_objectextralife_321_0_18[3] = get_internal_image(4393);
-            images_objectextralife_321_0_18[4] = get_internal_image(4394);
-            images_objectextralife_321_0_18[5] = get_internal_image(4395);
-            images_objectextralife_321_0_18[6] = get_internal_image(4396);
-            images_objectextralife_321_0_18[7] = get_internal_image(4474);
-            images_objectextralife_321_0_18[8] = get_internal_image(4476);
-            images_objectextralife_321_0_18[9] = get_internal_image(4488);
-            images_objectextralife_321_0_18[10] = get_internal_image(4492);
-            images_objectextralife_321_0_19[0] = get_internal_image(4383);
-            images_objectextralife_321_0_19[1] = get_internal_image(4389);
-            images_objectextralife_321_0_19[2] = get_internal_image(4392);
-            images_objectextralife_321_0_19[3] = get_internal_image(4393);
-            images_objectextralife_321_0_19[4] = get_internal_image(4394);
-            images_objectextralife_321_0_19[5] = get_internal_image(4395);
-            images_objectextralife_321_0_19[6] = get_internal_image(4396);
-            images_objectextralife_321_0_19[7] = get_internal_image(4474);
-            images_objectextralife_321_0_19[8] = get_internal_image(4476);
-            images_objectextralife_321_0_19[9] = get_internal_image(4488);
-            images_objectextralife_321_0_19[10] = get_internal_image(4492);
-            images_objectextralife_321_0_20[0] = get_internal_image(7828);
-            images_objectextralife_321_0_20[1] = get_internal_image(7832);
-            images_objectextralife_321_0_20[2] = get_internal_image(7835);
-            images_objectextralife_321_0_20[3] = get_internal_image(7836);
-            images_objectextralife_321_0_20[4] = get_internal_image(7846);
-            images_objectextralife_321_0_20[5] = get_internal_image(7848);
-            images_objectextralife_321_0_20[6] = get_internal_image(7850);
-            images_objectextralife_321_0_20[7] = get_internal_image(7851);
-            images_objectextralife_321_0_20[8] = get_internal_image(7852);
-            images_objectextralife_321_0_20[9] = get_internal_image(7853);
-            images_objectextralife_321_7_0[0] = get_internal_image(690);
-            images_objectextralife_321_7_0[1] = get_internal_image(673);
-            images_objectextralife_321_7_0[2] = get_internal_image(674);
-            images_objectextralife_321_7_1[0] = get_internal_image(5313);
-            images_objectextralife_321_7_1[1] = get_internal_image(5401);
-            images_objectextralife_321_7_1[2] = get_internal_image(5284);
-            images_objectextralife_321_7_2[0] = get_internal_image(985);
-            images_objectextralife_321_7_2[1] = get_internal_image(980);
-            images_objectextralife_321_7_2[2] = get_internal_image(982);
-            images_objectextralife_321_7_3[0] = get_internal_image(985);
-            images_objectextralife_321_7_3[1] = get_internal_image(980);
-            images_objectextralife_321_7_3[2] = get_internal_image(982);
-            images_objectextralife_321_7_4[0] = get_internal_image(7855);
-            images_objectextralife_321_7_4[1] = get_internal_image(7854);
-            images_objectextralife_321_7_4[2] = get_internal_image(7857);
-            images_objectextralife_321_7_4[3] = get_internal_image(7858);
-            images_objectextralife_321_7_16[0] = get_internal_image(2073);
-            images_objectextralife_321_7_16[1] = get_internal_image(2074);
-            images_objectextralife_321_7_16[2] = get_internal_image(2075);
-            images_objectextralife_321_7_17[0] = get_internal_image(5306);
-            images_objectextralife_321_7_17[1] = get_internal_image(5408);
-            images_objectextralife_321_7_17[2] = get_internal_image(5631);
-            images_objectextralife_321_7_18[0] = get_internal_image(693);
-            images_objectextralife_321_7_18[1] = get_internal_image(1042);
-            images_objectextralife_321_7_18[2] = get_internal_image(1051);
-            images_objectextralife_321_7_19[0] = get_internal_image(693);
-            images_objectextralife_321_7_19[1] = get_internal_image(1042);
-            images_objectextralife_321_7_19[2] = get_internal_image(1051);
-            images_objectextralife_321_7_20[0] = get_internal_image(7856);
-            images_objectextralife_321_7_20[1] = get_internal_image(7859);
-            images_objectextralife_321_7_20[2] = get_internal_image(7860);
-            images_objectextralife_321_7_20[3] = get_internal_image(7861);
-            images_objectextralife_321_8_0[0] = get_internal_image(635);
-            images_objectextralife_321_8_1[0] = get_internal_image(5268);
-            images_objectextralife_321_8_2[0] = get_internal_image(965);
-            images_objectextralife_321_8_3[0] = get_internal_image(965);
-            images_objectextralife_321_8_4[0] = get_internal_image(7814);
-            images_objectextralife_321_8_7[0] = get_internal_image(10864);
-            images_objectextralife_321_8_8[0] = get_internal_image(10867);
-            images_objectextralife_321_8_9[0] = get_internal_image(10866);
-            images_objectextralife_321_8_16[0] = get_internal_image(3678);
-            images_objectextralife_321_8_17[0] = get_internal_image(5280);
-            images_objectextralife_321_8_18[0] = get_internal_image(4396);
-            images_objectextralife_321_8_19[0] = get_internal_image(4396);
-            images_objectextralife_321_8_20[0] = get_internal_image(7850);
+            images_objectextralife_321_0_0[0] = get_internal_image(611);
+            images_objectextralife_321_0_0[1] = get_internal_image(621);
+            images_objectextralife_321_0_0[2] = get_internal_image(624);
+            images_objectextralife_321_0_0[3] = get_internal_image(625);
+            images_objectextralife_321_0_0[4] = get_internal_image(630);
+            images_objectextralife_321_0_0[5] = get_internal_image(629);
+            images_objectextralife_321_0_0[6] = get_internal_image(632);
+            images_objectextralife_321_0_0[7] = get_internal_image(633);
+            images_objectextralife_321_0_0[8] = get_internal_image(667);
+            images_objectextralife_321_0_0[9] = get_internal_image(635);
+            images_objectextralife_321_0_0[10] = get_internal_image(668);
+            images_objectextralife_321_0_1[0] = get_internal_image(5270);
+            images_objectextralife_321_0_1[1] = get_internal_image(5259);
+            images_objectextralife_321_0_1[2] = get_internal_image(5256);
+            images_objectextralife_321_0_1[3] = get_internal_image(5252);
+            images_objectextralife_321_0_1[4] = get_internal_image(5257);
+            images_objectextralife_321_0_1[5] = get_internal_image(5268);
+            images_objectextralife_321_0_1[6] = get_internal_image(5263);
+            images_objectextralife_321_0_1[7] = get_internal_image(5264);
+            images_objectextralife_321_0_1[8] = get_internal_image(5269);
+            images_objectextralife_321_0_1[9] = get_internal_image(5262);
+            images_objectextralife_321_0_2[0] = get_internal_image(628);
+            images_objectextralife_321_0_2[1] = get_internal_image(696);
+            images_objectextralife_321_0_2[2] = get_internal_image(698);
+            images_objectextralife_321_0_2[3] = get_internal_image(887);
+            images_objectextralife_321_0_2[4] = get_internal_image(888);
+            images_objectextralife_321_0_2[5] = get_internal_image(889);
+            images_objectextralife_321_0_2[6] = get_internal_image(963);
+            images_objectextralife_321_0_2[7] = get_internal_image(960);
+            images_objectextralife_321_0_2[8] = get_internal_image(968);
+            images_objectextralife_321_0_2[9] = get_internal_image(967);
+            images_objectextralife_321_0_2[10] = get_internal_image(977);
+            images_objectextralife_321_0_3[0] = get_internal_image(628);
+            images_objectextralife_321_0_3[1] = get_internal_image(696);
+            images_objectextralife_321_0_3[2] = get_internal_image(698);
+            images_objectextralife_321_0_3[3] = get_internal_image(887);
+            images_objectextralife_321_0_3[4] = get_internal_image(888);
+            images_objectextralife_321_0_3[5] = get_internal_image(889);
+            images_objectextralife_321_0_3[6] = get_internal_image(963);
+            images_objectextralife_321_0_3[7] = get_internal_image(960);
+            images_objectextralife_321_0_3[8] = get_internal_image(968);
+            images_objectextralife_321_0_3[9] = get_internal_image(967);
+            images_objectextralife_321_0_3[10] = get_internal_image(977);
+            images_objectextralife_321_0_4[0] = get_internal_image(7777);
+            images_objectextralife_321_0_4[1] = get_internal_image(5789);
+            images_objectextralife_321_0_4[2] = get_internal_image(4030);
+            images_objectextralife_321_0_4[3] = get_internal_image(3743);
+            images_objectextralife_321_0_4[4] = get_internal_image(7759);
+            images_objectextralife_321_0_4[5] = get_internal_image(7760);
+            images_objectextralife_321_0_4[6] = get_internal_image(7758);
+            images_objectextralife_321_0_4[7] = get_internal_image(7761);
+            images_objectextralife_321_0_4[8] = get_internal_image(7764);
+            images_objectextralife_321_0_4[9] = get_internal_image(7762);
+            images_objectextralife_321_0_5[0] = get_internal_image(13445);
+            images_objectextralife_321_0_5[1] = get_internal_image(13448);
+            images_objectextralife_321_0_5[2] = get_internal_image(13449);
+            images_objectextralife_321_0_5[3] = get_internal_image(13450);
+            images_objectextralife_321_0_5[4] = get_internal_image(13451);
+            images_objectextralife_321_0_5[5] = get_internal_image(13447);
+            images_objectextralife_321_0_5[6] = get_internal_image(13452);
+            images_objectextralife_321_0_5[7] = get_internal_image(13482);
+            images_objectextralife_321_0_5[8] = get_internal_image(13927);
+            images_objectextralife_321_0_5[9] = get_internal_image(14006);
+            images_objectextralife_321_0_7[0] = get_internal_image(10908);
+            images_objectextralife_321_0_7[1] = get_internal_image(10908);
+            images_objectextralife_321_0_7[2] = get_internal_image(10908);
+            images_objectextralife_321_0_7[3] = get_internal_image(10908);
+            images_objectextralife_321_0_7[4] = get_internal_image(10908);
+            images_objectextralife_321_0_7[5] = get_internal_image(10908);
+            images_objectextralife_321_0_7[6] = get_internal_image(10908);
+            images_objectextralife_321_0_7[7] = get_internal_image(10908);
+            images_objectextralife_321_0_7[8] = get_internal_image(10908);
+            images_objectextralife_321_0_7[9] = get_internal_image(10908);
+            images_objectextralife_321_0_7[10] = get_internal_image(10908);
+            images_objectextralife_321_0_8[0] = get_internal_image(10911);
+            images_objectextralife_321_0_8[1] = get_internal_image(10911);
+            images_objectextralife_321_0_8[2] = get_internal_image(10911);
+            images_objectextralife_321_0_8[3] = get_internal_image(10911);
+            images_objectextralife_321_0_8[4] = get_internal_image(10911);
+            images_objectextralife_321_0_8[5] = get_internal_image(10911);
+            images_objectextralife_321_0_8[6] = get_internal_image(10911);
+            images_objectextralife_321_0_8[7] = get_internal_image(10911);
+            images_objectextralife_321_0_8[8] = get_internal_image(10911);
+            images_objectextralife_321_0_8[9] = get_internal_image(10911);
+            images_objectextralife_321_0_8[10] = get_internal_image(10911);
+            images_objectextralife_321_0_9[0] = get_internal_image(10910);
+            images_objectextralife_321_0_9[1] = get_internal_image(10910);
+            images_objectextralife_321_0_9[2] = get_internal_image(10910);
+            images_objectextralife_321_0_9[3] = get_internal_image(10910);
+            images_objectextralife_321_0_9[4] = get_internal_image(10910);
+            images_objectextralife_321_0_9[5] = get_internal_image(10910);
+            images_objectextralife_321_0_9[6] = get_internal_image(10910);
+            images_objectextralife_321_0_9[7] = get_internal_image(10910);
+            images_objectextralife_321_0_9[8] = get_internal_image(10910);
+            images_objectextralife_321_0_9[9] = get_internal_image(10910);
+            images_objectextralife_321_0_9[10] = get_internal_image(10910);
+            images_objectextralife_321_0_16[0] = get_internal_image(2075);
+            images_objectextralife_321_0_16[1] = get_internal_image(3339);
+            images_objectextralife_321_0_16[2] = get_internal_image(3666);
+            images_objectextralife_321_0_16[3] = get_internal_image(3667);
+            images_objectextralife_321_0_16[4] = get_internal_image(3669);
+            images_objectextralife_321_0_16[5] = get_internal_image(3670);
+            images_objectextralife_321_0_16[6] = get_internal_image(3671);
+            images_objectextralife_321_0_16[7] = get_internal_image(3672);
+            images_objectextralife_321_0_16[8] = get_internal_image(4373);
+            images_objectextralife_321_0_16[9] = get_internal_image(4374);
+            images_objectextralife_321_0_16[10] = get_internal_image(4375);
+            images_objectextralife_321_0_17[0] = get_internal_image(5255);
+            images_objectextralife_321_0_17[1] = get_internal_image(5260);
+            images_objectextralife_321_0_17[2] = get_internal_image(5267);
+            images_objectextralife_321_0_17[3] = get_internal_image(5271);
+            images_objectextralife_321_0_17[4] = get_internal_image(5272);
+            images_objectextralife_321_0_17[5] = get_internal_image(5274);
+            images_objectextralife_321_0_17[6] = get_internal_image(5275);
+            images_objectextralife_321_0_17[7] = get_internal_image(5276);
+            images_objectextralife_321_0_17[8] = get_internal_image(5277);
+            images_objectextralife_321_0_17[9] = get_internal_image(5278);
+            images_objectextralife_321_0_18[0] = get_internal_image(4382);
+            images_objectextralife_321_0_18[1] = get_internal_image(4388);
+            images_objectextralife_321_0_18[2] = get_internal_image(4393);
+            images_objectextralife_321_0_18[3] = get_internal_image(4394);
+            images_objectextralife_321_0_18[4] = get_internal_image(4395);
+            images_objectextralife_321_0_18[5] = get_internal_image(4396);
+            images_objectextralife_321_0_18[6] = get_internal_image(4397);
+            images_objectextralife_321_0_18[7] = get_internal_image(4477);
+            images_objectextralife_321_0_18[8] = get_internal_image(4479);
+            images_objectextralife_321_0_18[9] = get_internal_image(4491);
+            images_objectextralife_321_0_18[10] = get_internal_image(4495);
+            images_objectextralife_321_0_19[0] = get_internal_image(4382);
+            images_objectextralife_321_0_19[1] = get_internal_image(4388);
+            images_objectextralife_321_0_19[2] = get_internal_image(4393);
+            images_objectextralife_321_0_19[3] = get_internal_image(4394);
+            images_objectextralife_321_0_19[4] = get_internal_image(4395);
+            images_objectextralife_321_0_19[5] = get_internal_image(4396);
+            images_objectextralife_321_0_19[6] = get_internal_image(4397);
+            images_objectextralife_321_0_19[7] = get_internal_image(4477);
+            images_objectextralife_321_0_19[8] = get_internal_image(4479);
+            images_objectextralife_321_0_19[9] = get_internal_image(4491);
+            images_objectextralife_321_0_19[10] = get_internal_image(4495);
+            images_objectextralife_321_0_20[0] = get_internal_image(7772);
+            images_objectextralife_321_0_20[1] = get_internal_image(7776);
+            images_objectextralife_321_0_20[2] = get_internal_image(7779);
+            images_objectextralife_321_0_20[3] = get_internal_image(7780);
+            images_objectextralife_321_0_20[4] = get_internal_image(7790);
+            images_objectextralife_321_0_20[5] = get_internal_image(7792);
+            images_objectextralife_321_0_20[6] = get_internal_image(7794);
+            images_objectextralife_321_0_20[7] = get_internal_image(7795);
+            images_objectextralife_321_0_20[8] = get_internal_image(7796);
+            images_objectextralife_321_0_20[9] = get_internal_image(7797);
+            images_objectextralife_321_0_21[0] = get_internal_image(8046);
+            images_objectextralife_321_0_21[1] = get_internal_image(8047);
+            images_objectextralife_321_0_21[2] = get_internal_image(8082);
+            images_objectextralife_321_0_21[3] = get_internal_image(8084);
+            images_objectextralife_321_0_21[4] = get_internal_image(8085);
+            images_objectextralife_321_0_21[5] = get_internal_image(8117);
+            images_objectextralife_321_0_21[6] = get_internal_image(13427);
+            images_objectextralife_321_0_21[7] = get_internal_image(13442);
+            images_objectextralife_321_0_21[8] = get_internal_image(13443);
+            images_objectextralife_321_0_21[9] = get_internal_image(13444);
+            images_objectextralife_321_7_0[0] = get_internal_image(687);
+            images_objectextralife_321_7_0[1] = get_internal_image(670);
+            images_objectextralife_321_7_0[2] = get_internal_image(671);
+            images_objectextralife_321_7_1[0] = get_internal_image(5308);
+            images_objectextralife_321_7_1[1] = get_internal_image(5396);
+            images_objectextralife_321_7_1[2] = get_internal_image(5279);
+            images_objectextralife_321_7_2[0] = get_internal_image(983);
+            images_objectextralife_321_7_2[1] = get_internal_image(978);
+            images_objectextralife_321_7_2[2] = get_internal_image(980);
+            images_objectextralife_321_7_3[0] = get_internal_image(983);
+            images_objectextralife_321_7_3[1] = get_internal_image(978);
+            images_objectextralife_321_7_3[2] = get_internal_image(980);
+            images_objectextralife_321_7_4[0] = get_internal_image(7799);
+            images_objectextralife_321_7_4[1] = get_internal_image(7798);
+            images_objectextralife_321_7_4[2] = get_internal_image(7801);
+            images_objectextralife_321_7_4[3] = get_internal_image(7802);
+            images_objectextralife_321_7_5[0] = get_internal_image(16216);
+            images_objectextralife_321_7_5[1] = get_internal_image(16215);
+            images_objectextralife_321_7_5[2] = get_internal_image(13446);
+            images_objectextralife_321_7_5[3] = get_internal_image(16213);
+            images_objectextralife_321_7_16[0] = get_internal_image(2072);
+            images_objectextralife_321_7_16[1] = get_internal_image(2073);
+            images_objectextralife_321_7_16[2] = get_internal_image(2074);
+            images_objectextralife_321_7_17[0] = get_internal_image(5301);
+            images_objectextralife_321_7_17[1] = get_internal_image(5403);
+            images_objectextralife_321_7_17[2] = get_internal_image(5627);
+            images_objectextralife_321_7_18[0] = get_internal_image(690);
+            images_objectextralife_321_7_18[1] = get_internal_image(1040);
+            images_objectextralife_321_7_18[2] = get_internal_image(1049);
+            images_objectextralife_321_7_19[0] = get_internal_image(690);
+            images_objectextralife_321_7_19[1] = get_internal_image(1040);
+            images_objectextralife_321_7_19[2] = get_internal_image(1049);
+            images_objectextralife_321_7_20[0] = get_internal_image(7800);
+            images_objectextralife_321_7_20[1] = get_internal_image(7803);
+            images_objectextralife_321_7_20[2] = get_internal_image(7804);
+            images_objectextralife_321_7_20[3] = get_internal_image(7805);
+            images_objectextralife_321_7_21[0] = get_internal_image(13453);
+            images_objectextralife_321_7_21[1] = get_internal_image(16217);
+            images_objectextralife_321_7_21[2] = get_internal_image(16218);
+            images_objectextralife_321_7_21[3] = get_internal_image(16251);
+            images_objectextralife_321_8_0[0] = get_internal_image(632);
+            images_objectextralife_321_8_1[0] = get_internal_image(5263);
+            images_objectextralife_321_8_2[0] = get_internal_image(963);
+            images_objectextralife_321_8_3[0] = get_internal_image(963);
+            images_objectextralife_321_8_4[0] = get_internal_image(7758);
+            images_objectextralife_321_8_5[0] = get_internal_image(13452);
+            images_objectextralife_321_8_7[0] = get_internal_image(10908);
+            images_objectextralife_321_8_8[0] = get_internal_image(10911);
+            images_objectextralife_321_8_9[0] = get_internal_image(10910);
+            images_objectextralife_321_8_16[0] = get_internal_image(3671);
+            images_objectextralife_321_8_17[0] = get_internal_image(5275);
+            images_objectextralife_321_8_18[0] = get_internal_image(4397);
+            images_objectextralife_321_8_19[0] = get_internal_image(4397);
+            images_objectextralife_321_8_20[0] = get_internal_image(7794);
+            images_objectextralife_321_8_21[0] = get_internal_image(13427);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -554,13 +974,13 @@ public:
         this->animations = &anim_effectsdust_322;
         if (!anim_effectsdust_322_initialized) {
             anim_effectsdust_322_initialized = true;
-            images_effectsdust_322_4_0[0] = get_internal_image(353);
-            images_effectsdust_322_4_0[1] = get_internal_image(424);
-            images_effectsdust_322_4_0[2] = get_internal_image(425);
-            images_effectsdust_322_4_0[3] = get_internal_image(426);
-            images_effectsdust_322_4_0[4] = get_internal_image(427);
-            images_effectsdust_322_4_0[5] = get_internal_image(428);
-            images_effectsdust_322_4_0[6] = get_internal_image(429);
+            images_effectsdust_322_4_0[0] = get_internal_image(351);
+            images_effectsdust_322_4_0[1] = get_internal_image(422);
+            images_effectsdust_322_4_0[2] = get_internal_image(423);
+            images_effectsdust_322_4_0[3] = get_internal_image(424);
+            images_effectsdust_322_4_0[4] = get_internal_image(425);
+            images_effectsdust_322_4_0[5] = get_internal_image(426);
+            images_effectsdust_322_4_0[6] = get_internal_image(427);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -594,7 +1014,7 @@ public:
             anim_effectsshield_323_initialized = true;
             images_effectsshield_323_0_0[0] = get_internal_image(67);
             images_effectsshield_323_0_0[1] = get_internal_image(48);
-            images_effectsshield_323_0_0[2] = get_internal_image(474);
+            images_effectsshield_323_0_0[2] = get_internal_image(472);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -641,12 +1061,12 @@ public:
             anim_effectsheart_324_initialized = true;
             images_effectsheart_324_0_0[0] = get_internal_image(144);
             images_effectsheart_324_4_0[0] = get_internal_image(151);
-            images_effectsheart_324_4_0[1] = get_internal_image(2329);
+            images_effectsheart_324_4_0[1] = get_internal_image(2326);
             images_effectsheart_324_4_0[2] = get_internal_image(152);
-            images_effectsheart_324_4_0[3] = get_internal_image(306);
-            images_effectsheart_324_7_0[0] = get_internal_image(8688);
-            images_effectsheart_324_7_0[1] = get_internal_image(8687);
-            images_effectsheart_324_7_0[2] = get_internal_image(8690);
+            images_effectsheart_324_4_0[3] = get_internal_image(304);
+            images_effectsheart_324_7_0[0] = get_internal_image(8696);
+            images_effectsheart_324_7_0[1] = get_internal_image(8695);
+            images_effectsheart_324_7_0[2] = get_internal_image(8698);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -690,14 +1110,14 @@ public:
         this->animations = &anim_effectscolordot_325;
         if (!anim_effectscolordot_325_initialized) {
             anim_effectscolordot_325_initialized = true;
-            images_effectscolordot_325_0_0[0] = get_internal_image(12768);
-            images_effectscolordot_325_0_1[0] = get_internal_image(3223);
-            images_effectscolordot_325_0_2[0] = get_internal_image(3228);
-            images_effectscolordot_325_0_3[0] = get_internal_image(3226);
-            images_effectscolordot_325_0_4[0] = get_internal_image(3233);
-            images_effectscolordot_325_0_8[0] = get_internal_image(3214);
-            images_effectscolordot_325_0_31[0] = get_internal_image(12755);
-            images_effectscolordot_325_0_31[1] = get_internal_image(12753);
+            images_effectscolordot_325_0_0[0] = get_internal_image(12798);
+            images_effectscolordot_325_0_1[0] = get_internal_image(3215);
+            images_effectscolordot_325_0_2[0] = get_internal_image(3220);
+            images_effectscolordot_325_0_3[0] = get_internal_image(3218);
+            images_effectscolordot_325_0_4[0] = get_internal_image(3225);
+            images_effectscolordot_325_0_8[0] = get_internal_image(3206);
+            images_effectscolordot_325_0_31[0] = get_internal_image(12785);
+            images_effectscolordot_325_0_31[1] = get_internal_image(12783);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -730,17 +1150,17 @@ public:
         this->animations = &anim_effectsexplosion01_326;
         if (!anim_effectsexplosion01_326_initialized) {
             anim_effectsexplosion01_326_initialized = true;
-            images_effectsexplosion01_326_4_0[0] = get_internal_image(458);
-            images_effectsexplosion01_326_4_0[1] = get_internal_image(459);
-            images_effectsexplosion01_326_4_0[2] = get_internal_image(460);
-            images_effectsexplosion01_326_4_0[3] = get_internal_image(461);
-            images_effectsexplosion01_326_4_0[4] = get_internal_image(463);
-            images_effectsexplosion01_326_4_0[5] = get_internal_image(464);
-            images_effectsexplosion01_326_4_0[6] = get_internal_image(465);
-            images_effectsexplosion01_326_4_0[7] = get_internal_image(466);
-            images_effectsexplosion01_326_4_0[8] = get_internal_image(467);
-            images_effectsexplosion01_326_4_0[9] = get_internal_image(468);
-            images_effectsexplosion01_326_4_0[10] = get_internal_image(468);
+            images_effectsexplosion01_326_4_0[0] = get_internal_image(456);
+            images_effectsexplosion01_326_4_0[1] = get_internal_image(457);
+            images_effectsexplosion01_326_4_0[2] = get_internal_image(458);
+            images_effectsexplosion01_326_4_0[3] = get_internal_image(459);
+            images_effectsexplosion01_326_4_0[4] = get_internal_image(461);
+            images_effectsexplosion01_326_4_0[5] = get_internal_image(462);
+            images_effectsexplosion01_326_4_0[6] = get_internal_image(463);
+            images_effectsexplosion01_326_4_0[7] = get_internal_image(464);
+            images_effectsexplosion01_326_4_0[8] = get_internal_image(465);
+            images_effectsexplosion01_326_4_0[9] = get_internal_image(466);
+            images_effectsexplosion01_326_4_0[10] = get_internal_image(466);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -754,8 +1174,8 @@ FrameObject * create_effectsexplosion01_326(int x, int y)
 {
     return new (Active::pool.create()) EffectsExplosion01_326(x, y);
 }
-static Image* images_effectsplayersplode_327_0_0[5];
-static Direction direction_effectsplayersplode_327_0_0 = {0, 0, 0, 0, 1, images_effectsplayersplode_327_0_0, 5};
+static Image* images_effectsplayersplode_327_0_0[6];
+static Direction direction_effectsplayersplode_327_0_0 = {0, 0, 0, 0, 1, images_effectsplayersplode_327_0_0, 6};
 static Animation anim_effectsplayersplode_327_0 = {&direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, NULL, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0, &direction_effectsplayersplode_327_0_0};
 static Animation * anim_array_effectsplayersplode_327[1] = {&anim_effectsplayersplode_327_0};
 static Animations anim_effectsplayersplode_327 = {1, &anim_array_effectsplayersplode_327[0]};
@@ -773,10 +1193,11 @@ public:
         if (!anim_effectsplayersplode_327_initialized) {
             anim_effectsplayersplode_327_initialized = true;
             images_effectsplayersplode_327_0_0[0] = get_internal_image(4933);
-            images_effectsplayersplode_327_0_0[1] = get_internal_image(2747);
-            images_effectsplayersplode_327_0_0[2] = get_internal_image(496);
-            images_effectsplayersplode_327_0_0[3] = get_internal_image(496);
-            images_effectsplayersplode_327_0_0[4] = get_internal_image(7169);
+            images_effectsplayersplode_327_0_0[1] = get_internal_image(2742);
+            images_effectsplayersplode_327_0_0[2] = get_internal_image(494);
+            images_effectsplayersplode_327_0_0[3] = get_internal_image(494);
+            images_effectsplayersplode_327_0_0[4] = get_internal_image(7155);
+            images_effectsplayersplode_327_0_0[5] = get_internal_image(494);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -833,46 +1254,46 @@ public:
             anim_objectkeystone_328_initialized = true;
             images_objectkeystone_328_0_0[0] = get_internal_image(135);
             images_objectkeystone_328_0_0[1] = get_internal_image(121);
-            images_objectkeystone_328_0_0[2] = get_internal_image(203);
-            images_objectkeystone_328_0_0[3] = get_internal_image(204);
-            images_objectkeystone_328_0_0[4] = get_internal_image(205);
-            images_objectkeystone_328_0_0[5] = get_internal_image(318);
-            images_objectkeystone_328_0_1[0] = get_internal_image(545);
-            images_objectkeystone_328_0_1[1] = get_internal_image(1507);
-            images_objectkeystone_328_0_1[2] = get_internal_image(1555);
-            images_objectkeystone_328_0_1[3] = get_internal_image(1557);
-            images_objectkeystone_328_0_1[4] = get_internal_image(1558);
-            images_objectkeystone_328_0_1[5] = get_internal_image(1559);
+            images_objectkeystone_328_0_0[2] = get_internal_image(202);
+            images_objectkeystone_328_0_0[3] = get_internal_image(203);
+            images_objectkeystone_328_0_0[4] = get_internal_image(204);
+            images_objectkeystone_328_0_0[5] = get_internal_image(316);
+            images_objectkeystone_328_0_1[0] = get_internal_image(542);
+            images_objectkeystone_328_0_1[1] = get_internal_image(1505);
+            images_objectkeystone_328_0_1[2] = get_internal_image(1553);
+            images_objectkeystone_328_0_1[3] = get_internal_image(1555);
+            images_objectkeystone_328_0_1[4] = get_internal_image(1556);
+            images_objectkeystone_328_0_1[5] = get_internal_image(1557);
             images_objectkeystone_328_0_2[0] = get_internal_image(4948);
             images_objectkeystone_328_0_2[1] = get_internal_image(4951);
             images_objectkeystone_328_0_2[2] = get_internal_image(4952);
             images_objectkeystone_328_0_2[3] = get_internal_image(4953);
             images_objectkeystone_328_0_2[4] = get_internal_image(4954);
             images_objectkeystone_328_0_2[5] = get_internal_image(4960);
-            images_objectkeystone_328_0_3[0] = get_internal_image(1770);
-            images_objectkeystone_328_0_3[1] = get_internal_image(1772);
-            images_objectkeystone_328_0_3[2] = get_internal_image(1773);
-            images_objectkeystone_328_0_3[3] = get_internal_image(1782);
-            images_objectkeystone_328_0_3[4] = get_internal_image(1783);
-            images_objectkeystone_328_0_3[5] = get_internal_image(1786);
-            images_objectkeystone_328_0_4[0] = get_internal_image(1788);
-            images_objectkeystone_328_0_4[1] = get_internal_image(1792);
-            images_objectkeystone_328_0_4[2] = get_internal_image(1793);
-            images_objectkeystone_328_0_4[3] = get_internal_image(1794);
-            images_objectkeystone_328_0_4[4] = get_internal_image(1795);
-            images_objectkeystone_328_0_4[5] = get_internal_image(1796);
-            images_objectkeystone_328_0_5[0] = get_internal_image(702);
-            images_objectkeystone_328_0_5[1] = get_internal_image(697);
-            images_objectkeystone_328_0_5[2] = get_internal_image(1305);
-            images_objectkeystone_328_0_5[3] = get_internal_image(703);
+            images_objectkeystone_328_0_3[0] = get_internal_image(1768);
+            images_objectkeystone_328_0_3[1] = get_internal_image(1770);
+            images_objectkeystone_328_0_3[2] = get_internal_image(1771);
+            images_objectkeystone_328_0_3[3] = get_internal_image(1780);
+            images_objectkeystone_328_0_3[4] = get_internal_image(1781);
+            images_objectkeystone_328_0_3[5] = get_internal_image(1784);
+            images_objectkeystone_328_0_4[0] = get_internal_image(1786);
+            images_objectkeystone_328_0_4[1] = get_internal_image(1790);
+            images_objectkeystone_328_0_4[2] = get_internal_image(1791);
+            images_objectkeystone_328_0_4[3] = get_internal_image(1792);
+            images_objectkeystone_328_0_4[4] = get_internal_image(1793);
+            images_objectkeystone_328_0_4[5] = get_internal_image(1794);
+            images_objectkeystone_328_0_5[0] = get_internal_image(699);
+            images_objectkeystone_328_0_5[1] = get_internal_image(694);
+            images_objectkeystone_328_0_5[2] = get_internal_image(1303);
+            images_objectkeystone_328_0_5[3] = get_internal_image(700);
             images_objectkeystone_328_0_5[4] = get_internal_image(5146);
-            images_objectkeystone_328_0_8[0] = get_internal_image(7972);
-            images_objectkeystone_328_0_8[1] = get_internal_image(7969);
-            images_objectkeystone_328_0_8[2] = get_internal_image(7973);
-            images_objectkeystone_328_0_8[3] = get_internal_image(7974);
-            images_objectkeystone_328_0_8[4] = get_internal_image(7976);
-            images_objectkeystone_328_0_8[5] = get_internal_image(7977);
-            images_objectkeystone_328_7_0[0] = get_internal_image(5342);
+            images_objectkeystone_328_0_8[0] = get_internal_image(7916);
+            images_objectkeystone_328_0_8[1] = get_internal_image(7913);
+            images_objectkeystone_328_0_8[2] = get_internal_image(7917);
+            images_objectkeystone_328_0_8[3] = get_internal_image(7918);
+            images_objectkeystone_328_0_8[4] = get_internal_image(7920);
+            images_objectkeystone_328_0_8[5] = get_internal_image(7921);
+            images_objectkeystone_328_7_0[0] = get_internal_image(5337);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -904,13 +1325,13 @@ public:
         this->animations = &anim_effectsexplosion06_329;
         if (!anim_effectsexplosion06_329_initialized) {
             anim_effectsexplosion06_329_initialized = true;
-            images_effectsexplosion06_329_4_0[0] = get_internal_image(3268);
-            images_effectsexplosion06_329_4_0[1] = get_internal_image(3277);
-            images_effectsexplosion06_329_4_0[2] = get_internal_image(3269);
-            images_effectsexplosion06_329_4_0[3] = get_internal_image(3274);
-            images_effectsexplosion06_329_4_0[4] = get_internal_image(3270);
-            images_effectsexplosion06_329_4_0[5] = get_internal_image(3275);
-            images_effectsexplosion06_329_4_0[6] = get_internal_image(3276);
+            images_effectsexplosion06_329_4_0[0] = get_internal_image(3260);
+            images_effectsexplosion06_329_4_0[1] = get_internal_image(3269);
+            images_effectsexplosion06_329_4_0[2] = get_internal_image(3261);
+            images_effectsexplosion06_329_4_0[3] = get_internal_image(3266);
+            images_effectsexplosion06_329_4_0[4] = get_internal_image(3262);
+            images_effectsexplosion06_329_4_0[5] = get_internal_image(3267);
+            images_effectsexplosion06_329_4_0[6] = get_internal_image(3268);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -951,38 +1372,38 @@ public:
         this->animations = &anim_shieldwood_330;
         if (!anim_shieldwood_330_initialized) {
             anim_shieldwood_330_initialized = true;
-            images_shieldwood_330_0_0[0] = get_internal_image(570);
-            images_shieldwood_330_0_0[1] = get_internal_image(573);
-            images_shieldwood_330_0_0[2] = get_internal_image(2275);
-            images_shieldwood_330_0_0[3] = get_internal_image(2255);
-            images_shieldwood_330_0_0[4] = get_internal_image(2277);
-            images_shieldwood_330_0_0[5] = get_internal_image(2278);
-            images_shieldwood_330_0_0[6] = get_internal_image(2280);
-            images_shieldwood_330_0_0[7] = get_internal_image(2279);
-            images_shieldwood_330_0_0[8] = get_internal_image(2281);
-            images_shieldwood_330_0_0[9] = get_internal_image(2283);
-            images_shieldwood_330_0_0[10] = get_internal_image(2284);
-            images_shieldwood_330_4_0[0] = get_internal_image(456);
-            images_shieldwood_330_4_0[1] = get_internal_image(2786);
-            images_shieldwood_330_4_0[2] = get_internal_image(2787);
-            images_shieldwood_330_4_0[3] = get_internal_image(2788);
-            images_shieldwood_330_4_0[4] = get_internal_image(2789);
-            images_shieldwood_330_4_0[5] = get_internal_image(2790);
-            images_shieldwood_330_4_0[6] = get_internal_image(2811);
-            images_shieldwood_330_7_0[0] = get_internal_image(566);
-            images_shieldwood_330_7_0[1] = get_internal_image(1261);
-            images_shieldwood_330_7_0[2] = get_internal_image(1262);
-            images_shieldwood_330_7_0[3] = get_internal_image(1264);
-            images_shieldwood_330_7_0[4] = get_internal_image(2150);
-            images_shieldwood_330_7_0[5] = get_internal_image(2251);
-            images_shieldwood_330_7_0[6] = get_internal_image(456);
-            images_shieldwood_330_8_0[0] = get_internal_image(456);
-            images_shieldwood_330_8_0[1] = get_internal_image(2786);
-            images_shieldwood_330_8_0[2] = get_internal_image(2787);
-            images_shieldwood_330_8_0[3] = get_internal_image(2788);
-            images_shieldwood_330_8_0[4] = get_internal_image(2789);
-            images_shieldwood_330_8_0[5] = get_internal_image(2790);
-            images_shieldwood_330_8_0[6] = get_internal_image(2811);
+            images_shieldwood_330_0_0[0] = get_internal_image(567);
+            images_shieldwood_330_0_0[1] = get_internal_image(570);
+            images_shieldwood_330_0_0[2] = get_internal_image(2272);
+            images_shieldwood_330_0_0[3] = get_internal_image(2252);
+            images_shieldwood_330_0_0[4] = get_internal_image(2274);
+            images_shieldwood_330_0_0[5] = get_internal_image(2275);
+            images_shieldwood_330_0_0[6] = get_internal_image(2277);
+            images_shieldwood_330_0_0[7] = get_internal_image(2276);
+            images_shieldwood_330_0_0[8] = get_internal_image(2278);
+            images_shieldwood_330_0_0[9] = get_internal_image(2280);
+            images_shieldwood_330_0_0[10] = get_internal_image(2281);
+            images_shieldwood_330_4_0[0] = get_internal_image(454);
+            images_shieldwood_330_4_0[1] = get_internal_image(2781);
+            images_shieldwood_330_4_0[2] = get_internal_image(2782);
+            images_shieldwood_330_4_0[3] = get_internal_image(2783);
+            images_shieldwood_330_4_0[4] = get_internal_image(2784);
+            images_shieldwood_330_4_0[5] = get_internal_image(2785);
+            images_shieldwood_330_4_0[6] = get_internal_image(2802);
+            images_shieldwood_330_7_0[0] = get_internal_image(563);
+            images_shieldwood_330_7_0[1] = get_internal_image(1259);
+            images_shieldwood_330_7_0[2] = get_internal_image(1260);
+            images_shieldwood_330_7_0[3] = get_internal_image(1262);
+            images_shieldwood_330_7_0[4] = get_internal_image(2147);
+            images_shieldwood_330_7_0[5] = get_internal_image(2248);
+            images_shieldwood_330_7_0[6] = get_internal_image(454);
+            images_shieldwood_330_8_0[0] = get_internal_image(454);
+            images_shieldwood_330_8_0[1] = get_internal_image(2781);
+            images_shieldwood_330_8_0[2] = get_internal_image(2782);
+            images_shieldwood_330_8_0[3] = get_internal_image(2783);
+            images_shieldwood_330_8_0[4] = get_internal_image(2784);
+            images_shieldwood_330_8_0[5] = get_internal_image(2785);
+            images_shieldwood_330_8_0[6] = get_internal_image(2802);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1033,27 +1454,27 @@ public:
             images_shieldearth_331_0_0[6] = get_internal_image(18);
             images_shieldearth_331_0_0[7] = get_internal_image(19);
             images_shieldearth_331_0_0[8] = get_internal_image(20);
-            images_shieldearth_331_4_0[0] = get_internal_image(456);
-            images_shieldearth_331_4_0[1] = get_internal_image(2786);
-            images_shieldearth_331_4_0[2] = get_internal_image(2787);
-            images_shieldearth_331_4_0[3] = get_internal_image(2788);
-            images_shieldearth_331_4_0[4] = get_internal_image(2789);
-            images_shieldearth_331_4_0[5] = get_internal_image(2790);
-            images_shieldearth_331_4_0[6] = get_internal_image(2811);
-            images_shieldearth_331_7_0[0] = get_internal_image(566);
-            images_shieldearth_331_7_0[1] = get_internal_image(1261);
-            images_shieldearth_331_7_0[2] = get_internal_image(1262);
-            images_shieldearth_331_7_0[3] = get_internal_image(1264);
-            images_shieldearth_331_7_0[4] = get_internal_image(2150);
-            images_shieldearth_331_7_0[5] = get_internal_image(2251);
-            images_shieldearth_331_7_0[6] = get_internal_image(456);
-            images_shieldearth_331_8_0[0] = get_internal_image(456);
-            images_shieldearth_331_8_0[1] = get_internal_image(2786);
-            images_shieldearth_331_8_0[2] = get_internal_image(2787);
-            images_shieldearth_331_8_0[3] = get_internal_image(2788);
-            images_shieldearth_331_8_0[4] = get_internal_image(2789);
-            images_shieldearth_331_8_0[5] = get_internal_image(2790);
-            images_shieldearth_331_8_0[6] = get_internal_image(2811);
+            images_shieldearth_331_4_0[0] = get_internal_image(454);
+            images_shieldearth_331_4_0[1] = get_internal_image(2781);
+            images_shieldearth_331_4_0[2] = get_internal_image(2782);
+            images_shieldearth_331_4_0[3] = get_internal_image(2783);
+            images_shieldearth_331_4_0[4] = get_internal_image(2784);
+            images_shieldearth_331_4_0[5] = get_internal_image(2785);
+            images_shieldearth_331_4_0[6] = get_internal_image(2802);
+            images_shieldearth_331_7_0[0] = get_internal_image(563);
+            images_shieldearth_331_7_0[1] = get_internal_image(1259);
+            images_shieldearth_331_7_0[2] = get_internal_image(1260);
+            images_shieldearth_331_7_0[3] = get_internal_image(1262);
+            images_shieldearth_331_7_0[4] = get_internal_image(2147);
+            images_shieldearth_331_7_0[5] = get_internal_image(2248);
+            images_shieldearth_331_7_0[6] = get_internal_image(454);
+            images_shieldearth_331_8_0[0] = get_internal_image(454);
+            images_shieldearth_331_8_0[1] = get_internal_image(2781);
+            images_shieldearth_331_8_0[2] = get_internal_image(2782);
+            images_shieldearth_331_8_0[3] = get_internal_image(2783);
+            images_shieldearth_331_8_0[4] = get_internal_image(2784);
+            images_shieldearth_331_8_0[5] = get_internal_image(2785);
+            images_shieldearth_331_8_0[6] = get_internal_image(2802);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1091,14 +1512,14 @@ public:
             anim_shieldflameback_332_initialized = true;
             images_shieldflameback_332_0_0[0] = get_internal_image(56);
             images_shieldflameback_332_0_0[1] = get_internal_image(33);
-            images_shieldflameback_332_0_0[2] = get_internal_image(229);
-            images_shieldflameback_332_0_0[3] = get_internal_image(228);
-            images_shieldflameback_332_0_0[4] = get_internal_image(222);
-            images_shieldflameback_332_0_0[5] = get_internal_image(221);
-            images_shieldflameback_332_0_0[6] = get_internal_image(211);
-            images_shieldflameback_332_0_0[7] = get_internal_image(177);
+            images_shieldflameback_332_0_0[2] = get_internal_image(228);
+            images_shieldflameback_332_0_0[3] = get_internal_image(227);
+            images_shieldflameback_332_0_0[4] = get_internal_image(221);
+            images_shieldflameback_332_0_0[5] = get_internal_image(220);
+            images_shieldflameback_332_0_0[6] = get_internal_image(210);
+            images_shieldflameback_332_0_0[7] = get_internal_image(176);
             images_shieldflameback_332_0_0[8] = get_internal_image(65);
-            images_shieldflameback_332_8_0[0] = get_internal_image(456);
+            images_shieldflameback_332_8_0[0] = get_internal_image(454);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1140,36 +1561,36 @@ public:
         this->animations = &anim_shieldflamefront_333;
         if (!anim_shieldflamefront_333_initialized) {
             anim_shieldflamefront_333_initialized = true;
-            images_shieldflamefront_333_0_0[0] = get_internal_image(227);
-            images_shieldflamefront_333_0_0[1] = get_internal_image(1369);
-            images_shieldflamefront_333_0_0[2] = get_internal_image(1429);
-            images_shieldflamefront_333_0_0[3] = get_internal_image(1375);
-            images_shieldflamefront_333_0_0[4] = get_internal_image(1375);
-            images_shieldflamefront_333_0_0[5] = get_internal_image(1375);
-            images_shieldflamefront_333_0_0[6] = get_internal_image(1429);
-            images_shieldflamefront_333_0_0[7] = get_internal_image(1369);
-            images_shieldflamefront_333_0_0[8] = get_internal_image(227);
-            images_shieldflamefront_333_4_0[0] = get_internal_image(456);
-            images_shieldflamefront_333_4_0[1] = get_internal_image(2786);
-            images_shieldflamefront_333_4_0[2] = get_internal_image(2787);
-            images_shieldflamefront_333_4_0[3] = get_internal_image(2788);
-            images_shieldflamefront_333_4_0[4] = get_internal_image(2789);
-            images_shieldflamefront_333_4_0[5] = get_internal_image(2790);
-            images_shieldflamefront_333_4_0[6] = get_internal_image(2811);
-            images_shieldflamefront_333_7_0[0] = get_internal_image(566);
-            images_shieldflamefront_333_7_0[1] = get_internal_image(1261);
-            images_shieldflamefront_333_7_0[2] = get_internal_image(1262);
-            images_shieldflamefront_333_7_0[3] = get_internal_image(1264);
-            images_shieldflamefront_333_7_0[4] = get_internal_image(2150);
-            images_shieldflamefront_333_7_0[5] = get_internal_image(2251);
-            images_shieldflamefront_333_7_0[6] = get_internal_image(456);
-            images_shieldflamefront_333_8_0[0] = get_internal_image(456);
-            images_shieldflamefront_333_8_0[1] = get_internal_image(2786);
-            images_shieldflamefront_333_8_0[2] = get_internal_image(2787);
-            images_shieldflamefront_333_8_0[3] = get_internal_image(2788);
-            images_shieldflamefront_333_8_0[4] = get_internal_image(2789);
-            images_shieldflamefront_333_8_0[5] = get_internal_image(2790);
-            images_shieldflamefront_333_8_0[6] = get_internal_image(2811);
+            images_shieldflamefront_333_0_0[0] = get_internal_image(226);
+            images_shieldflamefront_333_0_0[1] = get_internal_image(1367);
+            images_shieldflamefront_333_0_0[2] = get_internal_image(1427);
+            images_shieldflamefront_333_0_0[3] = get_internal_image(1373);
+            images_shieldflamefront_333_0_0[4] = get_internal_image(1373);
+            images_shieldflamefront_333_0_0[5] = get_internal_image(1373);
+            images_shieldflamefront_333_0_0[6] = get_internal_image(1427);
+            images_shieldflamefront_333_0_0[7] = get_internal_image(1367);
+            images_shieldflamefront_333_0_0[8] = get_internal_image(226);
+            images_shieldflamefront_333_4_0[0] = get_internal_image(454);
+            images_shieldflamefront_333_4_0[1] = get_internal_image(2781);
+            images_shieldflamefront_333_4_0[2] = get_internal_image(2782);
+            images_shieldflamefront_333_4_0[3] = get_internal_image(2783);
+            images_shieldflamefront_333_4_0[4] = get_internal_image(2784);
+            images_shieldflamefront_333_4_0[5] = get_internal_image(2785);
+            images_shieldflamefront_333_4_0[6] = get_internal_image(2802);
+            images_shieldflamefront_333_7_0[0] = get_internal_image(563);
+            images_shieldflamefront_333_7_0[1] = get_internal_image(1259);
+            images_shieldflamefront_333_7_0[2] = get_internal_image(1260);
+            images_shieldflamefront_333_7_0[3] = get_internal_image(1262);
+            images_shieldflamefront_333_7_0[4] = get_internal_image(2147);
+            images_shieldflamefront_333_7_0[5] = get_internal_image(2248);
+            images_shieldflamefront_333_7_0[6] = get_internal_image(454);
+            images_shieldflamefront_333_8_0[0] = get_internal_image(454);
+            images_shieldflamefront_333_8_0[1] = get_internal_image(2781);
+            images_shieldflamefront_333_8_0[2] = get_internal_image(2782);
+            images_shieldflamefront_333_8_0[3] = get_internal_image(2783);
+            images_shieldflamefront_333_8_0[4] = get_internal_image(2784);
+            images_shieldflamefront_333_8_0[5] = get_internal_image(2785);
+            images_shieldflamefront_333_8_0[6] = get_internal_image(2802);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1211,45 +1632,45 @@ public:
         this->animations = &anim_shieldmagnetic_334;
         if (!anim_shieldmagnetic_334_initialized) {
             anim_shieldmagnetic_334_initialized = true;
-            images_shieldmagnetic_334_0_0[0] = get_internal_image(430);
-            images_shieldmagnetic_334_0_0[1] = get_internal_image(297);
-            images_shieldmagnetic_334_0_0[2] = get_internal_image(455);
-            images_shieldmagnetic_334_0_0[3] = get_internal_image(454);
-            images_shieldmagnetic_334_0_0[4] = get_internal_image(298);
-            images_shieldmagnetic_334_0_0[5] = get_internal_image(278);
-            images_shieldmagnetic_334_0_0[6] = get_internal_image(293);
-            images_shieldmagnetic_334_0_0[7] = get_internal_image(294);
-            images_shieldmagnetic_334_0_0[8] = get_internal_image(296);
-            images_shieldmagnetic_334_0_0[9] = get_internal_image(292);
-            images_shieldmagnetic_334_0_0[10] = get_internal_image(230);
-            images_shieldmagnetic_334_0_0[11] = get_internal_image(263);
-            images_shieldmagnetic_334_0_0[12] = get_internal_image(452);
-            images_shieldmagnetic_334_0_0[13] = get_internal_image(453);
+            images_shieldmagnetic_334_0_0[0] = get_internal_image(428);
+            images_shieldmagnetic_334_0_0[1] = get_internal_image(295);
+            images_shieldmagnetic_334_0_0[2] = get_internal_image(453);
+            images_shieldmagnetic_334_0_0[3] = get_internal_image(452);
+            images_shieldmagnetic_334_0_0[4] = get_internal_image(296);
+            images_shieldmagnetic_334_0_0[5] = get_internal_image(276);
+            images_shieldmagnetic_334_0_0[6] = get_internal_image(291);
+            images_shieldmagnetic_334_0_0[7] = get_internal_image(292);
+            images_shieldmagnetic_334_0_0[8] = get_internal_image(294);
+            images_shieldmagnetic_334_0_0[9] = get_internal_image(290);
+            images_shieldmagnetic_334_0_0[10] = get_internal_image(229);
+            images_shieldmagnetic_334_0_0[11] = get_internal_image(261);
+            images_shieldmagnetic_334_0_0[12] = get_internal_image(450);
+            images_shieldmagnetic_334_0_0[13] = get_internal_image(451);
             images_shieldmagnetic_334_0_0[14] = get_internal_image(52);
-            images_shieldmagnetic_334_0_0[15] = get_internal_image(291);
-            images_shieldmagnetic_334_0_0[16] = get_internal_image(276);
-            images_shieldmagnetic_334_0_0[17] = get_internal_image(295);
-            images_shieldmagnetic_334_4_0[0] = get_internal_image(456);
-            images_shieldmagnetic_334_4_0[1] = get_internal_image(2786);
-            images_shieldmagnetic_334_4_0[2] = get_internal_image(2787);
-            images_shieldmagnetic_334_4_0[3] = get_internal_image(2788);
-            images_shieldmagnetic_334_4_0[4] = get_internal_image(2789);
-            images_shieldmagnetic_334_4_0[5] = get_internal_image(2790);
-            images_shieldmagnetic_334_4_0[6] = get_internal_image(2811);
-            images_shieldmagnetic_334_7_0[0] = get_internal_image(566);
-            images_shieldmagnetic_334_7_0[1] = get_internal_image(1261);
-            images_shieldmagnetic_334_7_0[2] = get_internal_image(1262);
-            images_shieldmagnetic_334_7_0[3] = get_internal_image(1264);
-            images_shieldmagnetic_334_7_0[4] = get_internal_image(2150);
-            images_shieldmagnetic_334_7_0[5] = get_internal_image(2251);
-            images_shieldmagnetic_334_7_0[6] = get_internal_image(456);
-            images_shieldmagnetic_334_8_0[0] = get_internal_image(456);
-            images_shieldmagnetic_334_8_0[1] = get_internal_image(2786);
-            images_shieldmagnetic_334_8_0[2] = get_internal_image(2787);
-            images_shieldmagnetic_334_8_0[3] = get_internal_image(2788);
-            images_shieldmagnetic_334_8_0[4] = get_internal_image(2789);
-            images_shieldmagnetic_334_8_0[5] = get_internal_image(2790);
-            images_shieldmagnetic_334_8_0[6] = get_internal_image(2811);
+            images_shieldmagnetic_334_0_0[15] = get_internal_image(289);
+            images_shieldmagnetic_334_0_0[16] = get_internal_image(274);
+            images_shieldmagnetic_334_0_0[17] = get_internal_image(293);
+            images_shieldmagnetic_334_4_0[0] = get_internal_image(454);
+            images_shieldmagnetic_334_4_0[1] = get_internal_image(2781);
+            images_shieldmagnetic_334_4_0[2] = get_internal_image(2782);
+            images_shieldmagnetic_334_4_0[3] = get_internal_image(2783);
+            images_shieldmagnetic_334_4_0[4] = get_internal_image(2784);
+            images_shieldmagnetic_334_4_0[5] = get_internal_image(2785);
+            images_shieldmagnetic_334_4_0[6] = get_internal_image(2802);
+            images_shieldmagnetic_334_7_0[0] = get_internal_image(563);
+            images_shieldmagnetic_334_7_0[1] = get_internal_image(1259);
+            images_shieldmagnetic_334_7_0[2] = get_internal_image(1260);
+            images_shieldmagnetic_334_7_0[3] = get_internal_image(1262);
+            images_shieldmagnetic_334_7_0[4] = get_internal_image(2147);
+            images_shieldmagnetic_334_7_0[5] = get_internal_image(2248);
+            images_shieldmagnetic_334_7_0[6] = get_internal_image(454);
+            images_shieldmagnetic_334_8_0[0] = get_internal_image(454);
+            images_shieldmagnetic_334_8_0[1] = get_internal_image(2781);
+            images_shieldmagnetic_334_8_0[2] = get_internal_image(2782);
+            images_shieldmagnetic_334_8_0[3] = get_internal_image(2783);
+            images_shieldmagnetic_334_8_0[4] = get_internal_image(2784);
+            images_shieldmagnetic_334_8_0[5] = get_internal_image(2785);
+            images_shieldmagnetic_334_8_0[6] = get_internal_image(2802);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1291,35 +1712,35 @@ public:
         this->animations = &anim_shieldwater_335;
         if (!anim_shieldwater_335_initialized) {
             anim_shieldwater_335_initialized = true;
-            images_shieldwater_335_0_0[0] = get_internal_image(277);
-            images_shieldwater_335_0_0[1] = get_internal_image(277);
-            images_shieldwater_335_0_0[2] = get_internal_image(976);
-            images_shieldwater_335_0_0[3] = get_internal_image(999);
-            images_shieldwater_335_0_0[4] = get_internal_image(1025);
-            images_shieldwater_335_0_0[5] = get_internal_image(1025);
-            images_shieldwater_335_0_0[6] = get_internal_image(999);
-            images_shieldwater_335_0_0[7] = get_internal_image(976);
-            images_shieldwater_335_4_0[0] = get_internal_image(456);
-            images_shieldwater_335_4_0[1] = get_internal_image(2786);
-            images_shieldwater_335_4_0[2] = get_internal_image(2787);
-            images_shieldwater_335_4_0[3] = get_internal_image(2788);
-            images_shieldwater_335_4_0[4] = get_internal_image(2789);
-            images_shieldwater_335_4_0[5] = get_internal_image(2790);
-            images_shieldwater_335_4_0[6] = get_internal_image(2811);
-            images_shieldwater_335_7_0[0] = get_internal_image(566);
-            images_shieldwater_335_7_0[1] = get_internal_image(1261);
-            images_shieldwater_335_7_0[2] = get_internal_image(1262);
-            images_shieldwater_335_7_0[3] = get_internal_image(1264);
-            images_shieldwater_335_7_0[4] = get_internal_image(2150);
-            images_shieldwater_335_7_0[5] = get_internal_image(2251);
-            images_shieldwater_335_7_0[6] = get_internal_image(456);
-            images_shieldwater_335_8_0[0] = get_internal_image(456);
-            images_shieldwater_335_8_0[1] = get_internal_image(2786);
-            images_shieldwater_335_8_0[2] = get_internal_image(2787);
-            images_shieldwater_335_8_0[3] = get_internal_image(2788);
-            images_shieldwater_335_8_0[4] = get_internal_image(2789);
-            images_shieldwater_335_8_0[5] = get_internal_image(2790);
-            images_shieldwater_335_8_0[6] = get_internal_image(2811);
+            images_shieldwater_335_0_0[0] = get_internal_image(275);
+            images_shieldwater_335_0_0[1] = get_internal_image(275);
+            images_shieldwater_335_0_0[2] = get_internal_image(974);
+            images_shieldwater_335_0_0[3] = get_internal_image(997);
+            images_shieldwater_335_0_0[4] = get_internal_image(1023);
+            images_shieldwater_335_0_0[5] = get_internal_image(1023);
+            images_shieldwater_335_0_0[6] = get_internal_image(997);
+            images_shieldwater_335_0_0[7] = get_internal_image(974);
+            images_shieldwater_335_4_0[0] = get_internal_image(454);
+            images_shieldwater_335_4_0[1] = get_internal_image(2781);
+            images_shieldwater_335_4_0[2] = get_internal_image(2782);
+            images_shieldwater_335_4_0[3] = get_internal_image(2783);
+            images_shieldwater_335_4_0[4] = get_internal_image(2784);
+            images_shieldwater_335_4_0[5] = get_internal_image(2785);
+            images_shieldwater_335_4_0[6] = get_internal_image(2802);
+            images_shieldwater_335_7_0[0] = get_internal_image(563);
+            images_shieldwater_335_7_0[1] = get_internal_image(1259);
+            images_shieldwater_335_7_0[2] = get_internal_image(1260);
+            images_shieldwater_335_7_0[3] = get_internal_image(1262);
+            images_shieldwater_335_7_0[4] = get_internal_image(2147);
+            images_shieldwater_335_7_0[5] = get_internal_image(2248);
+            images_shieldwater_335_7_0[6] = get_internal_image(454);
+            images_shieldwater_335_8_0[0] = get_internal_image(454);
+            images_shieldwater_335_8_0[1] = get_internal_image(2781);
+            images_shieldwater_335_8_0[2] = get_internal_image(2782);
+            images_shieldwater_335_8_0[3] = get_internal_image(2783);
+            images_shieldwater_335_8_0[4] = get_internal_image(2784);
+            images_shieldwater_335_8_0[5] = get_internal_image(2785);
+            images_shieldwater_335_8_0[6] = get_internal_image(2802);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1334,8 +1755,8 @@ FrameObject * create_shieldwater_335(int x, int y)
 {
     return new (Active::pool.create()) ShieldWater_335(x, y);
 }
-static Image* images_effectsdebris_336_0_0[161];
-static Direction direction_effectsdebris_336_0_0 = {0, 0, 0, 0, 1, images_effectsdebris_336_0_0, 161};
+static Image* images_effectsdebris_336_0_0[166];
+static Direction direction_effectsdebris_336_0_0 = {0, 0, 0, 0, 1, images_effectsdebris_336_0_0, 166};
 static Animation anim_effectsdebris_336_0 = {&direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, NULL, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0, &direction_effectsdebris_336_0_0};
 static Image* images_effectsdebris_336_5_0[1];
 static Direction direction_effectsdebris_336_5_0 = {0, 0, 0, 0, -1, images_effectsdebris_336_5_0, 1};
@@ -1355,168 +1776,173 @@ public:
         this->animations = &anim_effectsdebris_336;
         if (!anim_effectsdebris_336_initialized) {
             anim_effectsdebris_336_initialized = true;
-            images_effectsdebris_336_0_0[0] = get_internal_image(520);
-            images_effectsdebris_336_0_0[1] = get_internal_image(520);
-            images_effectsdebris_336_0_0[2] = get_internal_image(913);
-            images_effectsdebris_336_0_0[3] = get_internal_image(914);
-            images_effectsdebris_336_0_0[4] = get_internal_image(915);
-            images_effectsdebris_336_0_0[5] = get_internal_image(916);
-            images_effectsdebris_336_0_0[6] = get_internal_image(520);
-            images_effectsdebris_336_0_0[7] = get_internal_image(1343);
-            images_effectsdebris_336_0_0[8] = get_internal_image(1327);
-            images_effectsdebris_336_0_0[9] = get_internal_image(1345);
-            images_effectsdebris_336_0_0[10] = get_internal_image(1344);
-            images_effectsdebris_336_0_0[11] = get_internal_image(520);
-            images_effectsdebris_336_0_0[12] = get_internal_image(917);
-            images_effectsdebris_336_0_0[13] = get_internal_image(919);
-            images_effectsdebris_336_0_0[14] = get_internal_image(911);
-            images_effectsdebris_336_0_0[15] = get_internal_image(1010);
-            images_effectsdebris_336_0_0[16] = get_internal_image(2212);
-            images_effectsdebris_336_0_0[17] = get_internal_image(2169);
-            images_effectsdebris_336_0_0[18] = get_internal_image(2166);
-            images_effectsdebris_336_0_0[19] = get_internal_image(2213);
-            images_effectsdebris_336_0_0[20] = get_internal_image(2216);
-            images_effectsdebris_336_0_0[21] = get_internal_image(520);
-            images_effectsdebris_336_0_0[22] = get_internal_image(3380);
-            images_effectsdebris_336_0_0[23] = get_internal_image(3372);
-            images_effectsdebris_336_0_0[24] = get_internal_image(3384);
-            images_effectsdebris_336_0_0[25] = get_internal_image(3386);
-            images_effectsdebris_336_0_0[26] = get_internal_image(3114);
-            images_effectsdebris_336_0_0[27] = get_internal_image(3115);
-            images_effectsdebris_336_0_0[28] = get_internal_image(3116);
-            images_effectsdebris_336_0_0[29] = get_internal_image(3117);
-            images_effectsdebris_336_0_0[30] = get_internal_image(3107);
-            images_effectsdebris_336_0_0[31] = get_internal_image(183);
+            images_effectsdebris_336_0_0[0] = get_internal_image(517);
+            images_effectsdebris_336_0_0[1] = get_internal_image(517);
+            images_effectsdebris_336_0_0[2] = get_internal_image(911);
+            images_effectsdebris_336_0_0[3] = get_internal_image(912);
+            images_effectsdebris_336_0_0[4] = get_internal_image(913);
+            images_effectsdebris_336_0_0[5] = get_internal_image(914);
+            images_effectsdebris_336_0_0[6] = get_internal_image(517);
+            images_effectsdebris_336_0_0[7] = get_internal_image(1341);
+            images_effectsdebris_336_0_0[8] = get_internal_image(1325);
+            images_effectsdebris_336_0_0[9] = get_internal_image(1343);
+            images_effectsdebris_336_0_0[10] = get_internal_image(1342);
+            images_effectsdebris_336_0_0[11] = get_internal_image(517);
+            images_effectsdebris_336_0_0[12] = get_internal_image(915);
+            images_effectsdebris_336_0_0[13] = get_internal_image(917);
+            images_effectsdebris_336_0_0[14] = get_internal_image(909);
+            images_effectsdebris_336_0_0[15] = get_internal_image(1008);
+            images_effectsdebris_336_0_0[16] = get_internal_image(2209);
+            images_effectsdebris_336_0_0[17] = get_internal_image(2166);
+            images_effectsdebris_336_0_0[18] = get_internal_image(2163);
+            images_effectsdebris_336_0_0[19] = get_internal_image(2210);
+            images_effectsdebris_336_0_0[20] = get_internal_image(2213);
+            images_effectsdebris_336_0_0[21] = get_internal_image(517);
+            images_effectsdebris_336_0_0[22] = get_internal_image(3372);
+            images_effectsdebris_336_0_0[23] = get_internal_image(3364);
+            images_effectsdebris_336_0_0[24] = get_internal_image(3376);
+            images_effectsdebris_336_0_0[25] = get_internal_image(3378);
+            images_effectsdebris_336_0_0[26] = get_internal_image(3107);
+            images_effectsdebris_336_0_0[27] = get_internal_image(3108);
+            images_effectsdebris_336_0_0[28] = get_internal_image(3109);
+            images_effectsdebris_336_0_0[29] = get_internal_image(3110);
+            images_effectsdebris_336_0_0[30] = get_internal_image(3100);
+            images_effectsdebris_336_0_0[31] = get_internal_image(182);
             images_effectsdebris_336_0_0[32] = get_internal_image(126);
-            images_effectsdebris_336_0_0[33] = get_internal_image(255);
-            images_effectsdebris_336_0_0[34] = get_internal_image(249);
-            images_effectsdebris_336_0_0[35] = get_internal_image(249);
-            images_effectsdebris_336_0_0[36] = get_internal_image(188);
-            images_effectsdebris_336_0_0[37] = get_internal_image(1566);
-            images_effectsdebris_336_0_0[38] = get_internal_image(1876);
-            images_effectsdebris_336_0_0[39] = get_internal_image(1750);
-            images_effectsdebris_336_0_0[40] = get_internal_image(1751);
-            images_effectsdebris_336_0_0[41] = get_internal_image(5854);
-            images_effectsdebris_336_0_0[42] = get_internal_image(5853);
-            images_effectsdebris_336_0_0[43] = get_internal_image(5917);
-            images_effectsdebris_336_0_0[44] = get_internal_image(6267);
-            images_effectsdebris_336_0_0[45] = get_internal_image(2212);
-            images_effectsdebris_336_0_0[46] = get_internal_image(6728);
-            images_effectsdebris_336_0_0[47] = get_internal_image(6727);
-            images_effectsdebris_336_0_0[48] = get_internal_image(6732);
-            images_effectsdebris_336_0_0[49] = get_internal_image(6733);
-            images_effectsdebris_336_0_0[50] = get_internal_image(2212);
-            images_effectsdebris_336_0_0[51] = get_internal_image(2924);
-            images_effectsdebris_336_0_0[52] = get_internal_image(2926);
-            images_effectsdebris_336_0_0[53] = get_internal_image(2927);
-            images_effectsdebris_336_0_0[54] = get_internal_image(2906);
-            images_effectsdebris_336_0_0[55] = get_internal_image(2540);
-            images_effectsdebris_336_0_0[56] = get_internal_image(1370);
-            images_effectsdebris_336_0_0[57] = get_internal_image(1517);
-            images_effectsdebris_336_0_0[58] = get_internal_image(1525);
-            images_effectsdebris_336_0_0[59] = get_internal_image(1542);
-            images_effectsdebris_336_0_0[60] = get_internal_image(1990);
-            images_effectsdebris_336_0_0[61] = get_internal_image(1047);
-            images_effectsdebris_336_0_0[62] = get_internal_image(1265);
-            images_effectsdebris_336_0_0[63] = get_internal_image(8129);
-            images_effectsdebris_336_0_0[64] = get_internal_image(8120);
-            images_effectsdebris_336_0_0[65] = get_internal_image(8130);
-            images_effectsdebris_336_0_0[66] = get_internal_image(8942);
-            images_effectsdebris_336_0_0[67] = get_internal_image(8937);
-            images_effectsdebris_336_0_0[68] = get_internal_image(8938);
-            images_effectsdebris_336_0_0[69] = get_internal_image(8943);
-            images_effectsdebris_336_0_0[70] = get_internal_image(520);
-            images_effectsdebris_336_0_0[71] = get_internal_image(5847);
-            images_effectsdebris_336_0_0[72] = get_internal_image(5848);
+            images_effectsdebris_336_0_0[33] = get_internal_image(254);
+            images_effectsdebris_336_0_0[34] = get_internal_image(248);
+            images_effectsdebris_336_0_0[35] = get_internal_image(248);
+            images_effectsdebris_336_0_0[36] = get_internal_image(187);
+            images_effectsdebris_336_0_0[37] = get_internal_image(1564);
+            images_effectsdebris_336_0_0[38] = get_internal_image(1874);
+            images_effectsdebris_336_0_0[39] = get_internal_image(1748);
+            images_effectsdebris_336_0_0[40] = get_internal_image(1749);
+            images_effectsdebris_336_0_0[41] = get_internal_image(5851);
+            images_effectsdebris_336_0_0[42] = get_internal_image(5850);
+            images_effectsdebris_336_0_0[43] = get_internal_image(5908);
+            images_effectsdebris_336_0_0[44] = get_internal_image(6256);
+            images_effectsdebris_336_0_0[45] = get_internal_image(2209);
+            images_effectsdebris_336_0_0[46] = get_internal_image(6714);
+            images_effectsdebris_336_0_0[47] = get_internal_image(6713);
+            images_effectsdebris_336_0_0[48] = get_internal_image(6718);
+            images_effectsdebris_336_0_0[49] = get_internal_image(6719);
+            images_effectsdebris_336_0_0[50] = get_internal_image(2209);
+            images_effectsdebris_336_0_0[51] = get_internal_image(2915);
+            images_effectsdebris_336_0_0[52] = get_internal_image(2917);
+            images_effectsdebris_336_0_0[53] = get_internal_image(2918);
+            images_effectsdebris_336_0_0[54] = get_internal_image(2897);
+            images_effectsdebris_336_0_0[55] = get_internal_image(2535);
+            images_effectsdebris_336_0_0[56] = get_internal_image(1368);
+            images_effectsdebris_336_0_0[57] = get_internal_image(1515);
+            images_effectsdebris_336_0_0[58] = get_internal_image(1523);
+            images_effectsdebris_336_0_0[59] = get_internal_image(1540);
+            images_effectsdebris_336_0_0[60] = get_internal_image(1989);
+            images_effectsdebris_336_0_0[61] = get_internal_image(1045);
+            images_effectsdebris_336_0_0[62] = get_internal_image(1263);
+            images_effectsdebris_336_0_0[63] = get_internal_image(8077);
+            images_effectsdebris_336_0_0[64] = get_internal_image(8068);
+            images_effectsdebris_336_0_0[65] = get_internal_image(8078);
+            images_effectsdebris_336_0_0[66] = get_internal_image(8986);
+            images_effectsdebris_336_0_0[67] = get_internal_image(8981);
+            images_effectsdebris_336_0_0[68] = get_internal_image(8982);
+            images_effectsdebris_336_0_0[69] = get_internal_image(8987);
+            images_effectsdebris_336_0_0[70] = get_internal_image(517);
+            images_effectsdebris_336_0_0[71] = get_internal_image(5844);
+            images_effectsdebris_336_0_0[72] = get_internal_image(5845);
             images_effectsdebris_336_0_0[73] = get_internal_image(5046);
             images_effectsdebris_336_0_0[74] = get_internal_image(5049);
-            images_effectsdebris_336_0_0[75] = get_internal_image(520);
-            images_effectsdebris_336_0_0[76] = get_internal_image(4519);
+            images_effectsdebris_336_0_0[75] = get_internal_image(517);
+            images_effectsdebris_336_0_0[76] = get_internal_image(4522);
             images_effectsdebris_336_0_0[77] = get_internal_image(4926);
             images_effectsdebris_336_0_0[78] = get_internal_image(4928);
             images_effectsdebris_336_0_0[79] = get_internal_image(4991);
             images_effectsdebris_336_0_0[80] = get_internal_image(4996);
-            images_effectsdebris_336_0_0[81] = get_internal_image(5420);
-            images_effectsdebris_336_0_0[82] = get_internal_image(5468);
-            images_effectsdebris_336_0_0[83] = get_internal_image(5463);
-            images_effectsdebris_336_0_0[84] = get_internal_image(5467);
-            images_effectsdebris_336_0_0[85] = get_internal_image(5460);
-            images_effectsdebris_336_0_0[86] = get_internal_image(927);
-            images_effectsdebris_336_0_0[87] = get_internal_image(929);
-            images_effectsdebris_336_0_0[88] = get_internal_image(928);
-            images_effectsdebris_336_0_0[89] = get_internal_image(937);
-            images_effectsdebris_336_0_0[90] = get_internal_image(943);
-            images_effectsdebris_336_0_0[91] = get_internal_image(1496);
-            images_effectsdebris_336_0_0[92] = get_internal_image(1526);
-            images_effectsdebris_336_0_0[93] = get_internal_image(1527);
-            images_effectsdebris_336_0_0[94] = get_internal_image(1544);
-            images_effectsdebris_336_0_0[95] = get_internal_image(1598);
-            images_effectsdebris_336_0_0[96] = get_internal_image(520);
-            images_effectsdebris_336_0_0[97] = get_internal_image(8731);
-            images_effectsdebris_336_0_0[98] = get_internal_image(8561);
-            images_effectsdebris_336_0_0[99] = get_internal_image(8889);
-            images_effectsdebris_336_0_0[100] = get_internal_image(8896);
-            images_effectsdebris_336_0_0[101] = get_internal_image(520);
-            images_effectsdebris_336_0_0[102] = get_internal_image(9384);
-            images_effectsdebris_336_0_0[103] = get_internal_image(2473);
-            images_effectsdebris_336_0_0[104] = get_internal_image(9392);
-            images_effectsdebris_336_0_0[105] = get_internal_image(9568);
-            images_effectsdebris_336_0_0[106] = get_internal_image(520);
-            images_effectsdebris_336_0_0[107] = get_internal_image(10582);
-            images_effectsdebris_336_0_0[108] = get_internal_image(10583);
-            images_effectsdebris_336_0_0[109] = get_internal_image(10584);
-            images_effectsdebris_336_0_0[110] = get_internal_image(10585);
+            images_effectsdebris_336_0_0[81] = get_internal_image(5415);
+            images_effectsdebris_336_0_0[82] = get_internal_image(5464);
+            images_effectsdebris_336_0_0[83] = get_internal_image(5459);
+            images_effectsdebris_336_0_0[84] = get_internal_image(5463);
+            images_effectsdebris_336_0_0[85] = get_internal_image(5456);
+            images_effectsdebris_336_0_0[86] = get_internal_image(925);
+            images_effectsdebris_336_0_0[87] = get_internal_image(927);
+            images_effectsdebris_336_0_0[88] = get_internal_image(926);
+            images_effectsdebris_336_0_0[89] = get_internal_image(935);
+            images_effectsdebris_336_0_0[90] = get_internal_image(941);
+            images_effectsdebris_336_0_0[91] = get_internal_image(1494);
+            images_effectsdebris_336_0_0[92] = get_internal_image(1524);
+            images_effectsdebris_336_0_0[93] = get_internal_image(1525);
+            images_effectsdebris_336_0_0[94] = get_internal_image(1542);
+            images_effectsdebris_336_0_0[95] = get_internal_image(1596);
+            images_effectsdebris_336_0_0[96] = get_internal_image(517);
+            images_effectsdebris_336_0_0[97] = get_internal_image(8749);
+            images_effectsdebris_336_0_0[98] = get_internal_image(8569);
+            images_effectsdebris_336_0_0[99] = get_internal_image(8933);
+            images_effectsdebris_336_0_0[100] = get_internal_image(8940);
+            images_effectsdebris_336_0_0[101] = get_internal_image(517);
+            images_effectsdebris_336_0_0[102] = get_internal_image(9428);
+            images_effectsdebris_336_0_0[103] = get_internal_image(2470);
+            images_effectsdebris_336_0_0[104] = get_internal_image(9436);
+            images_effectsdebris_336_0_0[105] = get_internal_image(9612);
+            images_effectsdebris_336_0_0[106] = get_internal_image(517);
+            images_effectsdebris_336_0_0[107] = get_internal_image(10626);
+            images_effectsdebris_336_0_0[108] = get_internal_image(10627);
+            images_effectsdebris_336_0_0[109] = get_internal_image(10628);
+            images_effectsdebris_336_0_0[110] = get_internal_image(10629);
             images_effectsdebris_336_0_0[111] = get_internal_image(117);
             images_effectsdebris_336_0_0[112] = get_internal_image(109);
             images_effectsdebris_336_0_0[113] = get_internal_image(118);
             images_effectsdebris_336_0_0[114] = get_internal_image(141);
-            images_effectsdebris_336_0_0[115] = get_internal_image(1162);
-            images_effectsdebris_336_0_0[116] = get_internal_image(10978);
-            images_effectsdebris_336_0_0[117] = get_internal_image(10979);
-            images_effectsdebris_336_0_0[118] = get_internal_image(10983);
-            images_effectsdebris_336_0_0[119] = get_internal_image(10986);
-            images_effectsdebris_336_0_0[120] = get_internal_image(10988);
-            images_effectsdebris_336_0_0[121] = get_internal_image(520);
-            images_effectsdebris_336_0_0[122] = get_internal_image(10927);
-            images_effectsdebris_336_0_0[123] = get_internal_image(5879);
-            images_effectsdebris_336_0_0[124] = get_internal_image(5878);
-            images_effectsdebris_336_0_0[125] = get_internal_image(5880);
-            images_effectsdebris_336_0_0[126] = get_internal_image(520);
-            images_effectsdebris_336_0_0[127] = get_internal_image(11225);
-            images_effectsdebris_336_0_0[128] = get_internal_image(11222);
-            images_effectsdebris_336_0_0[129] = get_internal_image(11226);
-            images_effectsdebris_336_0_0[130] = get_internal_image(11227);
-            images_effectsdebris_336_0_0[131] = get_internal_image(6221);
-            images_effectsdebris_336_0_0[132] = get_internal_image(11209);
-            images_effectsdebris_336_0_0[133] = get_internal_image(7134);
-            images_effectsdebris_336_0_0[134] = get_internal_image(10545);
-            images_effectsdebris_336_0_0[135] = get_internal_image(11846);
-            images_effectsdebris_336_0_0[136] = get_internal_image(520);
-            images_effectsdebris_336_0_0[137] = get_internal_image(500);
-            images_effectsdebris_336_0_0[138] = get_internal_image(501);
-            images_effectsdebris_336_0_0[139] = get_internal_image(434);
-            images_effectsdebris_336_0_0[140] = get_internal_image(504);
-            images_effectsdebris_336_0_0[141] = get_internal_image(12660);
-            images_effectsdebris_336_0_0[142] = get_internal_image(12661);
-            images_effectsdebris_336_0_0[143] = get_internal_image(12662);
-            images_effectsdebris_336_0_0[144] = get_internal_image(12663);
-            images_effectsdebris_336_0_0[145] = get_internal_image(520);
-            images_effectsdebris_336_0_0[146] = get_internal_image(12659);
-            images_effectsdebris_336_0_0[147] = get_internal_image(12664);
-            images_effectsdebris_336_0_0[148] = get_internal_image(12594);
-            images_effectsdebris_336_0_0[149] = get_internal_image(12665);
-            images_effectsdebris_336_0_0[150] = get_internal_image(12668);
-            images_effectsdebris_336_0_0[151] = get_internal_image(13781);
-            images_effectsdebris_336_0_0[152] = get_internal_image(13780);
-            images_effectsdebris_336_0_0[153] = get_internal_image(13783);
-            images_effectsdebris_336_0_0[154] = get_internal_image(13782);
-            images_effectsdebris_336_0_0[155] = get_internal_image(13785);
-            images_effectsdebris_336_0_0[156] = get_internal_image(3059);
-            images_effectsdebris_336_0_0[157] = get_internal_image(212);
+            images_effectsdebris_336_0_0[115] = get_internal_image(1160);
+            images_effectsdebris_336_0_0[116] = get_internal_image(11022);
+            images_effectsdebris_336_0_0[117] = get_internal_image(11023);
+            images_effectsdebris_336_0_0[118] = get_internal_image(11027);
+            images_effectsdebris_336_0_0[119] = get_internal_image(11030);
+            images_effectsdebris_336_0_0[120] = get_internal_image(11032);
+            images_effectsdebris_336_0_0[121] = get_internal_image(517);
+            images_effectsdebris_336_0_0[122] = get_internal_image(10971);
+            images_effectsdebris_336_0_0[123] = get_internal_image(5876);
+            images_effectsdebris_336_0_0[124] = get_internal_image(5875);
+            images_effectsdebris_336_0_0[125] = get_internal_image(5877);
+            images_effectsdebris_336_0_0[126] = get_internal_image(517);
+            images_effectsdebris_336_0_0[127] = get_internal_image(11255);
+            images_effectsdebris_336_0_0[128] = get_internal_image(11253);
+            images_effectsdebris_336_0_0[129] = get_internal_image(11256);
+            images_effectsdebris_336_0_0[130] = get_internal_image(11257);
+            images_effectsdebris_336_0_0[131] = get_internal_image(6210);
+            images_effectsdebris_336_0_0[132] = get_internal_image(11243);
+            images_effectsdebris_336_0_0[133] = get_internal_image(7120);
+            images_effectsdebris_336_0_0[134] = get_internal_image(10589);
+            images_effectsdebris_336_0_0[135] = get_internal_image(11876);
+            images_effectsdebris_336_0_0[136] = get_internal_image(517);
+            images_effectsdebris_336_0_0[137] = get_internal_image(498);
+            images_effectsdebris_336_0_0[138] = get_internal_image(499);
+            images_effectsdebris_336_0_0[139] = get_internal_image(432);
+            images_effectsdebris_336_0_0[140] = get_internal_image(502);
+            images_effectsdebris_336_0_0[141] = get_internal_image(12690);
+            images_effectsdebris_336_0_0[142] = get_internal_image(12691);
+            images_effectsdebris_336_0_0[143] = get_internal_image(12692);
+            images_effectsdebris_336_0_0[144] = get_internal_image(12693);
+            images_effectsdebris_336_0_0[145] = get_internal_image(517);
+            images_effectsdebris_336_0_0[146] = get_internal_image(12689);
+            images_effectsdebris_336_0_0[147] = get_internal_image(12694);
+            images_effectsdebris_336_0_0[148] = get_internal_image(12624);
+            images_effectsdebris_336_0_0[149] = get_internal_image(12695);
+            images_effectsdebris_336_0_0[150] = get_internal_image(12698);
+            images_effectsdebris_336_0_0[151] = get_internal_image(13839);
+            images_effectsdebris_336_0_0[152] = get_internal_image(13838);
+            images_effectsdebris_336_0_0[153] = get_internal_image(13841);
+            images_effectsdebris_336_0_0[154] = get_internal_image(13840);
+            images_effectsdebris_336_0_0[155] = get_internal_image(13843);
+            images_effectsdebris_336_0_0[156] = get_internal_image(3052);
+            images_effectsdebris_336_0_0[157] = get_internal_image(211);
             images_effectsdebris_336_0_0[158] = get_internal_image(41);
-            images_effectsdebris_336_0_0[159] = get_internal_image(4163);
-            images_effectsdebris_336_0_0[160] = get_internal_image(4162);
-            images_effectsdebris_336_5_0[0] = get_internal_image(5960);
+            images_effectsdebris_336_0_0[159] = get_internal_image(4160);
+            images_effectsdebris_336_0_0[160] = get_internal_image(4159);
+            images_effectsdebris_336_0_0[161] = get_internal_image(517);
+            images_effectsdebris_336_0_0[162] = get_internal_image(16872);
+            images_effectsdebris_336_0_0[163] = get_internal_image(16873);
+            images_effectsdebris_336_0_0[164] = get_internal_image(13343);
+            images_effectsdebris_336_0_0[165] = get_internal_image(13384);
+            images_effectsdebris_336_5_0[0] = get_internal_image(5951);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1572,76 +1998,76 @@ public:
         this->animations = &anim_playerprojectile_337;
         if (!anim_playerprojectile_337_initialized) {
             anim_playerprojectile_337_initialized = true;
-            images_playerprojectile_337_0_0[0] = get_internal_image(7590);
-            images_playerprojectile_337_0_0[1] = get_internal_image(1475);
-            images_playerprojectile_337_0_0[2] = get_internal_image(1488);
-            images_playerprojectile_337_0_0[3] = get_internal_image(1460);
-            images_playerprojectile_337_0_0[4] = get_internal_image(1791);
-            images_playerprojectile_337_0_0[5] = get_internal_image(1902);
-            images_playerprojectile_337_0_0[6] = get_internal_image(1900);
-            images_playerprojectile_337_0_0[7] = get_internal_image(1901);
-            images_playerprojectile_337_0_0[8] = get_internal_image(1905);
-            images_playerprojectile_337_0_0[9] = get_internal_image(1906);
-            images_playerprojectile_337_0_0[10] = get_internal_image(1907);
-            images_playerprojectile_337_0_0[11] = get_internal_image(1908);
-            images_playerprojectile_337_0_0[12] = get_internal_image(1909);
-            images_playerprojectile_337_7_0[0] = get_internal_image(5256);
-            images_playerprojectile_337_8_0[0] = get_internal_image(13907);
-            images_playerprojectile_337_8_0[1] = get_internal_image(13911);
-            images_playerprojectile_337_8_0[2] = get_internal_image(13912);
-            images_playerprojectile_337_8_0[3] = get_internal_image(13908);
-            images_playerprojectile_337_8_0[4] = get_internal_image(13913);
-            images_playerprojectile_337_8_0[5] = get_internal_image(13614);
-            images_playerprojectile_337_8_0[6] = get_internal_image(13022);
-            images_playerprojectile_337_8_0[7] = get_internal_image(13909);
-            images_playerprojectile_337_8_8[0] = get_internal_image(7606);
-            images_playerprojectile_337_8_8[1] = get_internal_image(7605);
-            images_playerprojectile_337_8_8[2] = get_internal_image(7604);
-            images_playerprojectile_337_8_8[3] = get_internal_image(7603);
-            images_playerprojectile_337_9_0[0] = get_internal_image(2767);
-            images_playerprojectile_337_9_0[1] = get_internal_image(3168);
-            images_playerprojectile_337_9_0[2] = get_internal_image(3169);
-            images_playerprojectile_337_9_0[3] = get_internal_image(3170);
-            images_playerprojectile_337_9_0[4] = get_internal_image(3575);
-            images_playerprojectile_337_10_0[0] = get_internal_image(1950);
-            images_playerprojectile_337_10_0[1] = get_internal_image(4427);
-            images_playerprojectile_337_10_0[2] = get_internal_image(8126);
-            images_playerprojectile_337_10_0[3] = get_internal_image(3475);
-            images_playerprojectile_337_10_0[4] = get_internal_image(2065);
-            images_playerprojectile_337_10_0[5] = get_internal_image(4837);
-            images_playerprojectile_337_10_0[6] = get_internal_image(3477);
-            images_playerprojectile_337_10_0[7] = get_internal_image(3463);
-            images_playerprojectile_337_10_0[8] = get_internal_image(3764);
-            images_playerprojectile_337_10_0[9] = get_internal_image(4061);
-            images_playerprojectile_337_10_0[10] = get_internal_image(4062);
-            images_playerprojectile_337_10_0[11] = get_internal_image(2060);
-            images_playerprojectile_337_10_0[12] = get_internal_image(3273);
-            images_playerprojectile_337_10_0[13] = get_internal_image(3266);
-            images_playerprojectile_337_10_0[14] = get_internal_image(3267);
-            images_playerprojectile_337_10_0[15] = get_internal_image(3268);
-            images_playerprojectile_337_10_0[16] = get_internal_image(3264);
-            images_playerprojectile_337_10_0[17] = get_internal_image(3269);
-            images_playerprojectile_337_10_0[18] = get_internal_image(3274);
-            images_playerprojectile_337_10_0[19] = get_internal_image(3270);
-            images_playerprojectile_337_10_0[20] = get_internal_image(3275);
-            images_playerprojectile_337_10_0[21] = get_internal_image(3276);
-            images_playerprojectile_337_10_0[22] = get_internal_image(1967);
-            images_playerprojectile_337_10_0[23] = get_internal_image(2066);
-            images_playerprojectile_337_10_0[24] = get_internal_image(3581);
-            images_playerprojectile_337_10_0[25] = get_internal_image(4058);
-            images_playerprojectile_337_10_0[26] = get_internal_image(4063);
-            images_playerprojectile_337_10_0[27] = get_internal_image(4431);
-            images_playerprojectile_337_10_0[28] = get_internal_image(2064);
-            images_playerprojectile_337_10_0[29] = get_internal_image(5294);
-            images_playerprojectile_337_10_0[30] = get_internal_image(3483);
-            images_playerprojectile_337_10_0[31] = get_internal_image(7572);
-            images_playerprojectile_337_10_0[32] = get_internal_image(7277);
-            images_playerprojectile_337_10_0[33] = get_internal_image(2063);
-            images_playerprojectile_337_10_8[0] = get_internal_image(8061);
-            images_playerprojectile_337_10_8[1] = get_internal_image(6770);
-            images_playerprojectile_337_10_8[2] = get_internal_image(4066);
-            images_playerprojectile_337_10_8[3] = get_internal_image(4065);
-            images_playerprojectile_337_10_8[4] = get_internal_image(1970);
+            images_playerprojectile_337_0_0[0] = get_internal_image(7572);
+            images_playerprojectile_337_0_0[1] = get_internal_image(1473);
+            images_playerprojectile_337_0_0[2] = get_internal_image(1486);
+            images_playerprojectile_337_0_0[3] = get_internal_image(1458);
+            images_playerprojectile_337_0_0[4] = get_internal_image(1789);
+            images_playerprojectile_337_0_0[5] = get_internal_image(1900);
+            images_playerprojectile_337_0_0[6] = get_internal_image(1898);
+            images_playerprojectile_337_0_0[7] = get_internal_image(1899);
+            images_playerprojectile_337_0_0[8] = get_internal_image(1903);
+            images_playerprojectile_337_0_0[9] = get_internal_image(1904);
+            images_playerprojectile_337_0_0[10] = get_internal_image(1905);
+            images_playerprojectile_337_0_0[11] = get_internal_image(1906);
+            images_playerprojectile_337_0_0[12] = get_internal_image(1907);
+            images_playerprojectile_337_7_0[0] = get_internal_image(5251);
+            images_playerprojectile_337_8_0[0] = get_internal_image(13966);
+            images_playerprojectile_337_8_0[1] = get_internal_image(13970);
+            images_playerprojectile_337_8_0[2] = get_internal_image(13971);
+            images_playerprojectile_337_8_0[3] = get_internal_image(13967);
+            images_playerprojectile_337_8_0[4] = get_internal_image(13972);
+            images_playerprojectile_337_8_0[5] = get_internal_image(13679);
+            images_playerprojectile_337_8_0[6] = get_internal_image(13052);
+            images_playerprojectile_337_8_0[7] = get_internal_image(13968);
+            images_playerprojectile_337_8_8[0] = get_internal_image(7585);
+            images_playerprojectile_337_8_8[1] = get_internal_image(7584);
+            images_playerprojectile_337_8_8[2] = get_internal_image(7583);
+            images_playerprojectile_337_8_8[3] = get_internal_image(7582);
+            images_playerprojectile_337_9_0[0] = get_internal_image(2762);
+            images_playerprojectile_337_9_0[1] = get_internal_image(3160);
+            images_playerprojectile_337_9_0[2] = get_internal_image(3161);
+            images_playerprojectile_337_9_0[3] = get_internal_image(3162);
+            images_playerprojectile_337_9_0[4] = get_internal_image(3569);
+            images_playerprojectile_337_10_0[0] = get_internal_image(1948);
+            images_playerprojectile_337_10_0[1] = get_internal_image(4428);
+            images_playerprojectile_337_10_0[2] = get_internal_image(8074);
+            images_playerprojectile_337_10_0[3] = get_internal_image(3466);
+            images_playerprojectile_337_10_0[4] = get_internal_image(2064);
+            images_playerprojectile_337_10_0[5] = get_internal_image(4841);
+            images_playerprojectile_337_10_0[6] = get_internal_image(3468);
+            images_playerprojectile_337_10_0[7] = get_internal_image(3454);
+            images_playerprojectile_337_10_0[8] = get_internal_image(3758);
+            images_playerprojectile_337_10_0[9] = get_internal_image(4055);
+            images_playerprojectile_337_10_0[10] = get_internal_image(4056);
+            images_playerprojectile_337_10_0[11] = get_internal_image(2059);
+            images_playerprojectile_337_10_0[12] = get_internal_image(3265);
+            images_playerprojectile_337_10_0[13] = get_internal_image(3258);
+            images_playerprojectile_337_10_0[14] = get_internal_image(3259);
+            images_playerprojectile_337_10_0[15] = get_internal_image(3260);
+            images_playerprojectile_337_10_0[16] = get_internal_image(3256);
+            images_playerprojectile_337_10_0[17] = get_internal_image(3261);
+            images_playerprojectile_337_10_0[18] = get_internal_image(3266);
+            images_playerprojectile_337_10_0[19] = get_internal_image(3262);
+            images_playerprojectile_337_10_0[20] = get_internal_image(3267);
+            images_playerprojectile_337_10_0[21] = get_internal_image(3268);
+            images_playerprojectile_337_10_0[22] = get_internal_image(1965);
+            images_playerprojectile_337_10_0[23] = get_internal_image(2065);
+            images_playerprojectile_337_10_0[24] = get_internal_image(3575);
+            images_playerprojectile_337_10_0[25] = get_internal_image(4052);
+            images_playerprojectile_337_10_0[26] = get_internal_image(4057);
+            images_playerprojectile_337_10_0[27] = get_internal_image(4432);
+            images_playerprojectile_337_10_0[28] = get_internal_image(2063);
+            images_playerprojectile_337_10_0[29] = get_internal_image(5289);
+            images_playerprojectile_337_10_0[30] = get_internal_image(3477);
+            images_playerprojectile_337_10_0[31] = get_internal_image(7554);
+            images_playerprojectile_337_10_0[32] = get_internal_image(7263);
+            images_playerprojectile_337_10_0[33] = get_internal_image(2062);
+            images_playerprojectile_337_10_8[0] = get_internal_image(8009);
+            images_playerprojectile_337_10_8[1] = get_internal_image(6758);
+            images_playerprojectile_337_10_8[2] = get_internal_image(4061);
+            images_playerprojectile_337_10_8[3] = get_internal_image(4059);
+            images_playerprojectile_337_10_8[4] = get_internal_image(1969);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1707,23 +2133,23 @@ public:
         this->animations = &anim_effectsspadeimage_338;
         if (!anim_effectsspadeimage_338_initialized) {
             anim_effectsspadeimage_338_initialized = true;
-            images_effectsspadeimage_338_0_0[0] = get_internal_image(14102);
-            images_effectsspadeimage_338_0_1[0] = get_internal_image(14100);
-            images_effectsspadeimage_338_0_2[0] = get_internal_image(1318);
-            images_effectsspadeimage_338_0_3[0] = get_internal_image(5215);
-            images_effectsspadeimage_338_0_4[0] = get_internal_image(1466);
-            images_effectsspadeimage_338_0_5[0] = get_internal_image(5234);
-            images_effectsspadeimage_338_0_10[0] = get_internal_image(14104);
-            images_effectsspadeimage_338_0_12[0] = get_internal_image(13903);
-            images_effectsspadeimage_338_0_15[0] = get_internal_image(15002);
-            images_effectsspadeimage_338_0_16[0] = get_internal_image(14101);
-            images_effectsspadeimage_338_0_17[0] = get_internal_image(14103);
-            images_effectsspadeimage_338_0_26[0] = get_internal_image(14107);
-            images_effectsspadeimage_338_0_27[0] = get_internal_image(3986);
-            images_effectsspadeimage_338_0_28[0] = get_internal_image(13625);
-            images_effectsspadeimage_338_0_31[0] = get_internal_image(15010);
-            images_effectsspadeimage_338_7_0[0] = get_internal_image(12608);
-            images_effectsspadeimage_338_7_16[0] = get_internal_image(12611);
+            images_effectsspadeimage_338_0_0[0] = get_internal_image(14168);
+            images_effectsspadeimage_338_0_1[0] = get_internal_image(14166);
+            images_effectsspadeimage_338_0_2[0] = get_internal_image(1316);
+            images_effectsspadeimage_338_0_3[0] = get_internal_image(5210);
+            images_effectsspadeimage_338_0_4[0] = get_internal_image(1464);
+            images_effectsspadeimage_338_0_5[0] = get_internal_image(5229);
+            images_effectsspadeimage_338_0_10[0] = get_internal_image(14170);
+            images_effectsspadeimage_338_0_12[0] = get_internal_image(13962);
+            images_effectsspadeimage_338_0_15[0] = get_internal_image(15058);
+            images_effectsspadeimage_338_0_16[0] = get_internal_image(14167);
+            images_effectsspadeimage_338_0_17[0] = get_internal_image(14169);
+            images_effectsspadeimage_338_0_26[0] = get_internal_image(14173);
+            images_effectsspadeimage_338_0_27[0] = get_internal_image(3980);
+            images_effectsspadeimage_338_0_28[0] = get_internal_image(13688);
+            images_effectsspadeimage_338_0_31[0] = get_internal_image(15066);
+            images_effectsspadeimage_338_7_0[0] = get_internal_image(12638);
+            images_effectsspadeimage_338_7_16[0] = get_internal_image(12641);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1757,7 +2183,7 @@ public:
         this->animations = &anim_objectbike_339;
         if (!anim_objectbike_339_initialized) {
             anim_objectbike_339_initialized = true;
-            images_objectbike_339_0_0[0] = get_internal_image(1044);
+            images_objectbike_339_0_0[0] = get_internal_image(1042);
             images_objectbike_339_0_16[0] = get_internal_image(87);
         }
         active_flags |= TRANSPARENT;
@@ -1790,9 +2216,9 @@ public:
         this->animations = &anim_effectscrystalbit_340;
         if (!anim_effectscrystalbit_340_initialized) {
             anim_effectscrystalbit_340_initialized = true;
-            images_effectscrystalbit_340_4_0[0] = get_internal_image(1058);
-            images_effectscrystalbit_340_4_0[1] = get_internal_image(1058);
-            images_effectscrystalbit_340_4_0[2] = get_internal_image(1058);
+            images_effectscrystalbit_340_4_0[0] = get_internal_image(1056);
+            images_effectscrystalbit_340_4_0[1] = get_internal_image(1056);
+            images_effectscrystalbit_340_4_0[2] = get_internal_image(1056);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -1832,11 +2258,11 @@ public:
         this->animations = &anim_monitorcrystals_341;
         if (!anim_monitorcrystals_341_initialized) {
             anim_monitorcrystals_341_initialized = true;
-            images_monitorcrystals_341_0_0[0] = get_internal_image(8702);
-            images_monitorcrystals_341_0_0[1] = get_internal_image(11345);
-            images_monitorcrystals_341_0_0[2] = get_internal_image(11346);
-            images_monitorcrystals_341_0_0[3] = get_internal_image(11347);
-            images_monitorcrystals_341_0_0[4] = get_internal_image(11348);
+            images_monitorcrystals_341_0_0[0] = get_internal_image(8710);
+            images_monitorcrystals_341_0_0[1] = get_internal_image(11375);
+            images_monitorcrystals_341_0_0[2] = get_internal_image(11376);
+            images_monitorcrystals_341_0_0[3] = get_internal_image(11377);
+            images_monitorcrystals_341_0_0[4] = get_internal_image(11378);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1869,7 +2295,7 @@ public:
         this->animations = &anim_monitorwoodshield_342;
         if (!anim_monitorwoodshield_342_initialized) {
             anim_monitorwoodshield_342_initialized = true;
-            images_monitorwoodshield_342_0_0[0] = get_internal_image(11805);
+            images_monitorwoodshield_342_0_0[0] = get_internal_image(11835);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1901,7 +2327,7 @@ public:
         this->animations = &anim_monitorearthshield_343;
         if (!anim_monitorearthshield_343_initialized) {
             anim_monitorearthshield_343_initialized = true;
-            images_monitorearthshield_343_0_0[0] = get_internal_image(11806);
+            images_monitorearthshield_343_0_0[0] = get_internal_image(11836);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1935,8 +2361,8 @@ public:
         this->animations = &anim_monitorwatershield_344;
         if (!anim_monitorwatershield_344_initialized) {
             anim_monitorwatershield_344_initialized = true;
-            images_monitorwatershield_344_0_0[0] = get_internal_image(11814);
-            images_monitorwatershield_344_0_8[0] = get_internal_image(2256);
+            images_monitorwatershield_344_0_0[0] = get_internal_image(11844);
+            images_monitorwatershield_344_0_8[0] = get_internal_image(2253);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -1968,7 +2394,7 @@ public:
         this->animations = &anim_monitorfireshield_345;
         if (!anim_monitorfireshield_345_initialized) {
             anim_monitorfireshield_345_initialized = true;
-            images_monitorfireshield_345_0_0[0] = get_internal_image(11807);
+            images_monitorfireshield_345_0_0[0] = get_internal_image(11837);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2000,7 +2426,7 @@ public:
         this->animations = &anim_monitormetalshield_346;
         if (!anim_monitormetalshield_346_initialized) {
             anim_monitormetalshield_346_initialized = true;
-            images_monitormetalshield_346_0_0[0] = get_internal_image(3229);
+            images_monitormetalshield_346_0_0[0] = get_internal_image(3221);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2014,49 +2440,93 @@ FrameObject * create_monitormetalshield_346(int x, int y)
 {
     return new (Active::pool.create()) MonitorMetalShield_346(x, y);
 }
-static Image* images_monitorbroken_347_0_0[1];
-static Direction direction_monitorbroken_347_0_0 = {0, 50, 50, 0, 1, images_monitorbroken_347_0_0, 1};
-static Image* images_monitorbroken_347_0_1[6];
-static Direction direction_monitorbroken_347_0_1 = {1, 20, 20, 5, -1, images_monitorbroken_347_0_1, 6};
-static Image* images_monitorbroken_347_0_2[4];
-static Direction direction_monitorbroken_347_0_2 = {2, 20, 20, 3, -1, images_monitorbroken_347_0_2, 4};
-static Image* images_monitorbroken_347_0_3[1];
-static Direction direction_monitorbroken_347_0_3 = {3, 50, 50, 0, 1, images_monitorbroken_347_0_3, 1};
-static Image* images_monitorbroken_347_0_4[1];
-static Direction direction_monitorbroken_347_0_4 = {4, 50, 50, 0, 1, images_monitorbroken_347_0_4, 1};
-static Animation anim_monitorbroken_347_0 = {&direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_1, &direction_monitorbroken_347_0_2, &direction_monitorbroken_347_0_3, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, &direction_monitorbroken_347_0_4, NULL, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0, &direction_monitorbroken_347_0_0};
-static Image* images_monitorbroken_347_7_8[1];
-static Direction direction_monitorbroken_347_7_8 = {8, 50, 50, 0, 1, images_monitorbroken_347_7_8, 1};
-static Animation anim_monitorbroken_347_7 = {&direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, NULL, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8, &direction_monitorbroken_347_7_8};
-static Animation * anim_array_monitorbroken_347[8] = {&anim_monitorbroken_347_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_monitorbroken_347_7};
-static Animations anim_monitorbroken_347 = {8, &anim_array_monitorbroken_347[0]};
-static bool anim_monitorbroken_347_initialized;
-class MonitorBroken_347 : public Active
+class GUIAmmo_347 : public Counter
 {
 public:
-    MonitorBroken_347(int x, int y) : Active(x, y, MonitorBroken_347_type)
+    GUIAmmo_347(int x, int y) : Counter(x, y, GUIAmmo_347_type)
+    {
+        // qualifiers: 
+#ifndef NDEBUG
+        name = std::string("GUI_Ammo", 8);
+#endif
+        flags &= ~SCROLL;
+        width = 96;
+        height = 32;
+        zero_pad = 3;
+        type = IMAGE_COUNTER;
+        static Image * counter_images[14];
+        static bool initialized = false;
+        if (!initialized) {
+            initialized = true;
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(3572);
+            counter_images[11] = get_internal_image(1546);
+            counter_images[12] = get_internal_image(3945);
+            counter_images[13] = get_internal_image(209);
+        }
+        images = (Image**)&counter_images;
+        image_count = 14;
+        minimum = 0;
+        maximum = 999;
+        set(999);
+    }
+};
+FrameObject * create_guiammo_347(int x, int y)
+{
+    return new (Counter::pool.create()) GUIAmmo_347(x, y);
+}
+static Image* images_monitorbroken_348_0_0[1];
+static Direction direction_monitorbroken_348_0_0 = {0, 50, 50, 0, 1, images_monitorbroken_348_0_0, 1};
+static Image* images_monitorbroken_348_0_1[6];
+static Direction direction_monitorbroken_348_0_1 = {1, 20, 20, 5, -1, images_monitorbroken_348_0_1, 6};
+static Image* images_monitorbroken_348_0_2[4];
+static Direction direction_monitorbroken_348_0_2 = {2, 20, 20, 3, -1, images_monitorbroken_348_0_2, 4};
+static Image* images_monitorbroken_348_0_3[1];
+static Direction direction_monitorbroken_348_0_3 = {3, 50, 50, 0, 1, images_monitorbroken_348_0_3, 1};
+static Image* images_monitorbroken_348_0_4[1];
+static Direction direction_monitorbroken_348_0_4 = {4, 50, 50, 0, 1, images_monitorbroken_348_0_4, 1};
+static Animation anim_monitorbroken_348_0 = {&direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_1, &direction_monitorbroken_348_0_2, &direction_monitorbroken_348_0_3, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, &direction_monitorbroken_348_0_4, NULL, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0, &direction_monitorbroken_348_0_0};
+static Image* images_monitorbroken_348_7_8[1];
+static Direction direction_monitorbroken_348_7_8 = {8, 50, 50, 0, 1, images_monitorbroken_348_7_8, 1};
+static Animation anim_monitorbroken_348_7 = {&direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, NULL, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8, &direction_monitorbroken_348_7_8};
+static Animation * anim_array_monitorbroken_348[8] = {&anim_monitorbroken_348_0, NULL, NULL, NULL, NULL, NULL, NULL, &anim_monitorbroken_348_7};
+static Animations anim_monitorbroken_348 = {8, &anim_array_monitorbroken_348[0]};
+static bool anim_monitorbroken_348_initialized;
+class MonitorBroken_348 : public Active
+{
+public:
+    MonitorBroken_348(int x, int y) : Active(x, y, MonitorBroken_348_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Monitor_Broken", 14);
 #endif
-        this->animations = &anim_monitorbroken_347;
-        if (!anim_monitorbroken_347_initialized) {
-            anim_monitorbroken_347_initialized = true;
-            images_monitorbroken_347_0_0[0] = get_internal_image(887);
-            images_monitorbroken_347_0_1[0] = get_internal_image(556);
-            images_monitorbroken_347_0_1[1] = get_internal_image(557);
-            images_monitorbroken_347_0_1[2] = get_internal_image(558);
-            images_monitorbroken_347_0_1[3] = get_internal_image(559);
-            images_monitorbroken_347_0_1[4] = get_internal_image(695);
-            images_monitorbroken_347_0_1[5] = get_internal_image(885);
-            images_monitorbroken_347_0_2[0] = get_internal_image(605);
-            images_monitorbroken_347_0_2[1] = get_internal_image(579);
-            images_monitorbroken_347_0_2[2] = get_internal_image(1564);
-            images_monitorbroken_347_0_2[3] = get_internal_image(1563);
-            images_monitorbroken_347_0_3[0] = get_internal_image(108);
-            images_monitorbroken_347_0_4[0] = get_internal_image(12262);
-            images_monitorbroken_347_7_8[0] = get_internal_image(1323);
+        this->animations = &anim_monitorbroken_348;
+        if (!anim_monitorbroken_348_initialized) {
+            anim_monitorbroken_348_initialized = true;
+            images_monitorbroken_348_0_0[0] = get_internal_image(885);
+            images_monitorbroken_348_0_1[0] = get_internal_image(553);
+            images_monitorbroken_348_0_1[1] = get_internal_image(554);
+            images_monitorbroken_348_0_1[2] = get_internal_image(555);
+            images_monitorbroken_348_0_1[3] = get_internal_image(556);
+            images_monitorbroken_348_0_1[4] = get_internal_image(692);
+            images_monitorbroken_348_0_1[5] = get_internal_image(883);
+            images_monitorbroken_348_0_2[0] = get_internal_image(602);
+            images_monitorbroken_348_0_2[1] = get_internal_image(576);
+            images_monitorbroken_348_0_2[2] = get_internal_image(1562);
+            images_monitorbroken_348_0_2[3] = get_internal_image(1561);
+            images_monitorbroken_348_0_3[0] = get_internal_image(108);
+            images_monitorbroken_348_0_4[0] = get_internal_image(12292);
+            images_monitorbroken_348_7_8[0] = get_internal_image(1321);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2065,45 +2535,45 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_monitorbroken_347(int x, int y)
+FrameObject * create_monitorbroken_348(int x, int y)
 {
-    return new (Active::pool.create()) MonitorBroken_347(x, y);
+    return new (Active::pool.create()) MonitorBroken_348(x, y);
 }
-static Image* images_monitoricon_348_0_0[16];
-static Direction direction_monitoricon_348_0_0 = {0, 0, 0, 0, -1, images_monitoricon_348_0_0, 16};
-static Animation anim_monitoricon_348_0 = {&direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, NULL, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0, &direction_monitoricon_348_0_0};
-static Animation * anim_array_monitoricon_348[1] = {&anim_monitoricon_348_0};
-static Animations anim_monitoricon_348 = {1, &anim_array_monitoricon_348[0]};
-static bool anim_monitoricon_348_initialized;
-class MonitorIcon_348 : public Active
+static Image* images_monitoricon_349_0_0[16];
+static Direction direction_monitoricon_349_0_0 = {0, 0, 0, 0, -1, images_monitoricon_349_0_0, 16};
+static Animation anim_monitoricon_349_0 = {&direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, NULL, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0, &direction_monitoricon_349_0_0};
+static Animation * anim_array_monitoricon_349[1] = {&anim_monitoricon_349_0};
+static Animations anim_monitoricon_349 = {1, &anim_array_monitoricon_349[0]};
+static bool anim_monitoricon_349_initialized;
+class MonitorIcon_349 : public Active
 {
 public:
-    MonitorIcon_348(int x, int y) : Active(x, y, MonitorIcon_348_type)
+    MonitorIcon_349(int x, int y) : Active(x, y, MonitorIcon_349_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("MonitorIcon", 11);
 #endif
         set_visible(false);
-        this->animations = &anim_monitoricon_348;
-        if (!anim_monitoricon_348_initialized) {
-            anim_monitoricon_348_initialized = true;
-            images_monitoricon_348_0_0[0] = get_internal_image(59);
-            images_monitoricon_348_0_0[1] = get_internal_image(317);
-            images_monitoricon_348_0_0[2] = get_internal_image(59);
-            images_monitoricon_348_0_0[3] = get_internal_image(560);
-            images_monitoricon_348_0_0[4] = get_internal_image(521);
-            images_monitoricon_348_0_0[5] = get_internal_image(522);
-            images_monitoricon_348_0_0[6] = get_internal_image(208);
-            images_monitoricon_348_0_0[7] = get_internal_image(80);
-            images_monitoricon_348_0_0[8] = get_internal_image(175);
-            images_monitoricon_348_0_0[9] = get_internal_image(5714);
-            images_monitoricon_348_0_0[10] = get_internal_image(3295);
-            images_monitoricon_348_0_0[11] = get_internal_image(103);
-            images_monitoricon_348_0_0[12] = get_internal_image(1281);
-            images_monitoricon_348_0_0[13] = get_internal_image(531);
-            images_monitoricon_348_0_0[14] = get_internal_image(531);
-            images_monitoricon_348_0_0[15] = get_internal_image(920);
+        this->animations = &anim_monitoricon_349;
+        if (!anim_monitoricon_349_initialized) {
+            anim_monitoricon_349_initialized = true;
+            images_monitoricon_349_0_0[0] = get_internal_image(59);
+            images_monitoricon_349_0_0[1] = get_internal_image(315);
+            images_monitoricon_349_0_0[2] = get_internal_image(59);
+            images_monitoricon_349_0_0[3] = get_internal_image(557);
+            images_monitoricon_349_0_0[4] = get_internal_image(518);
+            images_monitoricon_349_0_0[5] = get_internal_image(519);
+            images_monitoricon_349_0_0[6] = get_internal_image(207);
+            images_monitoricon_349_0_0[7] = get_internal_image(80);
+            images_monitoricon_349_0_0[8] = get_internal_image(174);
+            images_monitoricon_349_0_0[9] = get_internal_image(5710);
+            images_monitoricon_349_0_0[10] = get_internal_image(3287);
+            images_monitoricon_349_0_0[11] = get_internal_image(103);
+            images_monitoricon_349_0_0[12] = get_internal_image(1279);
+            images_monitoricon_349_0_0[13] = get_internal_image(528);
+            images_monitoricon_349_0_0[14] = get_internal_image(528);
+            images_monitoricon_349_0_0[15] = get_internal_image(918);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2112,38 +2582,38 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_monitoricon_348(int x, int y)
+FrameObject * create_monitoricon_349(int x, int y)
 {
-    return new (Active::pool.create()) MonitorIcon_348(x, y);
+    return new (Active::pool.create()) MonitorIcon_349(x, y);
 }
-static Image* images_effectsdust01_349_4_0[10];
-static Direction direction_effectsdust01_349_4_0 = {0, 30, 30, 0, 1, images_effectsdust01_349_4_0, 10};
-static Animation anim_effectsdust01_349_4 = {&direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, NULL, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0, &direction_effectsdust01_349_4_0};
-static Animation * anim_array_effectsdust01_349[5] = {NULL, NULL, NULL, NULL, &anim_effectsdust01_349_4};
-static Animations anim_effectsdust01_349 = {5, &anim_array_effectsdust01_349[0]};
-static bool anim_effectsdust01_349_initialized;
-class EffectsDust01_349 : public Active
+static Image* images_effectsdust01_350_4_0[10];
+static Direction direction_effectsdust01_350_4_0 = {0, 30, 30, 0, 1, images_effectsdust01_350_4_0, 10};
+static Animation anim_effectsdust01_350_4 = {&direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, NULL, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0, &direction_effectsdust01_350_4_0};
+static Animation * anim_array_effectsdust01_350[5] = {NULL, NULL, NULL, NULL, &anim_effectsdust01_350_4};
+static Animations anim_effectsdust01_350 = {5, &anim_array_effectsdust01_350[0]};
+static bool anim_effectsdust01_350_initialized;
+class EffectsDust01_350 : public Active
 {
 public:
-    EffectsDust01_349(int x, int y) : Active(x, y, EffectsDust01_349_type)
+    EffectsDust01_350(int x, int y) : Active(x, y, EffectsDust01_350_type)
     {
         // qualifiers: 
 #ifndef NDEBUG
         name = std::string("Effects_Dust01", 14);
 #endif
-        this->animations = &anim_effectsdust01_349;
-        if (!anim_effectsdust01_349_initialized) {
-            anim_effectsdust01_349_initialized = true;
-            images_effectsdust01_349_4_0[0] = get_internal_image(734);
-            images_effectsdust01_349_4_0[1] = get_internal_image(733);
-            images_effectsdust01_349_4_0[2] = get_internal_image(732);
-            images_effectsdust01_349_4_0[3] = get_internal_image(731);
-            images_effectsdust01_349_4_0[4] = get_internal_image(730);
-            images_effectsdust01_349_4_0[5] = get_internal_image(729);
-            images_effectsdust01_349_4_0[6] = get_internal_image(711);
-            images_effectsdust01_349_4_0[7] = get_internal_image(712);
-            images_effectsdust01_349_4_0[8] = get_internal_image(727);
-            images_effectsdust01_349_4_0[9] = get_internal_image(728);
+        this->animations = &anim_effectsdust01_350;
+        if (!anim_effectsdust01_350_initialized) {
+            anim_effectsdust01_350_initialized = true;
+            images_effectsdust01_350_4_0[0] = get_internal_image(731);
+            images_effectsdust01_350_4_0[1] = get_internal_image(730);
+            images_effectsdust01_350_4_0[2] = get_internal_image(729);
+            images_effectsdust01_350_4_0[3] = get_internal_image(728);
+            images_effectsdust01_350_4_0[4] = get_internal_image(727);
+            images_effectsdust01_350_4_0[5] = get_internal_image(726);
+            images_effectsdust01_350_4_0[6] = get_internal_image(708);
+            images_effectsdust01_350_4_0[7] = get_internal_image(709);
+            images_effectsdust01_350_4_0[8] = get_internal_image(724);
+            images_effectsdust01_350_4_0[9] = get_internal_image(725);
         }
         active_flags |= AUTO_ROTATE;
         active_flags |= TRANSPARENT;
@@ -2163,42 +2633,42 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_effectsdust01_349(int x, int y)
+FrameObject * create_effectsdust01_350(int x, int y)
 {
-    return new (Active::pool.create()) EffectsDust01_349(x, y);
+    return new (Active::pool.create()) EffectsDust01_350(x, y);
 }
-static Image* images_sparkle2_350_0_0[14];
-static Direction direction_sparkle2_350_0_0 = {0, 100, 100, 0, -1, images_sparkle2_350_0_0, 14};
-static Animation anim_sparkle2_350_0 = {&direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, NULL, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0, &direction_sparkle2_350_0_0};
-static Animation * anim_array_sparkle2_350[1] = {&anim_sparkle2_350_0};
-static Animations anim_sparkle2_350 = {1, &anim_array_sparkle2_350[0]};
-static bool anim_sparkle2_350_initialized;
-class Sparkle2_350 : public Active
+static Image* images_sparkle2_351_0_0[14];
+static Direction direction_sparkle2_351_0_0 = {0, 100, 100, 0, -1, images_sparkle2_351_0_0, 14};
+static Animation anim_sparkle2_351_0 = {&direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, NULL, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0, &direction_sparkle2_351_0_0};
+static Animation * anim_array_sparkle2_351[1] = {&anim_sparkle2_351_0};
+static Animations anim_sparkle2_351 = {1, &anim_array_sparkle2_351[0]};
+static bool anim_sparkle2_351_initialized;
+class Sparkle2_351 : public Active
 {
 public:
-    Sparkle2_350(int x, int y) : Active(x, y, Sparkle2_350_type)
+    Sparkle2_351(int x, int y) : Active(x, y, Sparkle2_351_type)
     {
         // qualifiers: 30
 #ifndef NDEBUG
         name = std::string("Sparkle 2", 9);
 #endif
-        this->animations = &anim_sparkle2_350;
-        if (!anim_sparkle2_350_initialized) {
-            anim_sparkle2_350_initialized = true;
-            images_sparkle2_350_0_0[0] = get_internal_image(1062);
-            images_sparkle2_350_0_0[1] = get_internal_image(1063);
-            images_sparkle2_350_0_0[2] = get_internal_image(1064);
-            images_sparkle2_350_0_0[3] = get_internal_image(1065);
-            images_sparkle2_350_0_0[4] = get_internal_image(1066);
-            images_sparkle2_350_0_0[5] = get_internal_image(1067);
-            images_sparkle2_350_0_0[6] = get_internal_image(381);
-            images_sparkle2_350_0_0[7] = get_internal_image(1068);
-            images_sparkle2_350_0_0[8] = get_internal_image(381);
-            images_sparkle2_350_0_0[9] = get_internal_image(1067);
-            images_sparkle2_350_0_0[10] = get_internal_image(1066);
-            images_sparkle2_350_0_0[11] = get_internal_image(1065);
-            images_sparkle2_350_0_0[12] = get_internal_image(1064);
-            images_sparkle2_350_0_0[13] = get_internal_image(1063);
+        this->animations = &anim_sparkle2_351;
+        if (!anim_sparkle2_351_initialized) {
+            anim_sparkle2_351_initialized = true;
+            images_sparkle2_351_0_0[0] = get_internal_image(1060);
+            images_sparkle2_351_0_0[1] = get_internal_image(1061);
+            images_sparkle2_351_0_0[2] = get_internal_image(1062);
+            images_sparkle2_351_0_0[3] = get_internal_image(1063);
+            images_sparkle2_351_0_0[4] = get_internal_image(1064);
+            images_sparkle2_351_0_0[5] = get_internal_image(1065);
+            images_sparkle2_351_0_0[6] = get_internal_image(379);
+            images_sparkle2_351_0_0[7] = get_internal_image(1066);
+            images_sparkle2_351_0_0[8] = get_internal_image(379);
+            images_sparkle2_351_0_0[9] = get_internal_image(1065);
+            images_sparkle2_351_0_0[10] = get_internal_image(1064);
+            images_sparkle2_351_0_0[11] = get_internal_image(1063);
+            images_sparkle2_351_0_0[12] = get_internal_image(1062);
+            images_sparkle2_351_0_0[13] = get_internal_image(1061);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2208,42 +2678,42 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_sparkle2_350(int x, int y)
+FrameObject * create_sparkle2_351(int x, int y)
 {
-    return new (Active::pool.create()) Sparkle2_350(x, y);
+    return new (Active::pool.create()) Sparkle2_351(x, y);
 }
-static Image* images_sparkle3_351_0_0[14];
-static Direction direction_sparkle3_351_0_0 = {0, 100, 100, 0, -1, images_sparkle3_351_0_0, 14};
-static Animation anim_sparkle3_351_0 = {&direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, NULL, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0, &direction_sparkle3_351_0_0};
-static Animation * anim_array_sparkle3_351[1] = {&anim_sparkle3_351_0};
-static Animations anim_sparkle3_351 = {1, &anim_array_sparkle3_351[0]};
-static bool anim_sparkle3_351_initialized;
-class Sparkle3_351 : public Active
+static Image* images_sparkle3_352_0_0[14];
+static Direction direction_sparkle3_352_0_0 = {0, 100, 100, 0, -1, images_sparkle3_352_0_0, 14};
+static Animation anim_sparkle3_352_0 = {&direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, NULL, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0, &direction_sparkle3_352_0_0};
+static Animation * anim_array_sparkle3_352[1] = {&anim_sparkle3_352_0};
+static Animations anim_sparkle3_352 = {1, &anim_array_sparkle3_352[0]};
+static bool anim_sparkle3_352_initialized;
+class Sparkle3_352 : public Active
 {
 public:
-    Sparkle3_351(int x, int y) : Active(x, y, Sparkle3_351_type)
+    Sparkle3_352(int x, int y) : Active(x, y, Sparkle3_352_type)
     {
         // qualifiers: 30
 #ifndef NDEBUG
         name = std::string("Sparkle 3", 9);
 #endif
-        this->animations = &anim_sparkle3_351;
-        if (!anim_sparkle3_351_initialized) {
-            anim_sparkle3_351_initialized = true;
-            images_sparkle3_351_0_0[0] = get_internal_image(1062);
-            images_sparkle3_351_0_0[1] = get_internal_image(1063);
-            images_sparkle3_351_0_0[2] = get_internal_image(1064);
-            images_sparkle3_351_0_0[3] = get_internal_image(1065);
-            images_sparkle3_351_0_0[4] = get_internal_image(1066);
-            images_sparkle3_351_0_0[5] = get_internal_image(1067);
-            images_sparkle3_351_0_0[6] = get_internal_image(381);
-            images_sparkle3_351_0_0[7] = get_internal_image(1068);
-            images_sparkle3_351_0_0[8] = get_internal_image(381);
-            images_sparkle3_351_0_0[9] = get_internal_image(1067);
-            images_sparkle3_351_0_0[10] = get_internal_image(1066);
-            images_sparkle3_351_0_0[11] = get_internal_image(1065);
-            images_sparkle3_351_0_0[12] = get_internal_image(1064);
-            images_sparkle3_351_0_0[13] = get_internal_image(1063);
+        this->animations = &anim_sparkle3_352;
+        if (!anim_sparkle3_352_initialized) {
+            anim_sparkle3_352_initialized = true;
+            images_sparkle3_352_0_0[0] = get_internal_image(1060);
+            images_sparkle3_352_0_0[1] = get_internal_image(1061);
+            images_sparkle3_352_0_0[2] = get_internal_image(1062);
+            images_sparkle3_352_0_0[3] = get_internal_image(1063);
+            images_sparkle3_352_0_0[4] = get_internal_image(1064);
+            images_sparkle3_352_0_0[5] = get_internal_image(1065);
+            images_sparkle3_352_0_0[6] = get_internal_image(379);
+            images_sparkle3_352_0_0[7] = get_internal_image(1066);
+            images_sparkle3_352_0_0[8] = get_internal_image(379);
+            images_sparkle3_352_0_0[9] = get_internal_image(1065);
+            images_sparkle3_352_0_0[10] = get_internal_image(1064);
+            images_sparkle3_352_0_0[11] = get_internal_image(1063);
+            images_sparkle3_352_0_0[12] = get_internal_image(1062);
+            images_sparkle3_352_0_0[13] = get_internal_image(1061);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2253,42 +2723,42 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_sparkle3_351(int x, int y)
+FrameObject * create_sparkle3_352(int x, int y)
 {
-    return new (Active::pool.create()) Sparkle3_351(x, y);
+    return new (Active::pool.create()) Sparkle3_352(x, y);
 }
-static Image* images_sparkle4_352_0_0[14];
-static Direction direction_sparkle4_352_0_0 = {0, 100, 100, 0, -1, images_sparkle4_352_0_0, 14};
-static Animation anim_sparkle4_352_0 = {&direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, NULL, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0, &direction_sparkle4_352_0_0};
-static Animation * anim_array_sparkle4_352[1] = {&anim_sparkle4_352_0};
-static Animations anim_sparkle4_352 = {1, &anim_array_sparkle4_352[0]};
-static bool anim_sparkle4_352_initialized;
-class Sparkle4_352 : public Active
+static Image* images_sparkle4_353_0_0[14];
+static Direction direction_sparkle4_353_0_0 = {0, 100, 100, 0, -1, images_sparkle4_353_0_0, 14};
+static Animation anim_sparkle4_353_0 = {&direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, NULL, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0, &direction_sparkle4_353_0_0};
+static Animation * anim_array_sparkle4_353[1] = {&anim_sparkle4_353_0};
+static Animations anim_sparkle4_353 = {1, &anim_array_sparkle4_353[0]};
+static bool anim_sparkle4_353_initialized;
+class Sparkle4_353 : public Active
 {
 public:
-    Sparkle4_352(int x, int y) : Active(x, y, Sparkle4_352_type)
+    Sparkle4_353(int x, int y) : Active(x, y, Sparkle4_353_type)
     {
         // qualifiers: 30
 #ifndef NDEBUG
         name = std::string("Sparkle 4", 9);
 #endif
-        this->animations = &anim_sparkle4_352;
-        if (!anim_sparkle4_352_initialized) {
-            anim_sparkle4_352_initialized = true;
-            images_sparkle4_352_0_0[0] = get_internal_image(1062);
-            images_sparkle4_352_0_0[1] = get_internal_image(1063);
-            images_sparkle4_352_0_0[2] = get_internal_image(1064);
-            images_sparkle4_352_0_0[3] = get_internal_image(1065);
-            images_sparkle4_352_0_0[4] = get_internal_image(1066);
-            images_sparkle4_352_0_0[5] = get_internal_image(1067);
-            images_sparkle4_352_0_0[6] = get_internal_image(381);
-            images_sparkle4_352_0_0[7] = get_internal_image(1068);
-            images_sparkle4_352_0_0[8] = get_internal_image(381);
-            images_sparkle4_352_0_0[9] = get_internal_image(1067);
-            images_sparkle4_352_0_0[10] = get_internal_image(1066);
-            images_sparkle4_352_0_0[11] = get_internal_image(1065);
-            images_sparkle4_352_0_0[12] = get_internal_image(1064);
-            images_sparkle4_352_0_0[13] = get_internal_image(1063);
+        this->animations = &anim_sparkle4_353;
+        if (!anim_sparkle4_353_initialized) {
+            anim_sparkle4_353_initialized = true;
+            images_sparkle4_353_0_0[0] = get_internal_image(1060);
+            images_sparkle4_353_0_0[1] = get_internal_image(1061);
+            images_sparkle4_353_0_0[2] = get_internal_image(1062);
+            images_sparkle4_353_0_0[3] = get_internal_image(1063);
+            images_sparkle4_353_0_0[4] = get_internal_image(1064);
+            images_sparkle4_353_0_0[5] = get_internal_image(1065);
+            images_sparkle4_353_0_0[6] = get_internal_image(379);
+            images_sparkle4_353_0_0[7] = get_internal_image(1066);
+            images_sparkle4_353_0_0[8] = get_internal_image(379);
+            images_sparkle4_353_0_0[9] = get_internal_image(1065);
+            images_sparkle4_353_0_0[10] = get_internal_image(1064);
+            images_sparkle4_353_0_0[11] = get_internal_image(1063);
+            images_sparkle4_353_0_0[12] = get_internal_image(1062);
+            images_sparkle4_353_0_0[13] = get_internal_image(1061);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2298,56 +2768,9 @@ public:
         create_alterables();
     }
 };
-FrameObject * create_sparkle4_352(int x, int y)
+FrameObject * create_sparkle4_353(int x, int y)
 {
-    return new (Active::pool.create()) Sparkle4_352(x, y);
-}
-static Image* images_sparkle5_353_4_0[15];
-static Direction direction_sparkle5_353_4_0 = {0, 50, 50, 0, 1, images_sparkle5_353_4_0, 15};
-static Animation anim_sparkle5_353_4 = {&direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, NULL, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0, &direction_sparkle5_353_4_0};
-static Animation * anim_array_sparkle5_353[5] = {NULL, NULL, NULL, NULL, &anim_sparkle5_353_4};
-static Animations anim_sparkle5_353 = {5, &anim_array_sparkle5_353[0]};
-static bool anim_sparkle5_353_initialized;
-class Sparkle5_353 : public Active
-{
-public:
-    Sparkle5_353(int x, int y) : Active(x, y, Sparkle5_353_type)
-    {
-        // qualifiers: 30
-#ifndef NDEBUG
-        name = std::string("Sparkle 5", 9);
-#endif
-        this->animations = &anim_sparkle5_353;
-        if (!anim_sparkle5_353_initialized) {
-            anim_sparkle5_353_initialized = true;
-            images_sparkle5_353_4_0[0] = get_internal_image(1068);
-            images_sparkle5_353_4_0[1] = get_internal_image(1067);
-            images_sparkle5_353_4_0[2] = get_internal_image(1066);
-            images_sparkle5_353_4_0[3] = get_internal_image(381);
-            images_sparkle5_353_4_0[4] = get_internal_image(1065);
-            images_sparkle5_353_4_0[5] = get_internal_image(1064);
-            images_sparkle5_353_4_0[6] = get_internal_image(1063);
-            images_sparkle5_353_4_0[7] = get_internal_image(1062);
-            images_sparkle5_353_4_0[8] = get_internal_image(1063);
-            images_sparkle5_353_4_0[9] = get_internal_image(1064);
-            images_sparkle5_353_4_0[10] = get_internal_image(1065);
-            images_sparkle5_353_4_0[11] = get_internal_image(1066);
-            images_sparkle5_353_4_0[12] = get_internal_image(1067);
-            images_sparkle5_353_4_0[13] = get_internal_image(381);
-            images_sparkle5_353_4_0[14] = get_internal_image(1068);
-        }
-        active_flags |= TRANSPARENT;
-        animation = DISAPPEARING;
-        current_animation = animation;
-        flags |= FADEOUT;
-        initialize_active(false);
-        set_shader(Render::ADDITIVE);
-        create_alterables();
-    }
-};
-FrameObject * create_sparkle5_353(int x, int y)
-{
-    return new (Active::pool.create()) Sparkle5_353(x, y);
+    return new (Active::pool.create()) Sparkle4_353(x, y);
 }
 static Image* images_obj1up_354_0_0[1];
 static Direction direction_obj1up_354_0_0 = {0, 50, 50, 0, 1, images_obj1up_354_0_0, 1};
@@ -2368,7 +2791,7 @@ public:
         this->animations = &anim_obj1up_354;
         if (!anim_obj1up_354_initialized) {
             anim_obj1up_354_initialized = true;
-            images_obj1up_354_0_0[0] = get_internal_image(1808);
+            images_obj1up_354_0_0[0] = get_internal_image(1806);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2399,7 +2822,7 @@ public:
         this->animations = &anim_obj200pts_355;
         if (!anim_obj200pts_355_initialized) {
             anim_obj200pts_355_initialized = true;
-            images_obj200pts_355_0_0[0] = get_internal_image(3842);
+            images_obj200pts_355_0_0[0] = get_internal_image(3836);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2430,13 +2853,13 @@ public:
         this->animations = &anim_thunderspark_356;
         if (!anim_thunderspark_356_initialized) {
             anim_thunderspark_356_initialized = true;
-            images_thunderspark_356_4_0[0] = get_internal_image(2304);
-            images_thunderspark_356_4_0[1] = get_internal_image(2356);
-            images_thunderspark_356_4_0[2] = get_internal_image(2293);
-            images_thunderspark_356_4_0[3] = get_internal_image(2362);
-            images_thunderspark_356_4_0[4] = get_internal_image(2354);
-            images_thunderspark_356_4_0[5] = get_internal_image(2365);
-            images_thunderspark_356_4_0[6] = get_internal_image(2355);
+            images_thunderspark_356_4_0[0] = get_internal_image(2301);
+            images_thunderspark_356_4_0[1] = get_internal_image(2353);
+            images_thunderspark_356_4_0[2] = get_internal_image(2290);
+            images_thunderspark_356_4_0[3] = get_internal_image(2359);
+            images_thunderspark_356_4_0[4] = get_internal_image(2351);
+            images_thunderspark_356_4_0[5] = get_internal_image(2362);
+            images_thunderspark_356_4_0[6] = get_internal_image(2352);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -2462,7 +2885,7 @@ public:
         flags |= BACKGROUND_COL;
         width = 384;
         height = 192;
-        image = get_internal_image(12725);
+        image = get_internal_image(12755);
         outline = 0;
     }
 };
@@ -2483,7 +2906,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_BACKDROP
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_BACKDROP].push_back(this);
 #endif
-        image = get_internal_image(12696);
+        image = get_internal_image(12726);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
@@ -2506,7 +2929,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_BACKDROP_3
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_BACKDROP_3].push_back(this);
 #endif
-        image = get_internal_image(12701);
+        image = get_internal_image(12731);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
@@ -2529,7 +2952,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_BACKDROP_2
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_BACKDROP_2].push_back(this);
 #endif
-        image = get_internal_image(12699);
+        image = get_internal_image(12729);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
@@ -2552,7 +2975,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_BACKDROP_4
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_BACKDROP_4].push_back(this);
 #endif
-        image = get_internal_image(12677);
+        image = get_internal_image(12707);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
@@ -2575,7 +2998,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_BACKDROP_5
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_BACKDROP_5].push_back(this);
 #endif
-        image = get_internal_image(12702);
+        image = get_internal_image(12732);
         width = image->width;
         height = image->height;
         collision = new InstanceBox(this);
@@ -2598,7 +3021,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_WALLSHADOW
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_WALLSHADOW].push_back(this);
 #endif
-        image = get_internal_image(10939);
+        image = get_internal_image(10983);
         width = image->width;
         height = image->height;
     }
@@ -2620,7 +3043,7 @@ public:
 #ifdef BACK_ID_BONUSSTAGE_WALLSHADOW_2
         manager.frame->back_instances[BACK_ID_BONUSSTAGE_WALLSHADOW_2].push_back(this);
 #endif
-        image = get_internal_image(12727);
+        image = get_internal_image(12757);
         width = image->width;
         height = image->height;
     }
@@ -2647,7 +3070,7 @@ public:
         this->animations = &anim_levellayer115_365;
         if (!anim_levellayer115_365_initialized) {
             anim_levellayer115_365_initialized = true;
-            images_levellayer115_365_0_0[0] = get_internal_image(309);
+            images_levellayer115_365_0_0[0] = get_internal_image(307);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2710,7 +3133,7 @@ public:
         this->animations = &anim_enemylimiter_367;
         if (!anim_enemylimiter_367_initialized) {
             anim_enemylimiter_367_initialized = true;
-            images_enemylimiter_367_0_0[0] = get_internal_image(698);
+            images_enemylimiter_367_0_0[0] = get_internal_image(695);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2753,29 +3176,29 @@ public:
         this->animations = &anim_sign_368;
         if (!anim_sign_368_initialized) {
             anim_sign_368_initialized = true;
-            images_sign_368_0_0[0] = get_internal_image(2357);
-            images_sign_368_1_0[0] = get_internal_image(2357);
-            images_sign_368_1_0[1] = get_internal_image(2303);
-            images_sign_368_1_0[2] = get_internal_image(2320);
-            images_sign_368_1_0[3] = get_internal_image(2322);
-            images_sign_368_1_0[4] = get_internal_image(2316);
-            images_sign_368_1_0[5] = get_internal_image(2324);
-            images_sign_368_1_0[6] = get_internal_image(2358);
-            images_sign_368_1_0[7] = get_internal_image(2315);
-            images_sign_368_1_0[8] = get_internal_image(2359);
-            images_sign_368_1_0[9] = get_internal_image(2318);
-            images_sign_368_1_0[10] = get_internal_image(2360);
-            images_sign_368_1_0[11] = get_internal_image(2326);
-            images_sign_368_1_0[12] = get_internal_image(2351);
-            images_sign_368_1_0[13] = get_internal_image(2325);
-            images_sign_368_1_0[14] = get_internal_image(2361);
-            images_sign_368_1_0[15] = get_internal_image(2319);
-            images_sign_368_1_8[0] = get_internal_image(2337);
-            images_sign_368_1_8[1] = get_internal_image(2338);
-            images_sign_368_1_8[2] = get_internal_image(2351);
-            images_sign_368_1_8[3] = get_internal_image(2353);
+            images_sign_368_0_0[0] = get_internal_image(2354);
+            images_sign_368_1_0[0] = get_internal_image(2354);
+            images_sign_368_1_0[1] = get_internal_image(2300);
+            images_sign_368_1_0[2] = get_internal_image(2317);
+            images_sign_368_1_0[3] = get_internal_image(2319);
+            images_sign_368_1_0[4] = get_internal_image(2313);
+            images_sign_368_1_0[5] = get_internal_image(2321);
+            images_sign_368_1_0[6] = get_internal_image(2355);
+            images_sign_368_1_0[7] = get_internal_image(2312);
+            images_sign_368_1_0[8] = get_internal_image(2356);
+            images_sign_368_1_0[9] = get_internal_image(2315);
+            images_sign_368_1_0[10] = get_internal_image(2357);
+            images_sign_368_1_0[11] = get_internal_image(2323);
+            images_sign_368_1_0[12] = get_internal_image(2348);
+            images_sign_368_1_0[13] = get_internal_image(2322);
+            images_sign_368_1_0[14] = get_internal_image(2358);
+            images_sign_368_1_0[15] = get_internal_image(2316);
+            images_sign_368_1_8[0] = get_internal_image(2334);
+            images_sign_368_1_8[1] = get_internal_image(2335);
+            images_sign_368_1_8[2] = get_internal_image(2348);
+            images_sign_368_1_8[3] = get_internal_image(2350);
             images_sign_368_12_0[0] = get_internal_image(5152);
-            images_sign_368_12_2[0] = get_internal_image(1190);
+            images_sign_368_12_2[0] = get_internal_image(1188);
             images_sign_368_12_8[0] = get_internal_image(5151);
         }
         active_flags |= TRANSPARENT;
@@ -2808,7 +3231,7 @@ public:
         this->animations = &anim_link_369;
         if (!anim_link_369_initialized) {
             anim_link_369_initialized = true;
-            images_link_369_0_0[0] = get_internal_image(619);
+            images_link_369_0_0[0] = get_internal_image(616);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2840,7 +3263,7 @@ public:
         this->animations = &anim_gimmickbridge12logs_370;
         if (!anim_gimmickbridge12logs_370_initialized) {
             anim_gimmickbridge12logs_370_initialized = true;
-            images_gimmickbridge12logs_370_0_0[0] = get_internal_image(241);
+            images_gimmickbridge12logs_370_0_0[0] = get_internal_image(240);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2873,16 +3296,16 @@ public:
         this->animations = &anim_objectcodec_371;
         if (!anim_objectcodec_371_initialized) {
             anim_objectcodec_371_initialized = true;
-            images_objectcodec_371_0_0[0] = get_internal_image(11494);
-            images_objectcodec_371_0_0[1] = get_internal_image(11495);
-            images_objectcodec_371_0_0[2] = get_internal_image(11496);
-            images_objectcodec_371_0_0[3] = get_internal_image(11497);
-            images_objectcodec_371_0_0[4] = get_internal_image(11498);
-            images_objectcodec_371_0_0[5] = get_internal_image(11499);
-            images_objectcodec_371_0_0[6] = get_internal_image(11500);
-            images_objectcodec_371_0_0[7] = get_internal_image(11501);
-            images_objectcodec_371_0_0[8] = get_internal_image(11502);
-            images_objectcodec_371_0_0[9] = get_internal_image(11503);
+            images_objectcodec_371_0_0[0] = get_internal_image(11524);
+            images_objectcodec_371_0_0[1] = get_internal_image(11525);
+            images_objectcodec_371_0_0[2] = get_internal_image(11526);
+            images_objectcodec_371_0_0[3] = get_internal_image(11527);
+            images_objectcodec_371_0_0[4] = get_internal_image(11528);
+            images_objectcodec_371_0_0[5] = get_internal_image(11529);
+            images_objectcodec_371_0_0[6] = get_internal_image(11530);
+            images_objectcodec_371_0_0[7] = get_internal_image(11531);
+            images_objectcodec_371_0_0[8] = get_internal_image(11532);
+            images_objectcodec_371_0_0[9] = get_internal_image(11533);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2914,7 +3337,7 @@ public:
         this->animations = &anim_breakablerockpiece_372;
         if (!anim_breakablerockpiece_372_initialized) {
             anim_breakablerockpiece_372_initialized = true;
-            images_breakablerockpiece_372_0_0[0] = get_internal_image(2546);
+            images_breakablerockpiece_372_0_0[0] = get_internal_image(2541);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2948,13 +3371,13 @@ public:
         this->animations = &anim_effectshade_373;
         if (!anim_effectshade_373_initialized) {
             anim_effectshade_373_initialized = true;
-            images_effectshade_373_0_0[0] = get_internal_image(218);
-            images_effectshade_373_0_0[1] = get_internal_image(219);
-            images_effectshade_373_0_0[2] = get_internal_image(220);
-            images_effectshade_373_0_8[0] = get_internal_image(1680);
-            images_effectshade_373_0_8[1] = get_internal_image(1683);
-            images_effectshade_373_0_8[2] = get_internal_image(1682);
-            images_effectshade_373_0_8[3] = get_internal_image(1683);
+            images_effectshade_373_0_0[0] = get_internal_image(217);
+            images_effectshade_373_0_0[1] = get_internal_image(218);
+            images_effectshade_373_0_0[2] = get_internal_image(219);
+            images_effectshade_373_0_8[0] = get_internal_image(1678);
+            images_effectshade_373_0_8[1] = get_internal_image(1681);
+            images_effectshade_373_0_8[2] = get_internal_image(1680);
+            images_effectshade_373_0_8[3] = get_internal_image(1681);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -2988,7 +3411,7 @@ public:
         this->animations = &anim_laddertop_374;
         if (!anim_laddertop_374_initialized) {
             anim_laddertop_374_initialized = true;
-            images_laddertop_374_0_0[0] = get_internal_image(1608);
+            images_laddertop_374_0_0[0] = get_internal_image(1606);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3019,7 +3442,7 @@ public:
         this->animations = &anim_playerstartingpoint_375;
         if (!anim_playerstartingpoint_375_initialized) {
             anim_playerstartingpoint_375_initialized = true;
-            images_playerstartingpoint_375_0_0[0] = get_internal_image(629);
+            images_playerstartingpoint_375_0_0[0] = get_internal_image(626);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3086,122 +3509,122 @@ public:
         this->animations = &anim_shieldinstashield_376;
         if (!anim_shieldinstashield_376_initialized) {
             anim_shieldinstashield_376_initialized = true;
-            images_shieldinstashield_376_4_0[0] = get_internal_image(793);
-            images_shieldinstashield_376_4_0[1] = get_internal_image(790);
-            images_shieldinstashield_376_4_0[2] = get_internal_image(794);
-            images_shieldinstashield_376_4_0[3] = get_internal_image(795);
-            images_shieldinstashield_376_4_0[4] = get_internal_image(796);
-            images_shieldinstashield_376_4_0[5] = get_internal_image(797);
-            images_shieldinstashield_376_4_1[0] = get_internal_image(11453);
-            images_shieldinstashield_376_4_1[1] = get_internal_image(11452);
-            images_shieldinstashield_376_4_1[2] = get_internal_image(11454);
-            images_shieldinstashield_376_4_1[3] = get_internal_image(11456);
-            images_shieldinstashield_376_4_1[4] = get_internal_image(11457);
-            images_shieldinstashield_376_4_2[0] = get_internal_image(11466);
-            images_shieldinstashield_376_4_2[1] = get_internal_image(11467);
-            images_shieldinstashield_376_4_2[2] = get_internal_image(11468);
-            images_shieldinstashield_376_4_2[3] = get_internal_image(11463);
-            images_shieldinstashield_376_4_2[4] = get_internal_image(11464);
-            images_shieldinstashield_376_4_2[5] = get_internal_image(11465);
-            images_shieldinstashield_376_4_3[0] = get_internal_image(11478);
-            images_shieldinstashield_376_4_3[1] = get_internal_image(11476);
-            images_shieldinstashield_376_4_3[2] = get_internal_image(11477);
-            images_shieldinstashield_376_4_3[3] = get_internal_image(11479);
-            images_shieldinstashield_376_4_3[4] = get_internal_image(11475);
-            images_shieldinstashield_376_4_4[0] = get_internal_image(11487);
-            images_shieldinstashield_376_4_4[1] = get_internal_image(11484);
-            images_shieldinstashield_376_4_4[2] = get_internal_image(11489);
-            images_shieldinstashield_376_4_4[3] = get_internal_image(11485);
-            images_shieldinstashield_376_4_4[4] = get_internal_image(11486);
-            images_shieldinstashield_376_4_7[0] = get_internal_image(2419);
-            images_shieldinstashield_376_4_7[1] = get_internal_image(2583);
-            images_shieldinstashield_376_4_7[2] = get_internal_image(5702);
-            images_shieldinstashield_376_4_7[3] = get_internal_image(5931);
-            images_shieldinstashield_376_4_7[4] = get_internal_image(6760);
-            images_shieldinstashield_376_4_8[0] = get_internal_image(11369);
-            images_shieldinstashield_376_4_8[1] = get_internal_image(11370);
-            images_shieldinstashield_376_4_8[2] = get_internal_image(11371);
-            images_shieldinstashield_376_4_8[3] = get_internal_image(11372);
-            images_shieldinstashield_376_4_8[4] = get_internal_image(11373);
-            images_shieldinstashield_376_4_8[5] = get_internal_image(11374);
-            images_shieldinstashield_376_4_9[0] = get_internal_image(6761);
-            images_shieldinstashield_376_4_9[1] = get_internal_image(7331);
-            images_shieldinstashield_376_4_9[2] = get_internal_image(7334);
-            images_shieldinstashield_376_4_9[3] = get_internal_image(8518);
-            images_shieldinstashield_376_4_9[4] = get_internal_image(10875);
-            images_shieldinstashield_376_4_14[0] = get_internal_image(6076);
-            images_shieldinstashield_376_4_14[1] = get_internal_image(6018);
-            images_shieldinstashield_376_4_14[2] = get_internal_image(6077);
-            images_shieldinstashield_376_4_14[3] = get_internal_image(6024);
-            images_shieldinstashield_376_4_14[4] = get_internal_image(6078);
-            images_shieldinstashield_376_4_14[5] = get_internal_image(6079);
-            images_shieldinstashield_376_4_14[6] = get_internal_image(6025);
-            images_shieldinstashield_376_4_14[7] = get_internal_image(6080);
-            images_shieldinstashield_376_4_14[8] = get_internal_image(6027);
-            images_shieldinstashield_376_4_14[9] = get_internal_image(6081);
-            images_shieldinstashield_376_4_14[10] = get_internal_image(6028);
-            images_shieldinstashield_376_4_14[11] = get_internal_image(6082);
-            images_shieldinstashield_376_4_15[0] = get_internal_image(4273);
-            images_shieldinstashield_376_4_15[1] = get_internal_image(4274);
-            images_shieldinstashield_376_4_15[2] = get_internal_image(4275);
-            images_shieldinstashield_376_4_15[3] = get_internal_image(4276);
-            images_shieldinstashield_376_4_16[0] = get_internal_image(798);
-            images_shieldinstashield_376_4_16[1] = get_internal_image(799);
-            images_shieldinstashield_376_4_16[2] = get_internal_image(800);
-            images_shieldinstashield_376_4_16[3] = get_internal_image(801);
-            images_shieldinstashield_376_4_16[4] = get_internal_image(802);
-            images_shieldinstashield_376_4_16[5] = get_internal_image(803);
-            images_shieldinstashield_376_4_17[0] = get_internal_image(11455);
-            images_shieldinstashield_376_4_17[1] = get_internal_image(11458);
-            images_shieldinstashield_376_4_17[2] = get_internal_image(11459);
-            images_shieldinstashield_376_4_17[3] = get_internal_image(11460);
-            images_shieldinstashield_376_4_17[4] = get_internal_image(11461);
-            images_shieldinstashield_376_4_18[0] = get_internal_image(11462);
-            images_shieldinstashield_376_4_18[1] = get_internal_image(11469);
-            images_shieldinstashield_376_4_18[2] = get_internal_image(11470);
-            images_shieldinstashield_376_4_18[3] = get_internal_image(11471);
-            images_shieldinstashield_376_4_18[4] = get_internal_image(11472);
-            images_shieldinstashield_376_4_18[5] = get_internal_image(11473);
-            images_shieldinstashield_376_4_19[0] = get_internal_image(11474);
-            images_shieldinstashield_376_4_19[1] = get_internal_image(11480);
-            images_shieldinstashield_376_4_19[2] = get_internal_image(11481);
-            images_shieldinstashield_376_4_19[3] = get_internal_image(11482);
-            images_shieldinstashield_376_4_19[4] = get_internal_image(11483);
-            images_shieldinstashield_376_4_20[0] = get_internal_image(11488);
-            images_shieldinstashield_376_4_20[1] = get_internal_image(11490);
-            images_shieldinstashield_376_4_20[2] = get_internal_image(11491);
-            images_shieldinstashield_376_4_20[3] = get_internal_image(11492);
-            images_shieldinstashield_376_4_20[4] = get_internal_image(11493);
+            images_shieldinstashield_376_4_0[0] = get_internal_image(790);
+            images_shieldinstashield_376_4_0[1] = get_internal_image(787);
+            images_shieldinstashield_376_4_0[2] = get_internal_image(791);
+            images_shieldinstashield_376_4_0[3] = get_internal_image(792);
+            images_shieldinstashield_376_4_0[4] = get_internal_image(793);
+            images_shieldinstashield_376_4_0[5] = get_internal_image(794);
+            images_shieldinstashield_376_4_1[0] = get_internal_image(11483);
+            images_shieldinstashield_376_4_1[1] = get_internal_image(11482);
+            images_shieldinstashield_376_4_1[2] = get_internal_image(11484);
+            images_shieldinstashield_376_4_1[3] = get_internal_image(11486);
+            images_shieldinstashield_376_4_1[4] = get_internal_image(11487);
+            images_shieldinstashield_376_4_2[0] = get_internal_image(11496);
+            images_shieldinstashield_376_4_2[1] = get_internal_image(11497);
+            images_shieldinstashield_376_4_2[2] = get_internal_image(11498);
+            images_shieldinstashield_376_4_2[3] = get_internal_image(11493);
+            images_shieldinstashield_376_4_2[4] = get_internal_image(11494);
+            images_shieldinstashield_376_4_2[5] = get_internal_image(11495);
+            images_shieldinstashield_376_4_3[0] = get_internal_image(11508);
+            images_shieldinstashield_376_4_3[1] = get_internal_image(11506);
+            images_shieldinstashield_376_4_3[2] = get_internal_image(11507);
+            images_shieldinstashield_376_4_3[3] = get_internal_image(11509);
+            images_shieldinstashield_376_4_3[4] = get_internal_image(11505);
+            images_shieldinstashield_376_4_4[0] = get_internal_image(11517);
+            images_shieldinstashield_376_4_4[1] = get_internal_image(11514);
+            images_shieldinstashield_376_4_4[2] = get_internal_image(11519);
+            images_shieldinstashield_376_4_4[3] = get_internal_image(11515);
+            images_shieldinstashield_376_4_4[4] = get_internal_image(11516);
+            images_shieldinstashield_376_4_7[0] = get_internal_image(2416);
+            images_shieldinstashield_376_4_7[1] = get_internal_image(2578);
+            images_shieldinstashield_376_4_7[2] = get_internal_image(5698);
+            images_shieldinstashield_376_4_7[3] = get_internal_image(5922);
+            images_shieldinstashield_376_4_7[4] = get_internal_image(6748);
+            images_shieldinstashield_376_4_8[0] = get_internal_image(11399);
+            images_shieldinstashield_376_4_8[1] = get_internal_image(11400);
+            images_shieldinstashield_376_4_8[2] = get_internal_image(11401);
+            images_shieldinstashield_376_4_8[3] = get_internal_image(11402);
+            images_shieldinstashield_376_4_8[4] = get_internal_image(11403);
+            images_shieldinstashield_376_4_8[5] = get_internal_image(11404);
+            images_shieldinstashield_376_4_9[0] = get_internal_image(6749);
+            images_shieldinstashield_376_4_9[1] = get_internal_image(7317);
+            images_shieldinstashield_376_4_9[2] = get_internal_image(7320);
+            images_shieldinstashield_376_4_9[3] = get_internal_image(8526);
+            images_shieldinstashield_376_4_9[4] = get_internal_image(10919);
+            images_shieldinstashield_376_4_14[0] = get_internal_image(6065);
+            images_shieldinstashield_376_4_14[1] = get_internal_image(6007);
+            images_shieldinstashield_376_4_14[2] = get_internal_image(6066);
+            images_shieldinstashield_376_4_14[3] = get_internal_image(6013);
+            images_shieldinstashield_376_4_14[4] = get_internal_image(6067);
+            images_shieldinstashield_376_4_14[5] = get_internal_image(6068);
+            images_shieldinstashield_376_4_14[6] = get_internal_image(6014);
+            images_shieldinstashield_376_4_14[7] = get_internal_image(6069);
+            images_shieldinstashield_376_4_14[8] = get_internal_image(6016);
+            images_shieldinstashield_376_4_14[9] = get_internal_image(6070);
+            images_shieldinstashield_376_4_14[10] = get_internal_image(6017);
+            images_shieldinstashield_376_4_14[11] = get_internal_image(6071);
+            images_shieldinstashield_376_4_15[0] = get_internal_image(4270);
+            images_shieldinstashield_376_4_15[1] = get_internal_image(4271);
+            images_shieldinstashield_376_4_15[2] = get_internal_image(4272);
+            images_shieldinstashield_376_4_15[3] = get_internal_image(4273);
+            images_shieldinstashield_376_4_16[0] = get_internal_image(795);
+            images_shieldinstashield_376_4_16[1] = get_internal_image(796);
+            images_shieldinstashield_376_4_16[2] = get_internal_image(797);
+            images_shieldinstashield_376_4_16[3] = get_internal_image(798);
+            images_shieldinstashield_376_4_16[4] = get_internal_image(799);
+            images_shieldinstashield_376_4_16[5] = get_internal_image(800);
+            images_shieldinstashield_376_4_17[0] = get_internal_image(11485);
+            images_shieldinstashield_376_4_17[1] = get_internal_image(11488);
+            images_shieldinstashield_376_4_17[2] = get_internal_image(11489);
+            images_shieldinstashield_376_4_17[3] = get_internal_image(11490);
+            images_shieldinstashield_376_4_17[4] = get_internal_image(11491);
+            images_shieldinstashield_376_4_18[0] = get_internal_image(11492);
+            images_shieldinstashield_376_4_18[1] = get_internal_image(11499);
+            images_shieldinstashield_376_4_18[2] = get_internal_image(11500);
+            images_shieldinstashield_376_4_18[3] = get_internal_image(11501);
+            images_shieldinstashield_376_4_18[4] = get_internal_image(11502);
+            images_shieldinstashield_376_4_18[5] = get_internal_image(11503);
+            images_shieldinstashield_376_4_19[0] = get_internal_image(11504);
+            images_shieldinstashield_376_4_19[1] = get_internal_image(11510);
+            images_shieldinstashield_376_4_19[2] = get_internal_image(11511);
+            images_shieldinstashield_376_4_19[3] = get_internal_image(11512);
+            images_shieldinstashield_376_4_19[4] = get_internal_image(11513);
+            images_shieldinstashield_376_4_20[0] = get_internal_image(11518);
+            images_shieldinstashield_376_4_20[1] = get_internal_image(11520);
+            images_shieldinstashield_376_4_20[2] = get_internal_image(11521);
+            images_shieldinstashield_376_4_20[3] = get_internal_image(11522);
+            images_shieldinstashield_376_4_20[4] = get_internal_image(11523);
             images_shieldinstashield_376_4_23[0] = get_internal_image(5051);
-            images_shieldinstashield_376_4_23[1] = get_internal_image(3518);
-            images_shieldinstashield_376_4_23[2] = get_internal_image(5584);
-            images_shieldinstashield_376_4_23[3] = get_internal_image(5585);
-            images_shieldinstashield_376_4_23[4] = get_internal_image(5586);
-            images_shieldinstashield_376_4_23[5] = get_internal_image(5587);
-            images_shieldinstashield_376_4_24[0] = get_internal_image(15736);
-            images_shieldinstashield_376_4_24[1] = get_internal_image(15738);
-            images_shieldinstashield_376_4_24[2] = get_internal_image(15739);
-            images_shieldinstashield_376_4_24[3] = get_internal_image(15740);
-            images_shieldinstashield_376_4_24[4] = get_internal_image(15730);
-            images_shieldinstashield_376_4_24[5] = get_internal_image(15733);
-            images_shieldinstashield_376_4_24[6] = get_internal_image(15734);
-            images_shieldinstashield_376_4_24[7] = get_internal_image(15735);
-            images_shieldinstashield_376_4_30[0] = get_internal_image(6075);
-            images_shieldinstashield_376_4_30[1] = get_internal_image(6016);
-            images_shieldinstashield_376_4_30[2] = get_internal_image(6069);
-            images_shieldinstashield_376_4_30[3] = get_internal_image(6014);
-            images_shieldinstashield_376_4_30[4] = get_internal_image(6070);
-            images_shieldinstashield_376_4_30[5] = get_internal_image(6071);
-            images_shieldinstashield_376_4_30[6] = get_internal_image(6021);
-            images_shieldinstashield_376_4_30[7] = get_internal_image(6072);
-            images_shieldinstashield_376_4_30[8] = get_internal_image(6022);
-            images_shieldinstashield_376_4_30[9] = get_internal_image(6073);
-            images_shieldinstashield_376_4_30[10] = get_internal_image(6023);
-            images_shieldinstashield_376_4_30[11] = get_internal_image(6074);
-            images_shieldinstashield_376_4_31[0] = get_internal_image(4268);
-            images_shieldinstashield_376_4_31[1] = get_internal_image(4269);
-            images_shieldinstashield_376_4_31[2] = get_internal_image(4270);
-            images_shieldinstashield_376_4_31[3] = get_internal_image(4271);
+            images_shieldinstashield_376_4_23[1] = get_internal_image(3512);
+            images_shieldinstashield_376_4_23[2] = get_internal_image(5580);
+            images_shieldinstashield_376_4_23[3] = get_internal_image(5581);
+            images_shieldinstashield_376_4_23[4] = get_internal_image(5582);
+            images_shieldinstashield_376_4_23[5] = get_internal_image(5583);
+            images_shieldinstashield_376_4_24[0] = get_internal_image(15798);
+            images_shieldinstashield_376_4_24[1] = get_internal_image(15800);
+            images_shieldinstashield_376_4_24[2] = get_internal_image(15801);
+            images_shieldinstashield_376_4_24[3] = get_internal_image(15802);
+            images_shieldinstashield_376_4_24[4] = get_internal_image(15792);
+            images_shieldinstashield_376_4_24[5] = get_internal_image(15795);
+            images_shieldinstashield_376_4_24[6] = get_internal_image(15796);
+            images_shieldinstashield_376_4_24[7] = get_internal_image(15797);
+            images_shieldinstashield_376_4_30[0] = get_internal_image(6064);
+            images_shieldinstashield_376_4_30[1] = get_internal_image(6005);
+            images_shieldinstashield_376_4_30[2] = get_internal_image(6058);
+            images_shieldinstashield_376_4_30[3] = get_internal_image(6003);
+            images_shieldinstashield_376_4_30[4] = get_internal_image(6059);
+            images_shieldinstashield_376_4_30[5] = get_internal_image(6060);
+            images_shieldinstashield_376_4_30[6] = get_internal_image(6010);
+            images_shieldinstashield_376_4_30[7] = get_internal_image(6061);
+            images_shieldinstashield_376_4_30[8] = get_internal_image(6011);
+            images_shieldinstashield_376_4_30[9] = get_internal_image(6062);
+            images_shieldinstashield_376_4_30[10] = get_internal_image(6012);
+            images_shieldinstashield_376_4_30[11] = get_internal_image(6063);
+            images_shieldinstashield_376_4_31[0] = get_internal_image(4265);
+            images_shieldinstashield_376_4_31[1] = get_internal_image(4266);
+            images_shieldinstashield_376_4_31[2] = get_internal_image(4267);
+            images_shieldinstashield_376_4_31[3] = get_internal_image(4268);
         }
         active_flags |= TRANSPARENT;
         animation = DISAPPEARING;
@@ -3232,19 +3655,19 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(5186);
-            counter_images[11] = get_internal_image(5187);
-            counter_images[12] = get_internal_image(5188);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(5181);
+            counter_images[11] = get_internal_image(5182);
+            counter_images[12] = get_internal_image(5183);
             counter_images[13] = get_internal_image(4925);
         }
         images = (Image**)&counter_images;
@@ -3275,20 +3698,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(400);
-            counter_images[11] = get_internal_image(406);
-            counter_images[12] = get_internal_image(401);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(398);
+            counter_images[11] = get_internal_image(404);
+            counter_images[12] = get_internal_image(399);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -3318,20 +3741,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(400);
-            counter_images[11] = get_internal_image(406);
-            counter_images[12] = get_internal_image(401);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(398);
+            counter_images[11] = get_internal_image(404);
+            counter_images[12] = get_internal_image(399);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -3361,20 +3784,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(400);
-            counter_images[11] = get_internal_image(406);
-            counter_images[12] = get_internal_image(401);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(398);
+            counter_images[11] = get_internal_image(404);
+            counter_images[12] = get_internal_image(399);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -3404,20 +3827,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(400);
-            counter_images[11] = get_internal_image(406);
-            counter_images[12] = get_internal_image(401);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(398);
+            counter_images[11] = get_internal_image(404);
+            counter_images[12] = get_internal_image(399);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -3447,20 +3870,20 @@ public:
         static bool initialized = false;
         if (!initialized) {
             initialized = true;
-            counter_images[0] = get_internal_image(508);
-            counter_images[1] = get_internal_image(393);
-            counter_images[2] = get_internal_image(389);
-            counter_images[3] = get_internal_image(418);
-            counter_images[4] = get_internal_image(505);
-            counter_images[5] = get_internal_image(519);
-            counter_images[6] = get_internal_image(2046);
-            counter_images[7] = get_internal_image(2048);
-            counter_images[8] = get_internal_image(2883);
-            counter_images[9] = get_internal_image(2887);
-            counter_images[10] = get_internal_image(400);
-            counter_images[11] = get_internal_image(406);
-            counter_images[12] = get_internal_image(401);
-            counter_images[13] = get_internal_image(210);
+            counter_images[0] = get_internal_image(506);
+            counter_images[1] = get_internal_image(391);
+            counter_images[2] = get_internal_image(387);
+            counter_images[3] = get_internal_image(416);
+            counter_images[4] = get_internal_image(503);
+            counter_images[5] = get_internal_image(516);
+            counter_images[6] = get_internal_image(2045);
+            counter_images[7] = get_internal_image(2047);
+            counter_images[8] = get_internal_image(2874);
+            counter_images[9] = get_internal_image(2878);
+            counter_images[10] = get_internal_image(398);
+            counter_images[11] = get_internal_image(404);
+            counter_images[12] = get_internal_image(399);
+            counter_images[13] = get_internal_image(209);
         }
         images = (Image**)&counter_images;
         image_count = 14;
@@ -3512,18 +3935,18 @@ public:
         this->animations = &anim_chancecube_383;
         if (!anim_chancecube_383_initialized) {
             anim_chancecube_383_initialized = true;
-            images_chancecube_383_0_0[0] = get_internal_image(1775);
-            images_chancecube_383_0_1[0] = get_internal_image(12700);
-            images_chancecube_383_0_2[0] = get_internal_image(10859);
-            images_chancecube_383_0_3[0] = get_internal_image(12307);
-            images_chancecube_383_0_4[0] = get_internal_image(10860);
-            images_chancecube_383_0_5[0] = get_internal_image(12676);
-            images_chancecube_383_0_6[0] = get_internal_image(10861);
-            images_chancecube_383_0_7[0] = get_internal_image(12678);
-            images_chancecube_383_0_8[0] = get_internal_image(12698);
-            images_chancecube_383_0_9[0] = get_internal_image(10849);
-            images_chancecube_383_7_0[0] = get_internal_image(6143);
-            images_chancecube_383_7_0[1] = get_internal_image(10901);
+            images_chancecube_383_0_0[0] = get_internal_image(1773);
+            images_chancecube_383_0_1[0] = get_internal_image(12730);
+            images_chancecube_383_0_2[0] = get_internal_image(10903);
+            images_chancecube_383_0_3[0] = get_internal_image(12337);
+            images_chancecube_383_0_4[0] = get_internal_image(10904);
+            images_chancecube_383_0_5[0] = get_internal_image(12706);
+            images_chancecube_383_0_6[0] = get_internal_image(10905);
+            images_chancecube_383_0_7[0] = get_internal_image(12708);
+            images_chancecube_383_0_8[0] = get_internal_image(12728);
+            images_chancecube_383_0_9[0] = get_internal_image(10893);
+            images_chancecube_383_7_0[0] = get_internal_image(6132);
+            images_chancecube_383_7_0[1] = get_internal_image(10945);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3558,23 +3981,23 @@ public:
         this->animations = &anim_objecttarget_384;
         if (!anim_objecttarget_384_initialized) {
             anim_objecttarget_384_initialized = true;
-            images_objecttarget_384_0_0[0] = get_internal_image(4113);
-            images_objecttarget_384_0_0[1] = get_internal_image(4439);
-            images_objecttarget_384_0_0[2] = get_internal_image(4437);
-            images_objecttarget_384_0_0[3] = get_internal_image(4440);
-            images_objecttarget_384_0_0[4] = get_internal_image(4441);
-            images_objecttarget_384_0_0[5] = get_internal_image(4438);
-            images_objecttarget_384_0_0[6] = get_internal_image(4114);
-            images_objecttarget_384_0_0[7] = get_internal_image(4442);
-            images_objecttarget_384_0_0[8] = get_internal_image(4443);
-            images_objecttarget_384_0_0[9] = get_internal_image(4444);
-            images_objecttarget_384_7_0[0] = get_internal_image(4113);
-            images_objecttarget_384_7_0[1] = get_internal_image(176);
-            images_objecttarget_384_7_0[2] = get_internal_image(1428);
-            images_objecttarget_384_7_0[3] = get_internal_image(1992);
-            images_objecttarget_384_7_0[4] = get_internal_image(1428);
-            images_objecttarget_384_7_0[5] = get_internal_image(971);
-            images_objecttarget_384_7_0[6] = get_internal_image(4443);
+            images_objecttarget_384_0_0[0] = get_internal_image(4110);
+            images_objecttarget_384_0_0[1] = get_internal_image(4442);
+            images_objecttarget_384_0_0[2] = get_internal_image(4440);
+            images_objecttarget_384_0_0[3] = get_internal_image(4443);
+            images_objecttarget_384_0_0[4] = get_internal_image(4444);
+            images_objecttarget_384_0_0[5] = get_internal_image(4441);
+            images_objecttarget_384_0_0[6] = get_internal_image(4111);
+            images_objecttarget_384_0_0[7] = get_internal_image(4445);
+            images_objecttarget_384_0_0[8] = get_internal_image(4446);
+            images_objecttarget_384_0_0[9] = get_internal_image(4447);
+            images_objecttarget_384_7_0[0] = get_internal_image(4110);
+            images_objecttarget_384_7_0[1] = get_internal_image(175);
+            images_objecttarget_384_7_0[2] = get_internal_image(1426);
+            images_objecttarget_384_7_0[3] = get_internal_image(1991);
+            images_objecttarget_384_7_0[4] = get_internal_image(1426);
+            images_objecttarget_384_7_0[5] = get_internal_image(969);
+            images_objecttarget_384_7_0[6] = get_internal_image(4446);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3606,10 +4029,10 @@ public:
         this->animations = &anim_bonusstagecrystalfront1_385;
         if (!anim_bonusstagecrystalfront1_385_initialized) {
             anim_bonusstagecrystalfront1_385_initialized = true;
-            images_bonusstagecrystalfront1_385_0_0[0] = get_internal_image(12696);
-            images_bonusstagecrystalfront1_385_0_0[1] = get_internal_image(12704);
-            images_bonusstagecrystalfront1_385_0_0[2] = get_internal_image(12705);
-            images_bonusstagecrystalfront1_385_0_0[3] = get_internal_image(12706);
+            images_bonusstagecrystalfront1_385_0_0[0] = get_internal_image(12726);
+            images_bonusstagecrystalfront1_385_0_0[1] = get_internal_image(12734);
+            images_bonusstagecrystalfront1_385_0_0[2] = get_internal_image(12735);
+            images_bonusstagecrystalfront1_385_0_0[3] = get_internal_image(12736);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3640,10 +4063,10 @@ public:
         this->animations = &anim_bonusstagecrystalfront2_386;
         if (!anim_bonusstagecrystalfront2_386_initialized) {
             anim_bonusstagecrystalfront2_386_initialized = true;
-            images_bonusstagecrystalfront2_386_0_0[0] = get_internal_image(12709);
-            images_bonusstagecrystalfront2_386_0_0[1] = get_internal_image(12714);
-            images_bonusstagecrystalfront2_386_0_0[2] = get_internal_image(12715);
-            images_bonusstagecrystalfront2_386_0_0[3] = get_internal_image(12716);
+            images_bonusstagecrystalfront2_386_0_0[0] = get_internal_image(12739);
+            images_bonusstagecrystalfront2_386_0_0[1] = get_internal_image(12744);
+            images_bonusstagecrystalfront2_386_0_0[2] = get_internal_image(12745);
+            images_bonusstagecrystalfront2_386_0_0[3] = get_internal_image(12746);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3674,10 +4097,10 @@ public:
         this->animations = &anim_bonusstagecrystalfront4_387;
         if (!anim_bonusstagecrystalfront4_387_initialized) {
             anim_bonusstagecrystalfront4_387_initialized = true;
-            images_bonusstagecrystalfront4_387_0_0[0] = get_internal_image(12718);
-            images_bonusstagecrystalfront4_387_0_0[1] = get_internal_image(12719);
-            images_bonusstagecrystalfront4_387_0_0[2] = get_internal_image(12720);
-            images_bonusstagecrystalfront4_387_0_0[3] = get_internal_image(12721);
+            images_bonusstagecrystalfront4_387_0_0[0] = get_internal_image(12748);
+            images_bonusstagecrystalfront4_387_0_0[1] = get_internal_image(12749);
+            images_bonusstagecrystalfront4_387_0_0[2] = get_internal_image(12750);
+            images_bonusstagecrystalfront4_387_0_0[3] = get_internal_image(12751);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3708,10 +4131,10 @@ public:
         this->animations = &anim_bonusstagecrystalfront3_388;
         if (!anim_bonusstagecrystalfront3_388_initialized) {
             anim_bonusstagecrystalfront3_388_initialized = true;
-            images_bonusstagecrystalfront3_388_0_0[0] = get_internal_image(12701);
-            images_bonusstagecrystalfront3_388_0_0[1] = get_internal_image(12712);
-            images_bonusstagecrystalfront3_388_0_0[2] = get_internal_image(12713);
-            images_bonusstagecrystalfront3_388_0_0[3] = get_internal_image(6722);
+            images_bonusstagecrystalfront3_388_0_0[0] = get_internal_image(12731);
+            images_bonusstagecrystalfront3_388_0_0[1] = get_internal_image(12742);
+            images_bonusstagecrystalfront3_388_0_0[2] = get_internal_image(12743);
+            images_bonusstagecrystalfront3_388_0_0[3] = get_internal_image(6707);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -3781,7 +4204,7 @@ public:
 #ifdef BACK_ID_SEPARATOR_LAYERCHANGE
         manager.frame->back_instances[BACK_ID_SEPARATOR_LAYERCHANGE].push_back(this);
 #endif
-        image = get_internal_image(625);
+        image = get_internal_image(622);
         width = image->width;
         height = image->height;
     }
@@ -3803,7 +4226,7 @@ public:
 #ifdef BACK_ID_SEPARATOR_SPRINGS
         manager.frame->back_instances[BACK_ID_SEPARATOR_SPRINGS].push_back(this);
 #endif
-        image = get_internal_image(618);
+        image = get_internal_image(615);
         width = image->width;
         height = image->height;
     }
@@ -3825,7 +4248,7 @@ public:
 #ifdef BACK_ID_SEPARATOR_EFFECTS
         manager.frame->back_instances[BACK_ID_SEPARATOR_EFFECTS].push_back(this);
 #endif
-        image = get_internal_image(616);
+        image = get_internal_image(613);
         width = image->width;
         height = image->height;
     }
@@ -3847,7 +4270,7 @@ public:
 #ifdef BACK_ID_SEPARATOR_WATER
         manager.frame->back_instances[BACK_ID_SEPARATOR_WATER].push_back(this);
 #endif
-        image = get_internal_image(952);
+        image = get_internal_image(950);
         width = image->width;
         height = image->height;
     }
@@ -3869,7 +4292,7 @@ public:
 #ifdef BACK_ID_SEPARATOR_MONITORS
         manager.frame->back_instances[BACK_ID_SEPARATOR_MONITORS].push_back(this);
 #endif
-        image = get_internal_image(621);
+        image = get_internal_image(618);
         width = image->width;
         height = image->height;
     }
@@ -4018,6 +4441,9 @@ static Animation anim_playerskinmillatail_398_37 = {&direction_playerskinmillata
 static Image* images_playerskinmillatail_398_38_0[1];
 static Direction direction_playerskinmillatail_398_38_0 = {0, 50, 50, 0, -1, images_playerskinmillatail_398_38_0, 1};
 static Animation anim_playerskinmillatail_398_38 = {&direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, NULL, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0, &direction_playerskinmillatail_398_38_0};
+static Image* images_playerskinmillatail_398_39_0[1];
+static Direction direction_playerskinmillatail_398_39_0 = {0, 50, 50, 0, -1, images_playerskinmillatail_398_39_0, 1};
+static Animation anim_playerskinmillatail_398_39 = {&direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, NULL, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0, &direction_playerskinmillatail_398_39_0};
 static Image* images_playerskinmillatail_398_40_0[8];
 static Direction direction_playerskinmillatail_398_40_0 = {0, 20, 20, 0, -1, images_playerskinmillatail_398_40_0, 8};
 static Image* images_playerskinmillatail_398_40_1[1];
@@ -4060,7 +4486,7 @@ static Direction direction_playerskinmillatail_398_41_30 = {30, 50, 50, 0, 1, im
 static Image* images_playerskinmillatail_398_41_31[1];
 static Direction direction_playerskinmillatail_398_41_31 = {31, 50, 50, 0, 1, images_playerskinmillatail_398_41_31, 1};
 static Animation anim_playerskinmillatail_398_41 = {&direction_playerskinmillatail_398_41_0, &direction_playerskinmillatail_398_41_0, &direction_playerskinmillatail_398_41_0, &direction_playerskinmillatail_398_41_0, &direction_playerskinmillatail_398_41_7, &direction_playerskinmillatail_398_41_7, &direction_playerskinmillatail_398_41_7, &direction_playerskinmillatail_398_41_7, &direction_playerskinmillatail_398_41_7, &direction_playerskinmillatail_398_41_7, NULL, &direction_playerskinmillatail_398_41_13, &direction_playerskinmillatail_398_41_13, &direction_playerskinmillatail_398_41_13, &direction_playerskinmillatail_398_41_14, &direction_playerskinmillatail_398_41_15, &direction_playerskinmillatail_398_41_16, &direction_playerskinmillatail_398_41_16, &direction_playerskinmillatail_398_41_16, &direction_playerskinmillatail_398_41_16, NULL, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_24, &direction_playerskinmillatail_398_41_29, &direction_playerskinmillatail_398_41_29, &direction_playerskinmillatail_398_41_29, &direction_playerskinmillatail_398_41_30, &direction_playerskinmillatail_398_41_31};
-static Animation * anim_array_playerskinmillatail_398[42] = {&anim_playerskinmillatail_398_0, &anim_playerskinmillatail_398_1, &anim_playerskinmillatail_398_2, NULL, NULL, NULL, NULL, &anim_playerskinmillatail_398_7, &anim_playerskinmillatail_398_8, &anim_playerskinmillatail_398_9, &anim_playerskinmillatail_398_10, &anim_playerskinmillatail_398_11, &anim_playerskinmillatail_398_12, NULL, &anim_playerskinmillatail_398_14, &anim_playerskinmillatail_398_15, &anim_playerskinmillatail_398_16, &anim_playerskinmillatail_398_17, &anim_playerskinmillatail_398_18, NULL, NULL, NULL, NULL, &anim_playerskinmillatail_398_23, &anim_playerskinmillatail_398_24, &anim_playerskinmillatail_398_25, &anim_playerskinmillatail_398_26, &anim_playerskinmillatail_398_27, NULL, NULL, NULL, &anim_playerskinmillatail_398_31, &anim_playerskinmillatail_398_32, NULL, NULL, &anim_playerskinmillatail_398_35, &anim_playerskinmillatail_398_36, &anim_playerskinmillatail_398_37, &anim_playerskinmillatail_398_38, NULL, &anim_playerskinmillatail_398_40, &anim_playerskinmillatail_398_41};
+static Animation * anim_array_playerskinmillatail_398[42] = {&anim_playerskinmillatail_398_0, &anim_playerskinmillatail_398_1, &anim_playerskinmillatail_398_2, NULL, NULL, NULL, NULL, &anim_playerskinmillatail_398_7, &anim_playerskinmillatail_398_8, &anim_playerskinmillatail_398_9, &anim_playerskinmillatail_398_10, &anim_playerskinmillatail_398_11, &anim_playerskinmillatail_398_12, NULL, &anim_playerskinmillatail_398_14, &anim_playerskinmillatail_398_15, &anim_playerskinmillatail_398_16, &anim_playerskinmillatail_398_17, &anim_playerskinmillatail_398_18, NULL, NULL, NULL, NULL, &anim_playerskinmillatail_398_23, &anim_playerskinmillatail_398_24, &anim_playerskinmillatail_398_25, &anim_playerskinmillatail_398_26, &anim_playerskinmillatail_398_27, NULL, NULL, NULL, &anim_playerskinmillatail_398_31, &anim_playerskinmillatail_398_32, NULL, NULL, &anim_playerskinmillatail_398_35, &anim_playerskinmillatail_398_36, &anim_playerskinmillatail_398_37, &anim_playerskinmillatail_398_38, &anim_playerskinmillatail_398_39, &anim_playerskinmillatail_398_40, &anim_playerskinmillatail_398_41};
 static Animations anim_playerskinmillatail_398 = {42, &anim_array_playerskinmillatail_398[0]};
 static bool anim_playerskinmillatail_398_initialized;
 class PlayerSkinMillaTail_398 : public Active
@@ -4076,271 +4502,272 @@ public:
         this->animations = &anim_playerskinmillatail_398;
         if (!anim_playerskinmillatail_398_initialized) {
             anim_playerskinmillatail_398_initialized = true;
-            images_playerskinmillatail_398_0_0[0] = get_internal_image(1987);
-            images_playerskinmillatail_398_0_0[1] = get_internal_image(409);
-            images_playerskinmillatail_398_0_0[2] = get_internal_image(539);
-            images_playerskinmillatail_398_0_0[3] = get_internal_image(908);
-            images_playerskinmillatail_398_0_0[4] = get_internal_image(2005);
-            images_playerskinmillatail_398_0_0[5] = get_internal_image(3438);
-            images_playerskinmillatail_398_0_0[6] = get_internal_image(2102);
-            images_playerskinmillatail_398_0_0[7] = get_internal_image(3355);
-            images_playerskinmillatail_398_0_16[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_0_16[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_0_16[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_0_16[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_0_16[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_0_16[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_0_16[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_0_16[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_1_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_2_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_7_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_8_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_9_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_10_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_11_0[0] = get_internal_image(11567);
-            images_playerskinmillatail_398_11_0[1] = get_internal_image(11802);
-            images_playerskinmillatail_398_11_0[2] = get_internal_image(11804);
-            images_playerskinmillatail_398_11_0[3] = get_internal_image(11932);
-            images_playerskinmillatail_398_11_0[4] = get_internal_image(11933);
-            images_playerskinmillatail_398_11_0[5] = get_internal_image(12818);
-            images_playerskinmillatail_398_11_0[6] = get_internal_image(14342);
-            images_playerskinmillatail_398_11_0[7] = get_internal_image(14512);
-            images_playerskinmillatail_398_11_16[0] = get_internal_image(15875);
-            images_playerskinmillatail_398_11_16[1] = get_internal_image(15908);
-            images_playerskinmillatail_398_11_16[2] = get_internal_image(15909);
-            images_playerskinmillatail_398_11_16[3] = get_internal_image(16050);
-            images_playerskinmillatail_398_11_16[4] = get_internal_image(16051);
-            images_playerskinmillatail_398_11_16[5] = get_internal_image(16052);
-            images_playerskinmillatail_398_11_16[6] = get_internal_image(16053);
-            images_playerskinmillatail_398_11_16[7] = get_internal_image(16054);
-            images_playerskinmillatail_398_12_0[0] = get_internal_image(7790);
-            images_playerskinmillatail_398_12_0[1] = get_internal_image(8158);
-            images_playerskinmillatail_398_12_0[2] = get_internal_image(8695);
-            images_playerskinmillatail_398_12_0[3] = get_internal_image(8864);
-            images_playerskinmillatail_398_12_0[4] = get_internal_image(8906);
-            images_playerskinmillatail_398_12_0[5] = get_internal_image(8936);
-            images_playerskinmillatail_398_12_0[6] = get_internal_image(8945);
-            images_playerskinmillatail_398_12_0[7] = get_internal_image(8948);
-            images_playerskinmillatail_398_12_16[0] = get_internal_image(10578);
-            images_playerskinmillatail_398_12_16[1] = get_internal_image(10611);
-            images_playerskinmillatail_398_12_16[2] = get_internal_image(10612);
-            images_playerskinmillatail_398_12_16[3] = get_internal_image(10625);
-            images_playerskinmillatail_398_12_16[4] = get_internal_image(10709);
-            images_playerskinmillatail_398_12_16[5] = get_internal_image(10710);
-            images_playerskinmillatail_398_12_16[6] = get_internal_image(11030);
-            images_playerskinmillatail_398_12_16[7] = get_internal_image(11548);
-            images_playerskinmillatail_398_14_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_15_0[0] = get_internal_image(8082);
-            images_playerskinmillatail_398_15_0[1] = get_internal_image(6909);
-            images_playerskinmillatail_398_15_0[2] = get_internal_image(6978);
-            images_playerskinmillatail_398_15_0[3] = get_internal_image(6982);
-            images_playerskinmillatail_398_15_0[4] = get_internal_image(7045);
-            images_playerskinmillatail_398_15_0[5] = get_internal_image(7046);
-            images_playerskinmillatail_398_15_0[6] = get_internal_image(7081);
-            images_playerskinmillatail_398_15_0[7] = get_internal_image(7287);
-            images_playerskinmillatail_398_15_16[0] = get_internal_image(7707);
-            images_playerskinmillatail_398_15_16[1] = get_internal_image(7708);
-            images_playerskinmillatail_398_15_16[2] = get_internal_image(7709);
-            images_playerskinmillatail_398_15_16[3] = get_internal_image(7710);
-            images_playerskinmillatail_398_15_16[4] = get_internal_image(7711);
-            images_playerskinmillatail_398_15_16[5] = get_internal_image(7712);
-            images_playerskinmillatail_398_15_16[6] = get_internal_image(7713);
-            images_playerskinmillatail_398_15_16[7] = get_internal_image(7714);
-            images_playerskinmillatail_398_16_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_17_0[0] = get_internal_image(8082);
-            images_playerskinmillatail_398_17_0[1] = get_internal_image(6909);
-            images_playerskinmillatail_398_17_0[2] = get_internal_image(6978);
-            images_playerskinmillatail_398_17_0[3] = get_internal_image(6982);
-            images_playerskinmillatail_398_17_0[4] = get_internal_image(7045);
-            images_playerskinmillatail_398_17_0[5] = get_internal_image(7046);
-            images_playerskinmillatail_398_17_0[6] = get_internal_image(7081);
-            images_playerskinmillatail_398_17_0[7] = get_internal_image(7287);
-            images_playerskinmillatail_398_17_16[0] = get_internal_image(7707);
-            images_playerskinmillatail_398_17_16[1] = get_internal_image(7708);
-            images_playerskinmillatail_398_17_16[2] = get_internal_image(7709);
-            images_playerskinmillatail_398_17_16[3] = get_internal_image(7710);
-            images_playerskinmillatail_398_17_16[4] = get_internal_image(7711);
-            images_playerskinmillatail_398_17_16[5] = get_internal_image(7712);
-            images_playerskinmillatail_398_17_16[6] = get_internal_image(7713);
-            images_playerskinmillatail_398_17_16[7] = get_internal_image(7714);
-            images_playerskinmillatail_398_18_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_23_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_24_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_25_0[0] = get_internal_image(7388);
-            images_playerskinmillatail_398_25_0[1] = get_internal_image(7390);
-            images_playerskinmillatail_398_25_0[2] = get_internal_image(6910);
-            images_playerskinmillatail_398_25_0[3] = get_internal_image(6939);
-            images_playerskinmillatail_398_25_0[4] = get_internal_image(6942);
-            images_playerskinmillatail_398_25_0[5] = get_internal_image(6943);
-            images_playerskinmillatail_398_25_0[6] = get_internal_image(6945);
-            images_playerskinmillatail_398_25_0[7] = get_internal_image(7385);
-            images_playerskinmillatail_398_25_16[0] = get_internal_image(7389);
-            images_playerskinmillatail_398_25_16[1] = get_internal_image(7505);
-            images_playerskinmillatail_398_25_16[2] = get_internal_image(7506);
-            images_playerskinmillatail_398_25_16[3] = get_internal_image(7507);
-            images_playerskinmillatail_398_25_16[4] = get_internal_image(7508);
-            images_playerskinmillatail_398_25_16[5] = get_internal_image(7509);
-            images_playerskinmillatail_398_25_16[6] = get_internal_image(7510);
-            images_playerskinmillatail_398_25_16[7] = get_internal_image(7511);
-            images_playerskinmillatail_398_26_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_27_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_31_0[0] = get_internal_image(14228);
-            images_playerskinmillatail_398_31_0[1] = get_internal_image(14223);
-            images_playerskinmillatail_398_31_0[2] = get_internal_image(14224);
-            images_playerskinmillatail_398_31_0[3] = get_internal_image(14225);
-            images_playerskinmillatail_398_31_0[4] = get_internal_image(14226);
-            images_playerskinmillatail_398_31_0[5] = get_internal_image(14227);
-            images_playerskinmillatail_398_31_16[0] = get_internal_image(14229);
-            images_playerskinmillatail_398_31_16[1] = get_internal_image(14230);
-            images_playerskinmillatail_398_31_16[2] = get_internal_image(14231);
-            images_playerskinmillatail_398_31_16[3] = get_internal_image(14232);
-            images_playerskinmillatail_398_31_16[4] = get_internal_image(14233);
-            images_playerskinmillatail_398_31_16[5] = get_internal_image(14234);
-            images_playerskinmillatail_398_32_0[0] = get_internal_image(14193);
-            images_playerskinmillatail_398_32_0[1] = get_internal_image(14196);
-            images_playerskinmillatail_398_32_0[2] = get_internal_image(14194);
-            images_playerskinmillatail_398_32_0[3] = get_internal_image(14198);
-            images_playerskinmillatail_398_32_0[4] = get_internal_image(14199);
-            images_playerskinmillatail_398_32_0[5] = get_internal_image(14201);
-            images_playerskinmillatail_398_32_16[0] = get_internal_image(14195);
-            images_playerskinmillatail_398_32_16[1] = get_internal_image(14197);
-            images_playerskinmillatail_398_32_16[2] = get_internal_image(14200);
-            images_playerskinmillatail_398_32_16[3] = get_internal_image(14202);
-            images_playerskinmillatail_398_32_16[4] = get_internal_image(14203);
-            images_playerskinmillatail_398_32_16[5] = get_internal_image(14204);
-            images_playerskinmillatail_398_35_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_36_0[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_37_0[0] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[1] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[2] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[3] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[4] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[5] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[6] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_0[7] = get_internal_image(1987);
-            images_playerskinmillatail_398_37_0[8] = get_internal_image(409);
-            images_playerskinmillatail_398_37_0[9] = get_internal_image(539);
-            images_playerskinmillatail_398_37_0[10] = get_internal_image(908);
-            images_playerskinmillatail_398_37_0[11] = get_internal_image(2005);
-            images_playerskinmillatail_398_37_0[12] = get_internal_image(3438);
-            images_playerskinmillatail_398_37_0[13] = get_internal_image(2102);
-            images_playerskinmillatail_398_37_0[14] = get_internal_image(3355);
-            images_playerskinmillatail_398_37_1[0] = get_internal_image(1987);
-            images_playerskinmillatail_398_37_1[1] = get_internal_image(409);
-            images_playerskinmillatail_398_37_1[2] = get_internal_image(539);
-            images_playerskinmillatail_398_37_1[3] = get_internal_image(908);
-            images_playerskinmillatail_398_37_1[4] = get_internal_image(2005);
-            images_playerskinmillatail_398_37_1[5] = get_internal_image(3438);
-            images_playerskinmillatail_398_37_1[6] = get_internal_image(2102);
-            images_playerskinmillatail_398_37_1[7] = get_internal_image(3355);
-            images_playerskinmillatail_398_37_16[0] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[1] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[2] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[3] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[4] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[5] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[6] = get_internal_image(14415);
-            images_playerskinmillatail_398_37_16[7] = get_internal_image(1432);
-            images_playerskinmillatail_398_37_16[8] = get_internal_image(4070);
-            images_playerskinmillatail_398_37_16[9] = get_internal_image(5937);
-            images_playerskinmillatail_398_37_16[10] = get_internal_image(6349);
-            images_playerskinmillatail_398_37_16[11] = get_internal_image(6664);
-            images_playerskinmillatail_398_37_16[12] = get_internal_image(6785);
-            images_playerskinmillatail_398_37_16[13] = get_internal_image(6819);
-            images_playerskinmillatail_398_37_16[14] = get_internal_image(6844);
-            images_playerskinmillatail_398_37_17[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_37_17[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_37_17[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_37_17[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_37_17[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_37_17[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_37_17[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_37_17[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_38_0[0] = get_internal_image(8374);
-            images_playerskinmillatail_398_40_0[0] = get_internal_image(1987);
-            images_playerskinmillatail_398_40_0[1] = get_internal_image(409);
-            images_playerskinmillatail_398_40_0[2] = get_internal_image(539);
-            images_playerskinmillatail_398_40_0[3] = get_internal_image(908);
-            images_playerskinmillatail_398_40_0[4] = get_internal_image(2005);
-            images_playerskinmillatail_398_40_0[5] = get_internal_image(3438);
-            images_playerskinmillatail_398_40_0[6] = get_internal_image(2102);
-            images_playerskinmillatail_398_40_0[7] = get_internal_image(3355);
-            images_playerskinmillatail_398_40_1[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_40_4[0] = get_internal_image(2102);
-            images_playerskinmillatail_398_40_7[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_40_10[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_40_14[0] = get_internal_image(7474);
-            images_playerskinmillatail_398_40_14[1] = get_internal_image(7478);
-            images_playerskinmillatail_398_40_14[2] = get_internal_image(7480);
-            images_playerskinmillatail_398_40_14[3] = get_internal_image(7479);
-            images_playerskinmillatail_398_40_14[4] = get_internal_image(7481);
-            images_playerskinmillatail_398_40_14[5] = get_internal_image(7482);
-            images_playerskinmillatail_398_40_14[6] = get_internal_image(7484);
-            images_playerskinmillatail_398_40_14[7] = get_internal_image(7485);
-            images_playerskinmillatail_398_40_16[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_40_16[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_40_16[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_40_16[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_40_16[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_40_16[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_40_16[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_40_16[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_40_20[0] = get_internal_image(6819);
-            images_playerskinmillatail_398_40_26[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_40_30[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_40_30[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_40_30[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_40_30[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_40_30[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_40_30[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_40_30[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_40_30[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_41_0[0] = get_internal_image(1987);
-            images_playerskinmillatail_398_41_0[1] = get_internal_image(409);
-            images_playerskinmillatail_398_41_0[2] = get_internal_image(539);
-            images_playerskinmillatail_398_41_0[3] = get_internal_image(908);
-            images_playerskinmillatail_398_41_0[4] = get_internal_image(2005);
-            images_playerskinmillatail_398_41_0[5] = get_internal_image(3438);
-            images_playerskinmillatail_398_41_0[6] = get_internal_image(2102);
-            images_playerskinmillatail_398_41_0[7] = get_internal_image(3355);
+            images_playerskinmillatail_398_0_0[0] = get_internal_image(1986);
+            images_playerskinmillatail_398_0_0[1] = get_internal_image(407);
+            images_playerskinmillatail_398_0_0[2] = get_internal_image(536);
+            images_playerskinmillatail_398_0_0[3] = get_internal_image(906);
+            images_playerskinmillatail_398_0_0[4] = get_internal_image(2004);
+            images_playerskinmillatail_398_0_0[5] = get_internal_image(3429);
+            images_playerskinmillatail_398_0_0[6] = get_internal_image(2099);
+            images_playerskinmillatail_398_0_0[7] = get_internal_image(3347);
+            images_playerskinmillatail_398_0_16[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_0_16[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_0_16[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_0_16[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_0_16[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_0_16[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_0_16[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_0_16[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_1_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_2_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_7_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_8_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_9_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_10_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_11_0[0] = get_internal_image(11597);
+            images_playerskinmillatail_398_11_0[1] = get_internal_image(11832);
+            images_playerskinmillatail_398_11_0[2] = get_internal_image(11834);
+            images_playerskinmillatail_398_11_0[3] = get_internal_image(11962);
+            images_playerskinmillatail_398_11_0[4] = get_internal_image(11963);
+            images_playerskinmillatail_398_11_0[5] = get_internal_image(12848);
+            images_playerskinmillatail_398_11_0[6] = get_internal_image(14408);
+            images_playerskinmillatail_398_11_0[7] = get_internal_image(14578);
+            images_playerskinmillatail_398_11_16[0] = get_internal_image(15937);
+            images_playerskinmillatail_398_11_16[1] = get_internal_image(15970);
+            images_playerskinmillatail_398_11_16[2] = get_internal_image(15971);
+            images_playerskinmillatail_398_11_16[3] = get_internal_image(16112);
+            images_playerskinmillatail_398_11_16[4] = get_internal_image(16113);
+            images_playerskinmillatail_398_11_16[5] = get_internal_image(16114);
+            images_playerskinmillatail_398_11_16[6] = get_internal_image(16115);
+            images_playerskinmillatail_398_11_16[7] = get_internal_image(16116);
+            images_playerskinmillatail_398_12_0[0] = get_internal_image(7734);
+            images_playerskinmillatail_398_12_0[1] = get_internal_image(8116);
+            images_playerskinmillatail_398_12_0[2] = get_internal_image(8703);
+            images_playerskinmillatail_398_12_0[3] = get_internal_image(8908);
+            images_playerskinmillatail_398_12_0[4] = get_internal_image(8950);
+            images_playerskinmillatail_398_12_0[5] = get_internal_image(8980);
+            images_playerskinmillatail_398_12_0[6] = get_internal_image(8989);
+            images_playerskinmillatail_398_12_0[7] = get_internal_image(8992);
+            images_playerskinmillatail_398_12_16[0] = get_internal_image(10622);
+            images_playerskinmillatail_398_12_16[1] = get_internal_image(10655);
+            images_playerskinmillatail_398_12_16[2] = get_internal_image(10656);
+            images_playerskinmillatail_398_12_16[3] = get_internal_image(10669);
+            images_playerskinmillatail_398_12_16[4] = get_internal_image(10753);
+            images_playerskinmillatail_398_12_16[5] = get_internal_image(10754);
+            images_playerskinmillatail_398_12_16[6] = get_internal_image(11064);
+            images_playerskinmillatail_398_12_16[7] = get_internal_image(11578);
+            images_playerskinmillatail_398_14_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_15_0[0] = get_internal_image(8030);
+            images_playerskinmillatail_398_15_0[1] = get_internal_image(6898);
+            images_playerskinmillatail_398_15_0[2] = get_internal_image(6967);
+            images_playerskinmillatail_398_15_0[3] = get_internal_image(6971);
+            images_playerskinmillatail_398_15_0[4] = get_internal_image(7031);
+            images_playerskinmillatail_398_15_0[5] = get_internal_image(7032);
+            images_playerskinmillatail_398_15_0[6] = get_internal_image(7067);
+            images_playerskinmillatail_398_15_0[7] = get_internal_image(7273);
+            images_playerskinmillatail_398_15_16[0] = get_internal_image(7651);
+            images_playerskinmillatail_398_15_16[1] = get_internal_image(7652);
+            images_playerskinmillatail_398_15_16[2] = get_internal_image(7653);
+            images_playerskinmillatail_398_15_16[3] = get_internal_image(7654);
+            images_playerskinmillatail_398_15_16[4] = get_internal_image(7655);
+            images_playerskinmillatail_398_15_16[5] = get_internal_image(7656);
+            images_playerskinmillatail_398_15_16[6] = get_internal_image(7657);
+            images_playerskinmillatail_398_15_16[7] = get_internal_image(7658);
+            images_playerskinmillatail_398_16_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_17_0[0] = get_internal_image(8030);
+            images_playerskinmillatail_398_17_0[1] = get_internal_image(6898);
+            images_playerskinmillatail_398_17_0[2] = get_internal_image(6967);
+            images_playerskinmillatail_398_17_0[3] = get_internal_image(6971);
+            images_playerskinmillatail_398_17_0[4] = get_internal_image(7031);
+            images_playerskinmillatail_398_17_0[5] = get_internal_image(7032);
+            images_playerskinmillatail_398_17_0[6] = get_internal_image(7067);
+            images_playerskinmillatail_398_17_0[7] = get_internal_image(7273);
+            images_playerskinmillatail_398_17_16[0] = get_internal_image(7651);
+            images_playerskinmillatail_398_17_16[1] = get_internal_image(7652);
+            images_playerskinmillatail_398_17_16[2] = get_internal_image(7653);
+            images_playerskinmillatail_398_17_16[3] = get_internal_image(7654);
+            images_playerskinmillatail_398_17_16[4] = get_internal_image(7655);
+            images_playerskinmillatail_398_17_16[5] = get_internal_image(7656);
+            images_playerskinmillatail_398_17_16[6] = get_internal_image(7657);
+            images_playerskinmillatail_398_17_16[7] = get_internal_image(7658);
+            images_playerskinmillatail_398_18_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_23_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_24_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_25_0[0] = get_internal_image(7374);
+            images_playerskinmillatail_398_25_0[1] = get_internal_image(7376);
+            images_playerskinmillatail_398_25_0[2] = get_internal_image(6899);
+            images_playerskinmillatail_398_25_0[3] = get_internal_image(6928);
+            images_playerskinmillatail_398_25_0[4] = get_internal_image(6931);
+            images_playerskinmillatail_398_25_0[5] = get_internal_image(6932);
+            images_playerskinmillatail_398_25_0[6] = get_internal_image(6934);
+            images_playerskinmillatail_398_25_0[7] = get_internal_image(7371);
+            images_playerskinmillatail_398_25_16[0] = get_internal_image(7375);
+            images_playerskinmillatail_398_25_16[1] = get_internal_image(7488);
+            images_playerskinmillatail_398_25_16[2] = get_internal_image(7489);
+            images_playerskinmillatail_398_25_16[3] = get_internal_image(7490);
+            images_playerskinmillatail_398_25_16[4] = get_internal_image(7491);
+            images_playerskinmillatail_398_25_16[5] = get_internal_image(7492);
+            images_playerskinmillatail_398_25_16[6] = get_internal_image(7493);
+            images_playerskinmillatail_398_25_16[7] = get_internal_image(7494);
+            images_playerskinmillatail_398_26_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_27_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_31_0[0] = get_internal_image(14294);
+            images_playerskinmillatail_398_31_0[1] = get_internal_image(14289);
+            images_playerskinmillatail_398_31_0[2] = get_internal_image(14290);
+            images_playerskinmillatail_398_31_0[3] = get_internal_image(14291);
+            images_playerskinmillatail_398_31_0[4] = get_internal_image(14292);
+            images_playerskinmillatail_398_31_0[5] = get_internal_image(14293);
+            images_playerskinmillatail_398_31_16[0] = get_internal_image(14295);
+            images_playerskinmillatail_398_31_16[1] = get_internal_image(14296);
+            images_playerskinmillatail_398_31_16[2] = get_internal_image(14297);
+            images_playerskinmillatail_398_31_16[3] = get_internal_image(14298);
+            images_playerskinmillatail_398_31_16[4] = get_internal_image(14299);
+            images_playerskinmillatail_398_31_16[5] = get_internal_image(14300);
+            images_playerskinmillatail_398_32_0[0] = get_internal_image(14259);
+            images_playerskinmillatail_398_32_0[1] = get_internal_image(14262);
+            images_playerskinmillatail_398_32_0[2] = get_internal_image(14260);
+            images_playerskinmillatail_398_32_0[3] = get_internal_image(14264);
+            images_playerskinmillatail_398_32_0[4] = get_internal_image(14265);
+            images_playerskinmillatail_398_32_0[5] = get_internal_image(14267);
+            images_playerskinmillatail_398_32_16[0] = get_internal_image(14261);
+            images_playerskinmillatail_398_32_16[1] = get_internal_image(14263);
+            images_playerskinmillatail_398_32_16[2] = get_internal_image(14266);
+            images_playerskinmillatail_398_32_16[3] = get_internal_image(14268);
+            images_playerskinmillatail_398_32_16[4] = get_internal_image(14269);
+            images_playerskinmillatail_398_32_16[5] = get_internal_image(14270);
+            images_playerskinmillatail_398_35_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_36_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_37_0[0] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[1] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[2] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[3] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[4] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[5] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[6] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_0[7] = get_internal_image(1986);
+            images_playerskinmillatail_398_37_0[8] = get_internal_image(407);
+            images_playerskinmillatail_398_37_0[9] = get_internal_image(536);
+            images_playerskinmillatail_398_37_0[10] = get_internal_image(906);
+            images_playerskinmillatail_398_37_0[11] = get_internal_image(2004);
+            images_playerskinmillatail_398_37_0[12] = get_internal_image(3429);
+            images_playerskinmillatail_398_37_0[13] = get_internal_image(2099);
+            images_playerskinmillatail_398_37_0[14] = get_internal_image(3347);
+            images_playerskinmillatail_398_37_1[0] = get_internal_image(1986);
+            images_playerskinmillatail_398_37_1[1] = get_internal_image(407);
+            images_playerskinmillatail_398_37_1[2] = get_internal_image(536);
+            images_playerskinmillatail_398_37_1[3] = get_internal_image(906);
+            images_playerskinmillatail_398_37_1[4] = get_internal_image(2004);
+            images_playerskinmillatail_398_37_1[5] = get_internal_image(3429);
+            images_playerskinmillatail_398_37_1[6] = get_internal_image(2099);
+            images_playerskinmillatail_398_37_1[7] = get_internal_image(3347);
+            images_playerskinmillatail_398_37_16[0] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[1] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[2] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[3] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[4] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[5] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[6] = get_internal_image(14481);
+            images_playerskinmillatail_398_37_16[7] = get_internal_image(1430);
+            images_playerskinmillatail_398_37_16[8] = get_internal_image(4065);
+            images_playerskinmillatail_398_37_16[9] = get_internal_image(5928);
+            images_playerskinmillatail_398_37_16[10] = get_internal_image(6338);
+            images_playerskinmillatail_398_37_16[11] = get_internal_image(6649);
+            images_playerskinmillatail_398_37_16[12] = get_internal_image(6774);
+            images_playerskinmillatail_398_37_16[13] = get_internal_image(6808);
+            images_playerskinmillatail_398_37_16[14] = get_internal_image(6833);
+            images_playerskinmillatail_398_37_17[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_37_17[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_37_17[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_37_17[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_37_17[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_37_17[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_37_17[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_37_17[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_38_0[0] = get_internal_image(8378);
+            images_playerskinmillatail_398_39_0[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_40_0[0] = get_internal_image(1986);
+            images_playerskinmillatail_398_40_0[1] = get_internal_image(407);
+            images_playerskinmillatail_398_40_0[2] = get_internal_image(536);
+            images_playerskinmillatail_398_40_0[3] = get_internal_image(906);
+            images_playerskinmillatail_398_40_0[4] = get_internal_image(2004);
+            images_playerskinmillatail_398_40_0[5] = get_internal_image(3429);
+            images_playerskinmillatail_398_40_0[6] = get_internal_image(2099);
+            images_playerskinmillatail_398_40_0[7] = get_internal_image(3347);
+            images_playerskinmillatail_398_40_1[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_40_4[0] = get_internal_image(2099);
+            images_playerskinmillatail_398_40_7[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_40_10[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_40_14[0] = get_internal_image(7457);
+            images_playerskinmillatail_398_40_14[1] = get_internal_image(7461);
+            images_playerskinmillatail_398_40_14[2] = get_internal_image(7463);
+            images_playerskinmillatail_398_40_14[3] = get_internal_image(7462);
+            images_playerskinmillatail_398_40_14[4] = get_internal_image(7464);
+            images_playerskinmillatail_398_40_14[5] = get_internal_image(7465);
+            images_playerskinmillatail_398_40_14[6] = get_internal_image(7467);
+            images_playerskinmillatail_398_40_14[7] = get_internal_image(7468);
+            images_playerskinmillatail_398_40_16[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_40_16[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_40_16[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_40_16[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_40_16[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_40_16[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_40_16[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_40_16[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_40_20[0] = get_internal_image(6808);
+            images_playerskinmillatail_398_40_26[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_40_30[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_40_30[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_40_30[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_40_30[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_40_30[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_40_30[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_40_30[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_40_30[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_41_0[0] = get_internal_image(1986);
+            images_playerskinmillatail_398_41_0[1] = get_internal_image(407);
+            images_playerskinmillatail_398_41_0[2] = get_internal_image(536);
+            images_playerskinmillatail_398_41_0[3] = get_internal_image(906);
+            images_playerskinmillatail_398_41_0[4] = get_internal_image(2004);
+            images_playerskinmillatail_398_41_0[5] = get_internal_image(3429);
+            images_playerskinmillatail_398_41_0[6] = get_internal_image(2099);
+            images_playerskinmillatail_398_41_0[7] = get_internal_image(3347);
             images_playerskinmillatail_398_41_7[0] = get_internal_image(134);
             images_playerskinmillatail_398_41_7[1] = get_internal_image(160);
-            images_playerskinmillatail_398_41_7[2] = get_internal_image(1258);
-            images_playerskinmillatail_398_41_7[3] = get_internal_image(1534);
-            images_playerskinmillatail_398_41_7[4] = get_internal_image(2530);
-            images_playerskinmillatail_398_41_7[5] = get_internal_image(3118);
-            images_playerskinmillatail_398_41_7[6] = get_internal_image(5480);
-            images_playerskinmillatail_398_41_7[7] = get_internal_image(9351);
-            images_playerskinmillatail_398_41_13[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_41_13[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_41_13[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_41_13[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_41_13[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_41_13[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_41_13[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_41_13[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_41_14[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_41_15[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_41_16[0] = get_internal_image(1432);
-            images_playerskinmillatail_398_41_16[1] = get_internal_image(4070);
-            images_playerskinmillatail_398_41_16[2] = get_internal_image(5937);
-            images_playerskinmillatail_398_41_16[3] = get_internal_image(6349);
-            images_playerskinmillatail_398_41_16[4] = get_internal_image(6664);
-            images_playerskinmillatail_398_41_16[5] = get_internal_image(6785);
-            images_playerskinmillatail_398_41_16[6] = get_internal_image(6819);
-            images_playerskinmillatail_398_41_16[7] = get_internal_image(6844);
-            images_playerskinmillatail_398_41_24[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_41_29[0] = get_internal_image(1987);
-            images_playerskinmillatail_398_41_29[1] = get_internal_image(409);
-            images_playerskinmillatail_398_41_29[2] = get_internal_image(539);
-            images_playerskinmillatail_398_41_29[3] = get_internal_image(908);
-            images_playerskinmillatail_398_41_29[4] = get_internal_image(2005);
-            images_playerskinmillatail_398_41_29[5] = get_internal_image(3438);
-            images_playerskinmillatail_398_41_29[6] = get_internal_image(2102);
-            images_playerskinmillatail_398_41_29[7] = get_internal_image(3355);
-            images_playerskinmillatail_398_41_30[0] = get_internal_image(2892);
-            images_playerskinmillatail_398_41_31[0] = get_internal_image(2892);
+            images_playerskinmillatail_398_41_7[2] = get_internal_image(1256);
+            images_playerskinmillatail_398_41_7[3] = get_internal_image(1532);
+            images_playerskinmillatail_398_41_7[4] = get_internal_image(2525);
+            images_playerskinmillatail_398_41_7[5] = get_internal_image(3111);
+            images_playerskinmillatail_398_41_7[6] = get_internal_image(5476);
+            images_playerskinmillatail_398_41_7[7] = get_internal_image(9395);
+            images_playerskinmillatail_398_41_13[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_41_13[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_41_13[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_41_13[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_41_13[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_41_13[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_41_13[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_41_13[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_41_14[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_41_15[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_41_16[0] = get_internal_image(1430);
+            images_playerskinmillatail_398_41_16[1] = get_internal_image(4065);
+            images_playerskinmillatail_398_41_16[2] = get_internal_image(5928);
+            images_playerskinmillatail_398_41_16[3] = get_internal_image(6338);
+            images_playerskinmillatail_398_41_16[4] = get_internal_image(6649);
+            images_playerskinmillatail_398_41_16[5] = get_internal_image(6774);
+            images_playerskinmillatail_398_41_16[6] = get_internal_image(6808);
+            images_playerskinmillatail_398_41_16[7] = get_internal_image(6833);
+            images_playerskinmillatail_398_41_24[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_41_29[0] = get_internal_image(1986);
+            images_playerskinmillatail_398_41_29[1] = get_internal_image(407);
+            images_playerskinmillatail_398_41_29[2] = get_internal_image(536);
+            images_playerskinmillatail_398_41_29[3] = get_internal_image(906);
+            images_playerskinmillatail_398_41_29[4] = get_internal_image(2004);
+            images_playerskinmillatail_398_41_29[5] = get_internal_image(3429);
+            images_playerskinmillatail_398_41_29[6] = get_internal_image(2099);
+            images_playerskinmillatail_398_41_29[7] = get_internal_image(3347);
+            images_playerskinmillatail_398_41_30[0] = get_internal_image(2883);
+            images_playerskinmillatail_398_41_31[0] = get_internal_image(2883);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -4526,320 +4953,320 @@ public:
         this->animations = &anim_playerskincarolbike_399;
         if (!anim_playerskincarolbike_399_initialized) {
             anim_playerskincarolbike_399_initialized = true;
-            images_playerskincarolbike_399_0_0[0] = get_internal_image(3716);
-            images_playerskincarolbike_399_0_0[1] = get_internal_image(3756);
-            images_playerskincarolbike_399_0_0[2] = get_internal_image(3757);
-            images_playerskincarolbike_399_0_1[0] = get_internal_image(3716);
-            images_playerskincarolbike_399_0_1[1] = get_internal_image(3756);
-            images_playerskincarolbike_399_0_1[2] = get_internal_image(3757);
-            images_playerskincarolbike_399_0_1[3] = get_internal_image(3774);
-            images_playerskincarolbike_399_0_1[4] = get_internal_image(3775);
-            images_playerskincarolbike_399_0_1[5] = get_internal_image(3777);
-            images_playerskincarolbike_399_0_1[6] = get_internal_image(3780);
-            images_playerskincarolbike_399_0_1[7] = get_internal_image(3781);
-            images_playerskincarolbike_399_0_1[8] = get_internal_image(3787);
-            images_playerskincarolbike_399_0_1[9] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[10] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[11] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[12] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[13] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[14] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[15] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[16] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[17] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[18] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[19] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[20] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[21] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[22] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[23] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[24] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[25] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[26] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[27] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[28] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[29] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[30] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[31] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[32] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[33] = get_internal_image(3791);
-            images_playerskincarolbike_399_0_1[34] = get_internal_image(3713);
-            images_playerskincarolbike_399_0_1[35] = get_internal_image(3794);
-            images_playerskincarolbike_399_0_1[36] = get_internal_image(3780);
-            images_playerskincarolbike_399_0_1[37] = get_internal_image(3781);
-            images_playerskincarolbike_399_0_1[38] = get_internal_image(3787);
-            images_playerskincarolbike_399_0_1[39] = get_internal_image(3774);
-            images_playerskincarolbike_399_0_1[40] = get_internal_image(3775);
-            images_playerskincarolbike_399_0_1[41] = get_internal_image(3777);
-            images_playerskincarolbike_399_0_16[0] = get_internal_image(3545);
-            images_playerskincarolbike_399_0_16[1] = get_internal_image(3551);
-            images_playerskincarolbike_399_0_16[2] = get_internal_image(3594);
-            images_playerskincarolbike_399_0_17[0] = get_internal_image(3545);
-            images_playerskincarolbike_399_0_17[1] = get_internal_image(3551);
-            images_playerskincarolbike_399_0_17[2] = get_internal_image(3594);
-            images_playerskincarolbike_399_0_17[3] = get_internal_image(3600);
-            images_playerskincarolbike_399_0_17[4] = get_internal_image(3603);
-            images_playerskincarolbike_399_0_17[5] = get_internal_image(3604);
-            images_playerskincarolbike_399_0_17[6] = get_internal_image(3605);
-            images_playerskincarolbike_399_0_17[7] = get_internal_image(3609);
-            images_playerskincarolbike_399_0_17[8] = get_internal_image(3610);
-            images_playerskincarolbike_399_0_17[9] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[10] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[11] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[12] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[13] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[14] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[15] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[16] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[17] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[18] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[19] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[20] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[21] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[22] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[23] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[24] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[25] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[26] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[27] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[28] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[29] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[30] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[31] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[32] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[33] = get_internal_image(3793);
-            images_playerskincarolbike_399_0_17[34] = get_internal_image(3795);
-            images_playerskincarolbike_399_0_17[35] = get_internal_image(3796);
-            images_playerskincarolbike_399_0_17[36] = get_internal_image(3605);
-            images_playerskincarolbike_399_0_17[37] = get_internal_image(3609);
-            images_playerskincarolbike_399_0_17[38] = get_internal_image(3610);
-            images_playerskincarolbike_399_0_17[39] = get_internal_image(3600);
-            images_playerskincarolbike_399_0_17[40] = get_internal_image(3603);
-            images_playerskincarolbike_399_0_17[41] = get_internal_image(3604);
-            images_playerskincarolbike_399_1_0[0] = get_internal_image(3530);
-            images_playerskincarolbike_399_1_0[1] = get_internal_image(3531);
-            images_playerskincarolbike_399_1_16[0] = get_internal_image(3539);
-            images_playerskincarolbike_399_1_16[1] = get_internal_image(3710);
-            images_playerskincarolbike_399_2_0[0] = get_internal_image(3530);
-            images_playerskincarolbike_399_2_0[1] = get_internal_image(3531);
-            images_playerskincarolbike_399_2_16[0] = get_internal_image(3539);
-            images_playerskincarolbike_399_2_16[1] = get_internal_image(3710);
-            images_playerskincarolbike_399_7_0[0] = get_internal_image(4258);
-            images_playerskincarolbike_399_7_0[1] = get_internal_image(4259);
-            images_playerskincarolbike_399_7_0[2] = get_internal_image(4261);
-            images_playerskincarolbike_399_7_0[3] = get_internal_image(4264);
-            images_playerskincarolbike_399_7_0[4] = get_internal_image(4262);
-            images_playerskincarolbike_399_7_0[5] = get_internal_image(4265);
-            images_playerskincarolbike_399_7_0[6] = get_internal_image(4263);
-            images_playerskincarolbike_399_7_0[7] = get_internal_image(4266);
-            images_playerskincarolbike_399_7_16[0] = get_internal_image(4260);
-            images_playerskincarolbike_399_7_16[1] = get_internal_image(4267);
-            images_playerskincarolbike_399_7_16[2] = get_internal_image(4272);
-            images_playerskincarolbike_399_7_16[3] = get_internal_image(4279);
-            images_playerskincarolbike_399_7_16[4] = get_internal_image(4280);
-            images_playerskincarolbike_399_7_16[5] = get_internal_image(4282);
-            images_playerskincarolbike_399_7_16[6] = get_internal_image(4283);
-            images_playerskincarolbike_399_7_16[7] = get_internal_image(4284);
-            images_playerskincarolbike_399_8_0[0] = get_internal_image(4294);
-            images_playerskincarolbike_399_8_0[1] = get_internal_image(2993);
-            images_playerskincarolbike_399_8_0[2] = get_internal_image(4295);
-            images_playerskincarolbike_399_8_0[3] = get_internal_image(2986);
-            images_playerskincarolbike_399_8_0[4] = get_internal_image(4296);
-            images_playerskincarolbike_399_8_0[5] = get_internal_image(2986);
-            images_playerskincarolbike_399_8_0[6] = get_internal_image(4297);
-            images_playerskincarolbike_399_8_0[7] = get_internal_image(2986);
-            images_playerskincarolbike_399_8_0[8] = get_internal_image(3002);
-            images_playerskincarolbike_399_8_16[0] = get_internal_image(4293);
-            images_playerskincarolbike_399_8_16[1] = get_internal_image(3005);
-            images_playerskincarolbike_399_8_16[2] = get_internal_image(4298);
-            images_playerskincarolbike_399_8_16[3] = get_internal_image(3007);
-            images_playerskincarolbike_399_8_16[4] = get_internal_image(4299);
-            images_playerskincarolbike_399_8_16[5] = get_internal_image(3007);
-            images_playerskincarolbike_399_8_16[6] = get_internal_image(4300);
-            images_playerskincarolbike_399_8_16[7] = get_internal_image(3007);
-            images_playerskincarolbike_399_8_16[8] = get_internal_image(3008);
-            images_playerskincarolbike_399_9_0[0] = get_internal_image(4212);
-            images_playerskincarolbike_399_9_0[1] = get_internal_image(4241);
-            images_playerskincarolbike_399_10_0[0] = get_internal_image(2970);
-            images_playerskincarolbike_399_10_0[1] = get_internal_image(2943);
-            images_playerskincarolbike_399_10_0[2] = get_internal_image(2969);
-            images_playerskincarolbike_399_10_16[0] = get_internal_image(2952);
-            images_playerskincarolbike_399_10_16[1] = get_internal_image(2971);
-            images_playerskincarolbike_399_10_16[2] = get_internal_image(2972);
-            images_playerskincarolbike_399_11_0[0] = get_internal_image(3692);
-            images_playerskincarolbike_399_11_0[1] = get_internal_image(3697);
-            images_playerskincarolbike_399_11_0[2] = get_internal_image(3694);
-            images_playerskincarolbike_399_11_16[0] = get_internal_image(3699);
-            images_playerskincarolbike_399_11_16[1] = get_internal_image(3703);
-            images_playerskincarolbike_399_11_16[2] = get_internal_image(3705);
-            images_playerskincarolbike_399_12_0[0] = get_internal_image(4242);
-            images_playerskincarolbike_399_12_0[1] = get_internal_image(4244);
-            images_playerskincarolbike_399_12_16[0] = get_internal_image(4245);
-            images_playerskincarolbike_399_12_16[1] = get_internal_image(4249);
-            images_playerskincarolbike_399_13_0[0] = get_internal_image(3800);
-            images_playerskincarolbike_399_13_0[1] = get_internal_image(3801);
-            images_playerskincarolbike_399_13_16[0] = get_internal_image(3799);
-            images_playerskincarolbike_399_13_16[1] = get_internal_image(3802);
-            images_playerskincarolbike_399_14_0[0] = get_internal_image(3804);
-            images_playerskincarolbike_399_14_0[1] = get_internal_image(3840);
-            images_playerskincarolbike_399_14_16[0] = get_internal_image(3803);
-            images_playerskincarolbike_399_14_16[1] = get_internal_image(3841);
-            images_playerskincarolbike_399_15_0[0] = get_internal_image(2975);
-            images_playerskincarolbike_399_15_0[1] = get_internal_image(2973);
-            images_playerskincarolbike_399_15_0[2] = get_internal_image(2976);
-            images_playerskincarolbike_399_15_0[3] = get_internal_image(2974);
-            images_playerskincarolbike_399_15_0[4] = get_internal_image(2977);
-            images_playerskincarolbike_399_15_0[5] = get_internal_image(2978);
-            images_playerskincarolbike_399_15_16[0] = get_internal_image(2979);
-            images_playerskincarolbike_399_15_16[1] = get_internal_image(2980);
-            images_playerskincarolbike_399_15_16[2] = get_internal_image(2981);
-            images_playerskincarolbike_399_15_16[3] = get_internal_image(2982);
-            images_playerskincarolbike_399_15_16[4] = get_internal_image(2983);
-            images_playerskincarolbike_399_15_16[5] = get_internal_image(2985);
-            images_playerskincarolbike_399_16_0[0] = get_internal_image(2521);
-            images_playerskincarolbike_399_16_0[1] = get_internal_image(3014);
-            images_playerskincarolbike_399_16_16[0] = get_internal_image(3006);
-            images_playerskincarolbike_399_16_16[1] = get_internal_image(3052);
-            images_playerskincarolbike_399_17_0[0] = get_internal_image(3086);
-            images_playerskincarolbike_399_17_0[1] = get_internal_image(4006);
-            images_playerskincarolbike_399_17_0[2] = get_internal_image(4017);
-            images_playerskincarolbike_399_17_0[3] = get_internal_image(4006);
+            images_playerskincarolbike_399_0_0[0] = get_internal_image(3709);
+            images_playerskincarolbike_399_0_0[1] = get_internal_image(3749);
+            images_playerskincarolbike_399_0_0[2] = get_internal_image(3750);
+            images_playerskincarolbike_399_0_1[0] = get_internal_image(3709);
+            images_playerskincarolbike_399_0_1[1] = get_internal_image(3749);
+            images_playerskincarolbike_399_0_1[2] = get_internal_image(3750);
+            images_playerskincarolbike_399_0_1[3] = get_internal_image(3768);
+            images_playerskincarolbike_399_0_1[4] = get_internal_image(3769);
+            images_playerskincarolbike_399_0_1[5] = get_internal_image(3771);
+            images_playerskincarolbike_399_0_1[6] = get_internal_image(3774);
+            images_playerskincarolbike_399_0_1[7] = get_internal_image(3775);
+            images_playerskincarolbike_399_0_1[8] = get_internal_image(3781);
+            images_playerskincarolbike_399_0_1[9] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[10] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[11] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[12] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[13] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[14] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[15] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[16] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[17] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[18] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[19] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[20] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[21] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[22] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[23] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[24] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[25] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[26] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[27] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[28] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[29] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[30] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[31] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[32] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[33] = get_internal_image(3785);
+            images_playerskincarolbike_399_0_1[34] = get_internal_image(3706);
+            images_playerskincarolbike_399_0_1[35] = get_internal_image(3788);
+            images_playerskincarolbike_399_0_1[36] = get_internal_image(3774);
+            images_playerskincarolbike_399_0_1[37] = get_internal_image(3775);
+            images_playerskincarolbike_399_0_1[38] = get_internal_image(3781);
+            images_playerskincarolbike_399_0_1[39] = get_internal_image(3768);
+            images_playerskincarolbike_399_0_1[40] = get_internal_image(3769);
+            images_playerskincarolbike_399_0_1[41] = get_internal_image(3771);
+            images_playerskincarolbike_399_0_16[0] = get_internal_image(3539);
+            images_playerskincarolbike_399_0_16[1] = get_internal_image(3545);
+            images_playerskincarolbike_399_0_16[2] = get_internal_image(3588);
+            images_playerskincarolbike_399_0_17[0] = get_internal_image(3539);
+            images_playerskincarolbike_399_0_17[1] = get_internal_image(3545);
+            images_playerskincarolbike_399_0_17[2] = get_internal_image(3588);
+            images_playerskincarolbike_399_0_17[3] = get_internal_image(3594);
+            images_playerskincarolbike_399_0_17[4] = get_internal_image(3597);
+            images_playerskincarolbike_399_0_17[5] = get_internal_image(3598);
+            images_playerskincarolbike_399_0_17[6] = get_internal_image(3599);
+            images_playerskincarolbike_399_0_17[7] = get_internal_image(3603);
+            images_playerskincarolbike_399_0_17[8] = get_internal_image(3604);
+            images_playerskincarolbike_399_0_17[9] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[10] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[11] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[12] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[13] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[14] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[15] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[16] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[17] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[18] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[19] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[20] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[21] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[22] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[23] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[24] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[25] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[26] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[27] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[28] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[29] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[30] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[31] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[32] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[33] = get_internal_image(3787);
+            images_playerskincarolbike_399_0_17[34] = get_internal_image(3789);
+            images_playerskincarolbike_399_0_17[35] = get_internal_image(3790);
+            images_playerskincarolbike_399_0_17[36] = get_internal_image(3599);
+            images_playerskincarolbike_399_0_17[37] = get_internal_image(3603);
+            images_playerskincarolbike_399_0_17[38] = get_internal_image(3604);
+            images_playerskincarolbike_399_0_17[39] = get_internal_image(3594);
+            images_playerskincarolbike_399_0_17[40] = get_internal_image(3597);
+            images_playerskincarolbike_399_0_17[41] = get_internal_image(3598);
+            images_playerskincarolbike_399_1_0[0] = get_internal_image(3524);
+            images_playerskincarolbike_399_1_0[1] = get_internal_image(3525);
+            images_playerskincarolbike_399_1_16[0] = get_internal_image(3533);
+            images_playerskincarolbike_399_1_16[1] = get_internal_image(3703);
+            images_playerskincarolbike_399_2_0[0] = get_internal_image(3524);
+            images_playerskincarolbike_399_2_0[1] = get_internal_image(3525);
+            images_playerskincarolbike_399_2_16[0] = get_internal_image(3533);
+            images_playerskincarolbike_399_2_16[1] = get_internal_image(3703);
+            images_playerskincarolbike_399_7_0[0] = get_internal_image(4255);
+            images_playerskincarolbike_399_7_0[1] = get_internal_image(4256);
+            images_playerskincarolbike_399_7_0[2] = get_internal_image(4258);
+            images_playerskincarolbike_399_7_0[3] = get_internal_image(4261);
+            images_playerskincarolbike_399_7_0[4] = get_internal_image(4259);
+            images_playerskincarolbike_399_7_0[5] = get_internal_image(4262);
+            images_playerskincarolbike_399_7_0[6] = get_internal_image(4260);
+            images_playerskincarolbike_399_7_0[7] = get_internal_image(4263);
+            images_playerskincarolbike_399_7_16[0] = get_internal_image(4257);
+            images_playerskincarolbike_399_7_16[1] = get_internal_image(4264);
+            images_playerskincarolbike_399_7_16[2] = get_internal_image(4269);
+            images_playerskincarolbike_399_7_16[3] = get_internal_image(4276);
+            images_playerskincarolbike_399_7_16[4] = get_internal_image(4277);
+            images_playerskincarolbike_399_7_16[5] = get_internal_image(4279);
+            images_playerskincarolbike_399_7_16[6] = get_internal_image(4280);
+            images_playerskincarolbike_399_7_16[7] = get_internal_image(4281);
+            images_playerskincarolbike_399_8_0[0] = get_internal_image(4291);
+            images_playerskincarolbike_399_8_0[1] = get_internal_image(2984);
+            images_playerskincarolbike_399_8_0[2] = get_internal_image(4292);
+            images_playerskincarolbike_399_8_0[3] = get_internal_image(2977);
+            images_playerskincarolbike_399_8_0[4] = get_internal_image(4293);
+            images_playerskincarolbike_399_8_0[5] = get_internal_image(2977);
+            images_playerskincarolbike_399_8_0[6] = get_internal_image(4294);
+            images_playerskincarolbike_399_8_0[7] = get_internal_image(2977);
+            images_playerskincarolbike_399_8_0[8] = get_internal_image(2993);
+            images_playerskincarolbike_399_8_16[0] = get_internal_image(4290);
+            images_playerskincarolbike_399_8_16[1] = get_internal_image(2996);
+            images_playerskincarolbike_399_8_16[2] = get_internal_image(4295);
+            images_playerskincarolbike_399_8_16[3] = get_internal_image(2998);
+            images_playerskincarolbike_399_8_16[4] = get_internal_image(4296);
+            images_playerskincarolbike_399_8_16[5] = get_internal_image(2998);
+            images_playerskincarolbike_399_8_16[6] = get_internal_image(4297);
+            images_playerskincarolbike_399_8_16[7] = get_internal_image(2998);
+            images_playerskincarolbike_399_8_16[8] = get_internal_image(2999);
+            images_playerskincarolbike_399_9_0[0] = get_internal_image(4209);
+            images_playerskincarolbike_399_9_0[1] = get_internal_image(4238);
+            images_playerskincarolbike_399_10_0[0] = get_internal_image(2961);
+            images_playerskincarolbike_399_10_0[1] = get_internal_image(2934);
+            images_playerskincarolbike_399_10_0[2] = get_internal_image(2960);
+            images_playerskincarolbike_399_10_16[0] = get_internal_image(2943);
+            images_playerskincarolbike_399_10_16[1] = get_internal_image(2962);
+            images_playerskincarolbike_399_10_16[2] = get_internal_image(2963);
+            images_playerskincarolbike_399_11_0[0] = get_internal_image(3685);
+            images_playerskincarolbike_399_11_0[1] = get_internal_image(3690);
+            images_playerskincarolbike_399_11_0[2] = get_internal_image(3687);
+            images_playerskincarolbike_399_11_16[0] = get_internal_image(3692);
+            images_playerskincarolbike_399_11_16[1] = get_internal_image(3696);
+            images_playerskincarolbike_399_11_16[2] = get_internal_image(3698);
+            images_playerskincarolbike_399_12_0[0] = get_internal_image(4239);
+            images_playerskincarolbike_399_12_0[1] = get_internal_image(4241);
+            images_playerskincarolbike_399_12_16[0] = get_internal_image(4242);
+            images_playerskincarolbike_399_12_16[1] = get_internal_image(4246);
+            images_playerskincarolbike_399_13_0[0] = get_internal_image(3794);
+            images_playerskincarolbike_399_13_0[1] = get_internal_image(3795);
+            images_playerskincarolbike_399_13_16[0] = get_internal_image(3793);
+            images_playerskincarolbike_399_13_16[1] = get_internal_image(3796);
+            images_playerskincarolbike_399_14_0[0] = get_internal_image(3798);
+            images_playerskincarolbike_399_14_0[1] = get_internal_image(3834);
+            images_playerskincarolbike_399_14_16[0] = get_internal_image(3797);
+            images_playerskincarolbike_399_14_16[1] = get_internal_image(3835);
+            images_playerskincarolbike_399_15_0[0] = get_internal_image(2966);
+            images_playerskincarolbike_399_15_0[1] = get_internal_image(2964);
+            images_playerskincarolbike_399_15_0[2] = get_internal_image(2967);
+            images_playerskincarolbike_399_15_0[3] = get_internal_image(2965);
+            images_playerskincarolbike_399_15_0[4] = get_internal_image(2968);
+            images_playerskincarolbike_399_15_0[5] = get_internal_image(2969);
+            images_playerskincarolbike_399_15_16[0] = get_internal_image(2970);
+            images_playerskincarolbike_399_15_16[1] = get_internal_image(2971);
+            images_playerskincarolbike_399_15_16[2] = get_internal_image(2972);
+            images_playerskincarolbike_399_15_16[3] = get_internal_image(2973);
+            images_playerskincarolbike_399_15_16[4] = get_internal_image(2974);
+            images_playerskincarolbike_399_15_16[5] = get_internal_image(2976);
+            images_playerskincarolbike_399_16_0[0] = get_internal_image(2516);
+            images_playerskincarolbike_399_16_0[1] = get_internal_image(3006);
+            images_playerskincarolbike_399_16_16[0] = get_internal_image(2997);
+            images_playerskincarolbike_399_16_16[1] = get_internal_image(3045);
+            images_playerskincarolbike_399_17_0[0] = get_internal_image(3079);
+            images_playerskincarolbike_399_17_0[1] = get_internal_image(4000);
+            images_playerskincarolbike_399_17_0[2] = get_internal_image(4011);
+            images_playerskincarolbike_399_17_0[3] = get_internal_image(4000);
             images_playerskincarolbike_399_20_0[0] = get_internal_image(5080);
             images_playerskincarolbike_399_20_0[1] = get_internal_image(5081);
             images_playerskincarolbike_399_20_16[0] = get_internal_image(5083);
             images_playerskincarolbike_399_20_16[1] = get_internal_image(5094);
-            images_playerskincarolbike_399_21_0[0] = get_internal_image(1151);
-            images_playerskincarolbike_399_21_0[1] = get_internal_image(1195);
-            images_playerskincarolbike_399_21_0[2] = get_internal_image(1217);
-            images_playerskincarolbike_399_21_0[3] = get_internal_image(1219);
-            images_playerskincarolbike_399_21_0[4] = get_internal_image(1218);
-            images_playerskincarolbike_399_21_0[5] = get_internal_image(1220);
-            images_playerskincarolbike_399_21_0[6] = get_internal_image(441);
-            images_playerskincarolbike_399_21_0[7] = get_internal_image(1221);
-            images_playerskincarolbike_399_21_0[8] = get_internal_image(1222);
-            images_playerskincarolbike_399_21_16[0] = get_internal_image(1216);
-            images_playerskincarolbike_399_21_16[1] = get_internal_image(1223);
-            images_playerskincarolbike_399_21_16[2] = get_internal_image(1224);
-            images_playerskincarolbike_399_21_16[3] = get_internal_image(1225);
-            images_playerskincarolbike_399_21_16[4] = get_internal_image(1226);
-            images_playerskincarolbike_399_21_16[5] = get_internal_image(1227);
-            images_playerskincarolbike_399_21_16[6] = get_internal_image(1313);
-            images_playerskincarolbike_399_21_16[7] = get_internal_image(1473);
-            images_playerskincarolbike_399_21_16[8] = get_internal_image(1740);
-            images_playerskincarolbike_399_23_0[0] = get_internal_image(3530);
-            images_playerskincarolbike_399_23_0[1] = get_internal_image(3531);
-            images_playerskincarolbike_399_23_16[0] = get_internal_image(3539);
-            images_playerskincarolbike_399_23_16[1] = get_internal_image(3710);
-            images_playerskincarolbike_399_24_0[0] = get_internal_image(3804);
-            images_playerskincarolbike_399_24_0[1] = get_internal_image(3840);
-            images_playerskincarolbike_399_24_16[0] = get_internal_image(3803);
-            images_playerskincarolbike_399_24_16[1] = get_internal_image(3841);
-            images_playerskincarolbike_399_25_0[0] = get_internal_image(3849);
-            images_playerskincarolbike_399_25_0[1] = get_internal_image(3879);
-            images_playerskincarolbike_399_25_0[2] = get_internal_image(3862);
-            images_playerskincarolbike_399_25_0[3] = get_internal_image(3875);
-            images_playerskincarolbike_399_25_0[4] = get_internal_image(3851);
-            images_playerskincarolbike_399_25_0[5] = get_internal_image(3877);
-            images_playerskincarolbike_399_25_16[0] = get_internal_image(3876);
-            images_playerskincarolbike_399_25_16[1] = get_internal_image(3889);
-            images_playerskincarolbike_399_25_16[2] = get_internal_image(3890);
-            images_playerskincarolbike_399_25_16[3] = get_internal_image(3891);
-            images_playerskincarolbike_399_25_16[4] = get_internal_image(3897);
-            images_playerskincarolbike_399_25_16[5] = get_internal_image(3898);
-            images_playerskincarolbike_399_26_0[0] = get_internal_image(3899);
-            images_playerskincarolbike_399_26_0[1] = get_internal_image(3900);
-            images_playerskincarolbike_399_26_0[2] = get_internal_image(3925);
-            images_playerskincarolbike_399_26_0[3] = get_internal_image(3921);
-            images_playerskincarolbike_399_26_0[4] = get_internal_image(3923);
-            images_playerskincarolbike_399_26_0[5] = get_internal_image(3926);
-            images_playerskincarolbike_399_26_16[0] = get_internal_image(3901);
-            images_playerskincarolbike_399_26_16[1] = get_internal_image(3927);
-            images_playerskincarolbike_399_26_16[2] = get_internal_image(3928);
-            images_playerskincarolbike_399_26_16[3] = get_internal_image(3929);
-            images_playerskincarolbike_399_26_16[4] = get_internal_image(3942);
-            images_playerskincarolbike_399_26_16[5] = get_internal_image(3959);
-            images_playerskincarolbike_399_27_0[0] = get_internal_image(2993);
-            images_playerskincarolbike_399_27_0[1] = get_internal_image(2993);
-            images_playerskincarolbike_399_27_0[2] = get_internal_image(2993);
-            images_playerskincarolbike_399_27_0[3] = get_internal_image(2986);
-            images_playerskincarolbike_399_27_16[0] = get_internal_image(3005);
-            images_playerskincarolbike_399_27_16[1] = get_internal_image(3005);
-            images_playerskincarolbike_399_27_16[2] = get_internal_image(3005);
-            images_playerskincarolbike_399_27_16[3] = get_internal_image(3007);
-            images_playerskincarolbike_399_29_0[0] = get_internal_image(3960);
-            images_playerskincarolbike_399_29_0[1] = get_internal_image(3963);
-            images_playerskincarolbike_399_29_0[2] = get_internal_image(3964);
-            images_playerskincarolbike_399_29_0[3] = get_internal_image(3965);
-            images_playerskincarolbike_399_29_0[4] = get_internal_image(3966);
-            images_playerskincarolbike_399_29_0[5] = get_internal_image(3967);
-            images_playerskincarolbike_399_29_16[0] = get_internal_image(3961);
-            images_playerskincarolbike_399_29_16[1] = get_internal_image(3978);
-            images_playerskincarolbike_399_29_16[2] = get_internal_image(4000);
-            images_playerskincarolbike_399_29_16[3] = get_internal_image(4002);
-            images_playerskincarolbike_399_29_16[4] = get_internal_image(4003);
-            images_playerskincarolbike_399_29_16[5] = get_internal_image(4005);
-            images_playerskincarolbike_399_30_0[0] = get_internal_image(3716);
-            images_playerskincarolbike_399_30_0[1] = get_internal_image(3756);
-            images_playerskincarolbike_399_30_0[2] = get_internal_image(3757);
-            images_playerskincarolbike_399_30_16[0] = get_internal_image(3545);
-            images_playerskincarolbike_399_30_16[1] = get_internal_image(3551);
-            images_playerskincarolbike_399_30_16[2] = get_internal_image(3594);
-            images_playerskincarolbike_399_31_0[0] = get_internal_image(4021);
-            images_playerskincarolbike_399_31_0[1] = get_internal_image(4023);
-            images_playerskincarolbike_399_31_16[0] = get_internal_image(4026);
-            images_playerskincarolbike_399_31_16[1] = get_internal_image(4033);
-            images_playerskincarolbike_399_32_0[0] = get_internal_image(4057);
-            images_playerskincarolbike_399_32_0[1] = get_internal_image(4034);
-            images_playerskincarolbike_399_32_16[0] = get_internal_image(4064);
-            images_playerskincarolbike_399_32_16[1] = get_internal_image(4110);
-            images_playerskincarolbike_399_33_0[0] = get_internal_image(4018);
-            images_playerskincarolbike_399_33_0[1] = get_internal_image(3873);
-            images_playerskincarolbike_399_33_0[2] = get_internal_image(4016);
-            images_playerskincarolbike_399_33_0[3] = get_internal_image(3835);
-            images_playerskincarolbike_399_33_0[4] = get_internal_image(3510);
-            images_playerskincarolbike_399_33_0[5] = get_internal_image(3403);
-            images_playerskincarolbike_399_33_0[6] = get_internal_image(3394);
-            images_playerskincarolbike_399_33_0[7] = get_internal_image(3393);
-            images_playerskincarolbike_399_33_0[8] = get_internal_image(3348);
-            images_playerskincarolbike_399_33_16[0] = get_internal_image(4019);
-            images_playerskincarolbike_399_33_16[1] = get_internal_image(4020);
-            images_playerskincarolbike_399_33_16[2] = get_internal_image(4022);
-            images_playerskincarolbike_399_33_16[3] = get_internal_image(4024);
-            images_playerskincarolbike_399_33_16[4] = get_internal_image(4025);
-            images_playerskincarolbike_399_33_16[5] = get_internal_image(4844);
-            images_playerskincarolbike_399_33_16[6] = get_internal_image(4863);
-            images_playerskincarolbike_399_33_16[7] = get_internal_image(4880);
-            images_playerskincarolbike_399_33_16[8] = get_internal_image(4881);
-            images_playerskincarolbike_399_35_0[0] = get_internal_image(4212);
-            images_playerskincarolbike_399_35_0[1] = get_internal_image(4241);
-            images_playerskincarolbike_399_36_0[0] = get_internal_image(9977);
+            images_playerskincarolbike_399_21_0[0] = get_internal_image(1149);
+            images_playerskincarolbike_399_21_0[1] = get_internal_image(1193);
+            images_playerskincarolbike_399_21_0[2] = get_internal_image(1215);
+            images_playerskincarolbike_399_21_0[3] = get_internal_image(1217);
+            images_playerskincarolbike_399_21_0[4] = get_internal_image(1216);
+            images_playerskincarolbike_399_21_0[5] = get_internal_image(1218);
+            images_playerskincarolbike_399_21_0[6] = get_internal_image(439);
+            images_playerskincarolbike_399_21_0[7] = get_internal_image(1219);
+            images_playerskincarolbike_399_21_0[8] = get_internal_image(1220);
+            images_playerskincarolbike_399_21_16[0] = get_internal_image(1214);
+            images_playerskincarolbike_399_21_16[1] = get_internal_image(1221);
+            images_playerskincarolbike_399_21_16[2] = get_internal_image(1222);
+            images_playerskincarolbike_399_21_16[3] = get_internal_image(1223);
+            images_playerskincarolbike_399_21_16[4] = get_internal_image(1224);
+            images_playerskincarolbike_399_21_16[5] = get_internal_image(1225);
+            images_playerskincarolbike_399_21_16[6] = get_internal_image(1311);
+            images_playerskincarolbike_399_21_16[7] = get_internal_image(1471);
+            images_playerskincarolbike_399_21_16[8] = get_internal_image(1738);
+            images_playerskincarolbike_399_23_0[0] = get_internal_image(3524);
+            images_playerskincarolbike_399_23_0[1] = get_internal_image(3525);
+            images_playerskincarolbike_399_23_16[0] = get_internal_image(3533);
+            images_playerskincarolbike_399_23_16[1] = get_internal_image(3703);
+            images_playerskincarolbike_399_24_0[0] = get_internal_image(3798);
+            images_playerskincarolbike_399_24_0[1] = get_internal_image(3834);
+            images_playerskincarolbike_399_24_16[0] = get_internal_image(3797);
+            images_playerskincarolbike_399_24_16[1] = get_internal_image(3835);
+            images_playerskincarolbike_399_25_0[0] = get_internal_image(3843);
+            images_playerskincarolbike_399_25_0[1] = get_internal_image(3873);
+            images_playerskincarolbike_399_25_0[2] = get_internal_image(3856);
+            images_playerskincarolbike_399_25_0[3] = get_internal_image(3869);
+            images_playerskincarolbike_399_25_0[4] = get_internal_image(3845);
+            images_playerskincarolbike_399_25_0[5] = get_internal_image(3871);
+            images_playerskincarolbike_399_25_16[0] = get_internal_image(3870);
+            images_playerskincarolbike_399_25_16[1] = get_internal_image(3883);
+            images_playerskincarolbike_399_25_16[2] = get_internal_image(3884);
+            images_playerskincarolbike_399_25_16[3] = get_internal_image(3885);
+            images_playerskincarolbike_399_25_16[4] = get_internal_image(3891);
+            images_playerskincarolbike_399_25_16[5] = get_internal_image(3892);
+            images_playerskincarolbike_399_26_0[0] = get_internal_image(3893);
+            images_playerskincarolbike_399_26_0[1] = get_internal_image(3894);
+            images_playerskincarolbike_399_26_0[2] = get_internal_image(3919);
+            images_playerskincarolbike_399_26_0[3] = get_internal_image(3915);
+            images_playerskincarolbike_399_26_0[4] = get_internal_image(3917);
+            images_playerskincarolbike_399_26_0[5] = get_internal_image(3920);
+            images_playerskincarolbike_399_26_16[0] = get_internal_image(3895);
+            images_playerskincarolbike_399_26_16[1] = get_internal_image(3921);
+            images_playerskincarolbike_399_26_16[2] = get_internal_image(3922);
+            images_playerskincarolbike_399_26_16[3] = get_internal_image(3923);
+            images_playerskincarolbike_399_26_16[4] = get_internal_image(3936);
+            images_playerskincarolbike_399_26_16[5] = get_internal_image(3953);
+            images_playerskincarolbike_399_27_0[0] = get_internal_image(2984);
+            images_playerskincarolbike_399_27_0[1] = get_internal_image(2984);
+            images_playerskincarolbike_399_27_0[2] = get_internal_image(2984);
+            images_playerskincarolbike_399_27_0[3] = get_internal_image(2977);
+            images_playerskincarolbike_399_27_16[0] = get_internal_image(2996);
+            images_playerskincarolbike_399_27_16[1] = get_internal_image(2996);
+            images_playerskincarolbike_399_27_16[2] = get_internal_image(2996);
+            images_playerskincarolbike_399_27_16[3] = get_internal_image(2998);
+            images_playerskincarolbike_399_29_0[0] = get_internal_image(3954);
+            images_playerskincarolbike_399_29_0[1] = get_internal_image(3957);
+            images_playerskincarolbike_399_29_0[2] = get_internal_image(3958);
+            images_playerskincarolbike_399_29_0[3] = get_internal_image(3959);
+            images_playerskincarolbike_399_29_0[4] = get_internal_image(3960);
+            images_playerskincarolbike_399_29_0[5] = get_internal_image(3961);
+            images_playerskincarolbike_399_29_16[0] = get_internal_image(3955);
+            images_playerskincarolbike_399_29_16[1] = get_internal_image(3972);
+            images_playerskincarolbike_399_29_16[2] = get_internal_image(3994);
+            images_playerskincarolbike_399_29_16[3] = get_internal_image(3996);
+            images_playerskincarolbike_399_29_16[4] = get_internal_image(3997);
+            images_playerskincarolbike_399_29_16[5] = get_internal_image(3999);
+            images_playerskincarolbike_399_30_0[0] = get_internal_image(3709);
+            images_playerskincarolbike_399_30_0[1] = get_internal_image(3749);
+            images_playerskincarolbike_399_30_0[2] = get_internal_image(3750);
+            images_playerskincarolbike_399_30_16[0] = get_internal_image(3539);
+            images_playerskincarolbike_399_30_16[1] = get_internal_image(3545);
+            images_playerskincarolbike_399_30_16[2] = get_internal_image(3588);
+            images_playerskincarolbike_399_31_0[0] = get_internal_image(4015);
+            images_playerskincarolbike_399_31_0[1] = get_internal_image(4017);
+            images_playerskincarolbike_399_31_16[0] = get_internal_image(4020);
+            images_playerskincarolbike_399_31_16[1] = get_internal_image(4027);
+            images_playerskincarolbike_399_32_0[0] = get_internal_image(4051);
+            images_playerskincarolbike_399_32_0[1] = get_internal_image(4028);
+            images_playerskincarolbike_399_32_16[0] = get_internal_image(4058);
+            images_playerskincarolbike_399_32_16[1] = get_internal_image(4107);
+            images_playerskincarolbike_399_33_0[0] = get_internal_image(4012);
+            images_playerskincarolbike_399_33_0[1] = get_internal_image(3867);
+            images_playerskincarolbike_399_33_0[2] = get_internal_image(4010);
+            images_playerskincarolbike_399_33_0[3] = get_internal_image(3829);
+            images_playerskincarolbike_399_33_0[4] = get_internal_image(3504);
+            images_playerskincarolbike_399_33_0[5] = get_internal_image(3395);
+            images_playerskincarolbike_399_33_0[6] = get_internal_image(3386);
+            images_playerskincarolbike_399_33_0[7] = get_internal_image(3385);
+            images_playerskincarolbike_399_33_0[8] = get_internal_image(3340);
+            images_playerskincarolbike_399_33_16[0] = get_internal_image(4013);
+            images_playerskincarolbike_399_33_16[1] = get_internal_image(4014);
+            images_playerskincarolbike_399_33_16[2] = get_internal_image(4016);
+            images_playerskincarolbike_399_33_16[3] = get_internal_image(4018);
+            images_playerskincarolbike_399_33_16[4] = get_internal_image(4019);
+            images_playerskincarolbike_399_33_16[5] = get_internal_image(4847);
+            images_playerskincarolbike_399_33_16[6] = get_internal_image(4866);
+            images_playerskincarolbike_399_33_16[7] = get_internal_image(4882);
+            images_playerskincarolbike_399_33_16[8] = get_internal_image(4883);
+            images_playerskincarolbike_399_35_0[0] = get_internal_image(4209);
+            images_playerskincarolbike_399_35_0[1] = get_internal_image(4238);
+            images_playerskincarolbike_399_36_0[0] = get_internal_image(10021);
             images_playerskincarolbike_399_37_0[0] = get_internal_image(5080);
             images_playerskincarolbike_399_37_0[1] = get_internal_image(5081);
             images_playerskincarolbike_399_37_16[0] = get_internal_image(5083);
             images_playerskincarolbike_399_37_16[1] = get_internal_image(5094);
-            images_playerskincarolbike_399_39_0[0] = get_internal_image(4254);
-            images_playerskincarolbike_399_39_0[1] = get_internal_image(4252);
-            images_playerskincarolbike_399_39_0[2] = get_internal_image(4250);
-            images_playerskincarolbike_399_39_0[3] = get_internal_image(4251);
-            images_playerskincarolbike_399_39_16[0] = get_internal_image(4253);
-            images_playerskincarolbike_399_39_16[1] = get_internal_image(4255);
-            images_playerskincarolbike_399_39_16[2] = get_internal_image(4256);
-            images_playerskincarolbike_399_39_16[3] = get_internal_image(4257);
-            images_playerskincarolbike_399_40_0[0] = get_internal_image(3774);
-            images_playerskincarolbike_399_40_0[1] = get_internal_image(3775);
-            images_playerskincarolbike_399_40_0[2] = get_internal_image(3777);
-            images_playerskincarolbike_399_40_0[3] = get_internal_image(609);
-            images_playerskincarolbike_399_40_0[4] = get_internal_image(1669);
-            images_playerskincarolbike_399_40_0[5] = get_internal_image(3593);
-            images_playerskincarolbike_399_40_0[6] = get_internal_image(4564);
-            images_playerskincarolbike_399_40_0[7] = get_internal_image(11439);
-            images_playerskincarolbike_399_40_0[8] = get_internal_image(11440);
-            images_playerskincarolbike_399_40_7[0] = get_internal_image(2523);
-            images_playerskincarolbike_399_40_9[0] = get_internal_image(348);
-            images_playerskincarolbike_399_40_14[0] = get_internal_image(4245);
-            images_playerskincarolbike_399_40_14[1] = get_internal_image(4249);
-            images_playerskincarolbike_399_40_30[0] = get_internal_image(4242);
-            images_playerskincarolbike_399_40_30[1] = get_internal_image(4244);
+            images_playerskincarolbike_399_39_0[0] = get_internal_image(4251);
+            images_playerskincarolbike_399_39_0[1] = get_internal_image(4249);
+            images_playerskincarolbike_399_39_0[2] = get_internal_image(4247);
+            images_playerskincarolbike_399_39_0[3] = get_internal_image(4248);
+            images_playerskincarolbike_399_39_16[0] = get_internal_image(4250);
+            images_playerskincarolbike_399_39_16[1] = get_internal_image(4252);
+            images_playerskincarolbike_399_39_16[2] = get_internal_image(4253);
+            images_playerskincarolbike_399_39_16[3] = get_internal_image(4254);
+            images_playerskincarolbike_399_40_0[0] = get_internal_image(3768);
+            images_playerskincarolbike_399_40_0[1] = get_internal_image(3769);
+            images_playerskincarolbike_399_40_0[2] = get_internal_image(3771);
+            images_playerskincarolbike_399_40_0[3] = get_internal_image(606);
+            images_playerskincarolbike_399_40_0[4] = get_internal_image(1667);
+            images_playerskincarolbike_399_40_0[5] = get_internal_image(3587);
+            images_playerskincarolbike_399_40_0[6] = get_internal_image(4567);
+            images_playerskincarolbike_399_40_0[7] = get_internal_image(11469);
+            images_playerskincarolbike_399_40_0[8] = get_internal_image(11470);
+            images_playerskincarolbike_399_40_7[0] = get_internal_image(2518);
+            images_playerskincarolbike_399_40_9[0] = get_internal_image(346);
+            images_playerskincarolbike_399_40_14[0] = get_internal_image(4242);
+            images_playerskincarolbike_399_40_14[1] = get_internal_image(4246);
+            images_playerskincarolbike_399_40_30[0] = get_internal_image(4239);
+            images_playerskincarolbike_399_40_30[1] = get_internal_image(4241);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -4999,70 +5426,70 @@ public:
         this->animations = &anim_playercharactersensor_400;
         if (!anim_playercharactersensor_400_initialized) {
             anim_playercharactersensor_400_initialized = true;
-            images_playercharactersensor_400_0_0[0] = get_internal_image(8199);
-            images_playercharactersensor_400_0_1[0] = get_internal_image(8198);
-            images_playercharactersensor_400_0_2[0] = get_internal_image(8200);
-            images_playercharactersensor_400_0_3[0] = get_internal_image(8201);
-            images_playercharactersensor_400_0_4[0] = get_internal_image(8202);
-            images_playercharactersensor_400_0_5[0] = get_internal_image(8203);
-            images_playercharactersensor_400_0_6[0] = get_internal_image(8204);
-            images_playercharactersensor_400_0_7[0] = get_internal_image(8205);
-            images_playercharactersensor_400_0_8[0] = get_internal_image(8206);
-            images_playercharactersensor_400_0_9[0] = get_internal_image(8220);
-            images_playercharactersensor_400_0_10[0] = get_internal_image(8219);
-            images_playercharactersensor_400_0_11[0] = get_internal_image(8218);
-            images_playercharactersensor_400_0_12[0] = get_internal_image(8217);
-            images_playercharactersensor_400_0_13[0] = get_internal_image(8216);
-            images_playercharactersensor_400_0_14[0] = get_internal_image(8215);
-            images_playercharactersensor_400_0_15[0] = get_internal_image(8214);
-            images_playercharactersensor_400_0_16[0] = get_internal_image(8199);
-            images_playercharactersensor_400_0_17[0] = get_internal_image(8213);
-            images_playercharactersensor_400_0_18[0] = get_internal_image(8212);
-            images_playercharactersensor_400_0_19[0] = get_internal_image(8211);
-            images_playercharactersensor_400_0_20[0] = get_internal_image(8210);
-            images_playercharactersensor_400_0_21[0] = get_internal_image(8209);
-            images_playercharactersensor_400_0_22[0] = get_internal_image(8208);
-            images_playercharactersensor_400_0_23[0] = get_internal_image(8207);
-            images_playercharactersensor_400_0_24[0] = get_internal_image(8222);
-            images_playercharactersensor_400_0_25[0] = get_internal_image(8223);
-            images_playercharactersensor_400_0_26[0] = get_internal_image(8224);
-            images_playercharactersensor_400_0_27[0] = get_internal_image(8225);
-            images_playercharactersensor_400_0_28[0] = get_internal_image(8226);
-            images_playercharactersensor_400_0_29[0] = get_internal_image(8227);
-            images_playercharactersensor_400_0_30[0] = get_internal_image(8228);
-            images_playercharactersensor_400_0_31[0] = get_internal_image(8229);
-            images_playercharactersensor_400_1_0[0] = get_internal_image(1518);
-            images_playercharactersensor_400_1_1[0] = get_internal_image(717);
-            images_playercharactersensor_400_1_2[0] = get_internal_image(1519);
-            images_playercharactersensor_400_1_3[0] = get_internal_image(1520);
-            images_playercharactersensor_400_1_4[0] = get_internal_image(1643);
-            images_playercharactersensor_400_1_5[0] = get_internal_image(1646);
-            images_playercharactersensor_400_1_6[0] = get_internal_image(1656);
-            images_playercharactersensor_400_1_7[0] = get_internal_image(1672);
-            images_playercharactersensor_400_1_8[0] = get_internal_image(1673);
-            images_playercharactersensor_400_1_9[0] = get_internal_image(1689);
-            images_playercharactersensor_400_1_10[0] = get_internal_image(1690);
-            images_playercharactersensor_400_1_11[0] = get_internal_image(1691);
-            images_playercharactersensor_400_1_12[0] = get_internal_image(1692);
-            images_playercharactersensor_400_1_13[0] = get_internal_image(1693);
-            images_playercharactersensor_400_1_14[0] = get_internal_image(1695);
-            images_playercharactersensor_400_1_15[0] = get_internal_image(1696);
-            images_playercharactersensor_400_1_16[0] = get_internal_image(1697);
-            images_playercharactersensor_400_1_17[0] = get_internal_image(717);
-            images_playercharactersensor_400_1_18[0] = get_internal_image(1519);
-            images_playercharactersensor_400_1_19[0] = get_internal_image(1520);
-            images_playercharactersensor_400_1_20[0] = get_internal_image(1643);
-            images_playercharactersensor_400_1_21[0] = get_internal_image(1646);
-            images_playercharactersensor_400_1_22[0] = get_internal_image(1656);
-            images_playercharactersensor_400_1_23[0] = get_internal_image(1672);
-            images_playercharactersensor_400_1_24[0] = get_internal_image(1673);
-            images_playercharactersensor_400_1_25[0] = get_internal_image(1689);
-            images_playercharactersensor_400_1_26[0] = get_internal_image(1690);
-            images_playercharactersensor_400_1_27[0] = get_internal_image(1691);
-            images_playercharactersensor_400_1_28[0] = get_internal_image(1692);
-            images_playercharactersensor_400_1_29[0] = get_internal_image(1693);
-            images_playercharactersensor_400_1_30[0] = get_internal_image(1695);
-            images_playercharactersensor_400_1_31[0] = get_internal_image(1696);
+            images_playercharactersensor_400_0_0[0] = get_internal_image(8174);
+            images_playercharactersensor_400_0_1[0] = get_internal_image(8173);
+            images_playercharactersensor_400_0_2[0] = get_internal_image(8175);
+            images_playercharactersensor_400_0_3[0] = get_internal_image(8176);
+            images_playercharactersensor_400_0_4[0] = get_internal_image(8177);
+            images_playercharactersensor_400_0_5[0] = get_internal_image(8178);
+            images_playercharactersensor_400_0_6[0] = get_internal_image(8179);
+            images_playercharactersensor_400_0_7[0] = get_internal_image(8180);
+            images_playercharactersensor_400_0_8[0] = get_internal_image(8181);
+            images_playercharactersensor_400_0_9[0] = get_internal_image(8195);
+            images_playercharactersensor_400_0_10[0] = get_internal_image(8194);
+            images_playercharactersensor_400_0_11[0] = get_internal_image(8193);
+            images_playercharactersensor_400_0_12[0] = get_internal_image(8192);
+            images_playercharactersensor_400_0_13[0] = get_internal_image(8191);
+            images_playercharactersensor_400_0_14[0] = get_internal_image(8190);
+            images_playercharactersensor_400_0_15[0] = get_internal_image(8189);
+            images_playercharactersensor_400_0_16[0] = get_internal_image(8174);
+            images_playercharactersensor_400_0_17[0] = get_internal_image(8188);
+            images_playercharactersensor_400_0_18[0] = get_internal_image(8187);
+            images_playercharactersensor_400_0_19[0] = get_internal_image(8186);
+            images_playercharactersensor_400_0_20[0] = get_internal_image(8185);
+            images_playercharactersensor_400_0_21[0] = get_internal_image(8184);
+            images_playercharactersensor_400_0_22[0] = get_internal_image(8183);
+            images_playercharactersensor_400_0_23[0] = get_internal_image(8182);
+            images_playercharactersensor_400_0_24[0] = get_internal_image(8197);
+            images_playercharactersensor_400_0_25[0] = get_internal_image(8198);
+            images_playercharactersensor_400_0_26[0] = get_internal_image(8199);
+            images_playercharactersensor_400_0_27[0] = get_internal_image(8200);
+            images_playercharactersensor_400_0_28[0] = get_internal_image(8201);
+            images_playercharactersensor_400_0_29[0] = get_internal_image(8202);
+            images_playercharactersensor_400_0_30[0] = get_internal_image(8203);
+            images_playercharactersensor_400_0_31[0] = get_internal_image(8204);
+            images_playercharactersensor_400_1_0[0] = get_internal_image(1516);
+            images_playercharactersensor_400_1_1[0] = get_internal_image(714);
+            images_playercharactersensor_400_1_2[0] = get_internal_image(1517);
+            images_playercharactersensor_400_1_3[0] = get_internal_image(1518);
+            images_playercharactersensor_400_1_4[0] = get_internal_image(1641);
+            images_playercharactersensor_400_1_5[0] = get_internal_image(1644);
+            images_playercharactersensor_400_1_6[0] = get_internal_image(1654);
+            images_playercharactersensor_400_1_7[0] = get_internal_image(1670);
+            images_playercharactersensor_400_1_8[0] = get_internal_image(1671);
+            images_playercharactersensor_400_1_9[0] = get_internal_image(1687);
+            images_playercharactersensor_400_1_10[0] = get_internal_image(1688);
+            images_playercharactersensor_400_1_11[0] = get_internal_image(1689);
+            images_playercharactersensor_400_1_12[0] = get_internal_image(1690);
+            images_playercharactersensor_400_1_13[0] = get_internal_image(1691);
+            images_playercharactersensor_400_1_14[0] = get_internal_image(1693);
+            images_playercharactersensor_400_1_15[0] = get_internal_image(1694);
+            images_playercharactersensor_400_1_16[0] = get_internal_image(1695);
+            images_playercharactersensor_400_1_17[0] = get_internal_image(714);
+            images_playercharactersensor_400_1_18[0] = get_internal_image(1517);
+            images_playercharactersensor_400_1_19[0] = get_internal_image(1518);
+            images_playercharactersensor_400_1_20[0] = get_internal_image(1641);
+            images_playercharactersensor_400_1_21[0] = get_internal_image(1644);
+            images_playercharactersensor_400_1_22[0] = get_internal_image(1654);
+            images_playercharactersensor_400_1_23[0] = get_internal_image(1670);
+            images_playercharactersensor_400_1_24[0] = get_internal_image(1671);
+            images_playercharactersensor_400_1_25[0] = get_internal_image(1687);
+            images_playercharactersensor_400_1_26[0] = get_internal_image(1688);
+            images_playercharactersensor_400_1_27[0] = get_internal_image(1689);
+            images_playercharactersensor_400_1_28[0] = get_internal_image(1690);
+            images_playercharactersensor_400_1_29[0] = get_internal_image(1691);
+            images_playercharactersensor_400_1_30[0] = get_internal_image(1693);
+            images_playercharactersensor_400_1_31[0] = get_internal_image(1694);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -5095,7 +5522,7 @@ public:
         this->animations = &anim_mastergroupsa_401;
         if (!anim_mastergroupsa_401_initialized) {
             anim_mastergroupsa_401_initialized = true;
-            images_mastergroupsa_401_0_0[0] = get_internal_image(198);
+            images_mastergroupsa_401_0_0[0] = get_internal_image(197);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -5128,7 +5555,7 @@ public:
         this->animations = &anim_mastergroupsb_402;
         if (!anim_mastergroupsb_402_initialized) {
             anim_mastergroupsb_402_initialized = true;
-            images_mastergroupsb_402_0_0[0] = get_internal_image(198);
+            images_mastergroupsb_402_0_0[0] = get_internal_image(197);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -5196,7 +5623,7 @@ public:
         this->animations = &anim_playeractionvaluesa_404;
         if (!anim_playeractionvaluesa_404_initialized) {
             anim_playeractionvaluesa_404_initialized = true;
-            images_playeractionvaluesa_404_0_0[0] = get_internal_image(1146);
+            images_playeractionvaluesa_404_0_0[0] = get_internal_image(1144);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -5229,7 +5656,7 @@ public:
         this->animations = &anim_playeractionvaluesb_405;
         if (!anim_playeractionvaluesb_405_initialized) {
             anim_playeractionvaluesb_405_initialized = true;
-            images_playeractionvaluesb_405_0_0[0] = get_internal_image(1152);
+            images_playeractionvaluesb_405_0_0[0] = get_internal_image(1150);
         }
         active_flags |= TRANSPARENT;
         animation = STOPPED;
@@ -5241,293 +5668,4 @@ public:
 FrameObject * create_playeractionvaluesb_405(int x, int y)
 {
     return new (Active::pool.create()) PlayerActionValuesB_405(x, y);
-}
-static Image* images_player_406_0_0[1];
-static Direction direction_player_406_0_0 = {0, 50, 50, 0, 1, images_player_406_0_0, 1};
-static Animation anim_player_406_0 = {&direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, NULL, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0, &direction_player_406_0_0};
-static Animation * anim_array_player_406[1] = {&anim_player_406_0};
-static Animations anim_player_406 = {1, &anim_array_player_406[0]};
-static bool anim_player_406_initialized;
-class Player_406 : public Active
-{
-public:
-    Player_406(int x, int y) : Active(x, y, Player_406_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player", 6);
-#endif
-        set_visible(false);
-        this->animations = &anim_player_406;
-        if (!anim_player_406_initialized) {
-            anim_player_406_initialized = true;
-            images_player_406_0_0[0] = get_internal_image(1411);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-        alterables->values.set(2, 2);
-    }
-};
-FrameObject * create_player_406(int x, int y)
-{
-    return new (Active::pool.create()) Player_406(x, y);
-}
-static Image* images_playersensorleft_407_0_0[1];
-static Direction direction_playersensorleft_407_0_0 = {0, 50, 50, 0, 1, images_playersensorleft_407_0_0, 1};
-static Animation anim_playersensorleft_407_0 = {&direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, NULL, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0, &direction_playersensorleft_407_0_0};
-static Animation * anim_array_playersensorleft_407[1] = {&anim_playersensorleft_407_0};
-static Animations anim_playersensorleft_407 = {1, &anim_array_playersensorleft_407[0]};
-static bool anim_playersensorleft_407_initialized;
-class PlayerSensorLeft_407 : public Active
-{
-public:
-    PlayerSensorLeft_407(int x, int y) : Active(x, y, PlayerSensorLeft_407_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorLeft", 17);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorleft_407;
-        if (!anim_playersensorleft_407_initialized) {
-            anim_playersensorleft_407_initialized = true;
-            images_playersensorleft_407_0_0[0] = get_internal_image(7);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorleft_407(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorLeft_407(x, y);
-}
-static Image* images_playersensorleftbig_408_0_0[1];
-static Direction direction_playersensorleftbig_408_0_0 = {0, 50, 50, 0, 1, images_playersensorleftbig_408_0_0, 1};
-static Animation anim_playersensorleftbig_408_0 = {&direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, NULL, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0, &direction_playersensorleftbig_408_0_0};
-static Animation * anim_array_playersensorleftbig_408[1] = {&anim_playersensorleftbig_408_0};
-static Animations anim_playersensorleftbig_408 = {1, &anim_array_playersensorleftbig_408[0]};
-static bool anim_playersensorleftbig_408_initialized;
-class PlayerSensorLeftBig_408 : public Active
-{
-public:
-    PlayerSensorLeftBig_408(int x, int y) : Active(x, y, PlayerSensorLeftBig_408_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorLeftBig", 20);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorleftbig_408;
-        if (!anim_playersensorleftbig_408_initialized) {
-            anim_playersensorleftbig_408_initialized = true;
-            images_playersensorleftbig_408_0_0[0] = get_internal_image(10);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorleftbig_408(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorLeftBig_408(x, y);
-}
-static Image* images_playersensorright_409_0_0[1];
-static Direction direction_playersensorright_409_0_0 = {0, 50, 50, 0, 1, images_playersensorright_409_0_0, 1};
-static Animation anim_playersensorright_409_0 = {&direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, NULL, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0, &direction_playersensorright_409_0_0};
-static Animation * anim_array_playersensorright_409[1] = {&anim_playersensorright_409_0};
-static Animations anim_playersensorright_409 = {1, &anim_array_playersensorright_409[0]};
-static bool anim_playersensorright_409_initialized;
-class PlayerSensorRight_409 : public Active
-{
-public:
-    PlayerSensorRight_409(int x, int y) : Active(x, y, PlayerSensorRight_409_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorRight", 18);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorright_409;
-        if (!anim_playersensorright_409_initialized) {
-            anim_playersensorright_409_initialized = true;
-            images_playersensorright_409_0_0[0] = get_internal_image(12);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorright_409(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorRight_409(x, y);
-}
-static Image* images_playersensorrightbig_410_0_0[1];
-static Direction direction_playersensorrightbig_410_0_0 = {0, 50, 50, 0, 1, images_playersensorrightbig_410_0_0, 1};
-static Animation anim_playersensorrightbig_410_0 = {&direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, NULL, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0, &direction_playersensorrightbig_410_0_0};
-static Animation * anim_array_playersensorrightbig_410[1] = {&anim_playersensorrightbig_410_0};
-static Animations anim_playersensorrightbig_410 = {1, &anim_array_playersensorrightbig_410[0]};
-static bool anim_playersensorrightbig_410_initialized;
-class PlayerSensorRightBig_410 : public Active
-{
-public:
-    PlayerSensorRightBig_410(int x, int y) : Active(x, y, PlayerSensorRightBig_410_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorRightBig", 21);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorrightbig_410;
-        if (!anim_playersensorrightbig_410_initialized) {
-            anim_playersensorrightbig_410_initialized = true;
-            images_playersensorrightbig_410_0_0[0] = get_internal_image(13);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorrightbig_410(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorRightBig_410(x, y);
-}
-static Image* images_playersensortop_411_0_0[1];
-static Direction direction_playersensortop_411_0_0 = {0, 50, 50, 0, 1, images_playersensortop_411_0_0, 1};
-static Animation anim_playersensortop_411_0 = {&direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, NULL, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0, &direction_playersensortop_411_0_0};
-static Animation * anim_array_playersensortop_411[1] = {&anim_playersensortop_411_0};
-static Animations anim_playersensortop_411 = {1, &anim_array_playersensortop_411[0]};
-static bool anim_playersensortop_411_initialized;
-class PlayerSensorTop_411 : public Active
-{
-public:
-    PlayerSensorTop_411(int x, int y) : Active(x, y, PlayerSensorTop_411_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorTop", 16);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensortop_411;
-        if (!anim_playersensortop_411_initialized) {
-            anim_playersensortop_411_initialized = true;
-            images_playersensortop_411_0_0[0] = get_internal_image(15);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensortop_411(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorTop_411(x, y);
-}
-static Image* images_playersensortopbig_412_0_0[1];
-static Direction direction_playersensortopbig_412_0_0 = {0, 50, 50, 0, 1, images_playersensortopbig_412_0_0, 1};
-static Animation anim_playersensortopbig_412_0 = {&direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, NULL, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0, &direction_playersensortopbig_412_0_0};
-static Animation * anim_array_playersensortopbig_412[1] = {&anim_playersensortopbig_412_0};
-static Animations anim_playersensortopbig_412 = {1, &anim_array_playersensortopbig_412[0]};
-static bool anim_playersensortopbig_412_initialized;
-class PlayerSensorTopBig_412 : public Active
-{
-public:
-    PlayerSensorTopBig_412(int x, int y) : Active(x, y, PlayerSensorTopBig_412_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorTopBig", 19);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensortopbig_412;
-        if (!anim_playersensortopbig_412_initialized) {
-            anim_playersensortopbig_412_initialized = true;
-            images_playersensortopbig_412_0_0[0] = get_internal_image(17);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensortopbig_412(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorTopBig_412(x, y);
-}
-static Image* images_playersensorbottom_413_0_0[1];
-static Direction direction_playersensorbottom_413_0_0 = {0, 50, 50, 0, 1, images_playersensorbottom_413_0_0, 1};
-static Animation anim_playersensorbottom_413_0 = {&direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, NULL, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0, &direction_playersensorbottom_413_0_0};
-static Animation * anim_array_playersensorbottom_413[1] = {&anim_playersensorbottom_413_0};
-static Animations anim_playersensorbottom_413 = {1, &anim_array_playersensorbottom_413[0]};
-static bool anim_playersensorbottom_413_initialized;
-class PlayerSensorBottom_413 : public Active
-{
-public:
-    PlayerSensorBottom_413(int x, int y) : Active(x, y, PlayerSensorBottom_413_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorBottom", 19);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorbottom_413;
-        if (!anim_playersensorbottom_413_initialized) {
-            anim_playersensorbottom_413_initialized = true;
-            images_playersensorbottom_413_0_0[0] = get_internal_image(55);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorbottom_413(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorBottom_413(x, y);
-}
-static Image* images_playersensorbottombig_414_0_0[1];
-static Direction direction_playersensorbottombig_414_0_0 = {0, 50, 50, 0, 1, images_playersensorbottombig_414_0_0, 1};
-static Animation anim_playersensorbottombig_414_0 = {&direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, NULL, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0, &direction_playersensorbottombig_414_0_0};
-static Animation * anim_array_playersensorbottombig_414[1] = {&anim_playersensorbottombig_414_0};
-static Animations anim_playersensorbottombig_414 = {1, &anim_array_playersensorbottombig_414[0]};
-static bool anim_playersensorbottombig_414_initialized;
-class PlayerSensorBottomBig_414 : public Active
-{
-public:
-    PlayerSensorBottomBig_414(int x, int y) : Active(x, y, PlayerSensorBottomBig_414_type)
-    {
-        // qualifiers: 
-#ifndef NDEBUG
-        name = std::string("Player_SensorBottomBig", 22);
-#endif
-        set_visible(false);
-        this->animations = &anim_playersensorbottombig_414;
-        if (!anim_playersensorbottombig_414_initialized) {
-            anim_playersensorbottombig_414_initialized = true;
-            images_playersensorbottombig_414_0_0[0] = get_internal_image(79);
-        }
-        active_flags |= TRANSPARENT;
-        animation = STOPPED;
-        current_animation = animation;
-        initialize_active(false);
-        create_alterables();
-    }
-};
-FrameObject * create_playersensorbottombig_414(int x, int y)
-{
-    return new (Active::pool.create()) PlayerSensorBottomBig_414(x, y);
 }
