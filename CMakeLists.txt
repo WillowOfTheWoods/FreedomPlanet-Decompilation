@@ -14,6 +14,8 @@ set(USE_DLLS FALSE)
 
 set(APP_PLATFORM "d3d")
 
+set(CUSTOM_USE_STATIC_LINKING TRUE)
+
 set(FRAMESRCS
     frame1_1.cpp
     frame2_1.cpp

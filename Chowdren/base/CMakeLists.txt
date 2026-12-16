@@ -290,12 +290,24 @@ endif()
 
 if (NOT CMAKE_CROSSCOMPILING)
     find_package(SDL2 REQUIRED)
+    if (NOT CUSTOM_USE_STATIC_LINKING)
     find_package(OpenALSoft REQUIRED)
+    endif()
     if (USE_GL)
         find_package(OpenGL REQUIRED)
     else()
         find_package(OpenGLES2 REQUIRED)
     endif()
+endif()
+
+if (WIN32 AND MSVC AND CUSTOM_USE_STATIC_LINKING)
+    set(SRCS ${SRCS} "${CHOWDREN_BASE_DIR}/include/staticlibs/mojoal/mojoal.c")
+    set(OPENALSOFT_INCLUDE_DIR "${CHOWDREN_BASE_DIR}/include/staticlibs/mojoal/AL")
+    set(OPENALSOFT_LIBRARY "")
+
+    set(SDL2_LIBRARY "${CHOWDREN_BASE_DIR}/include/staticlibs/SDL2/SDL2-static.lib" "${CHOWDREN_BASE_DIR}/include/staticlibs/SDL2/SDL2main.lib")
+
+    set(PLATFORM_LIBRARIES ${PLATFORM_LIBRARIES} user32 gdi32 imm32 ole32 oleaut32 shell32 advapi32 version setupapi)
 endif()
 
 set(EXE_NAME "FP")
